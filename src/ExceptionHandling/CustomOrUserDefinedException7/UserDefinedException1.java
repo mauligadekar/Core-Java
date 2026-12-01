@@ -1,4 +1,4 @@
-package ExceptionHandling.CustomOrUserDefinedException6;
+package ExceptionHandling.CustomOrUserDefinedException7;
 
 class OwnException extends Exception
 {

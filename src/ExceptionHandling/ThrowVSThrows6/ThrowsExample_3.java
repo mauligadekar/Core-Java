@@ -1,5 +1,5 @@
 
-package ExceptionHandling.ThrowVSThrows5;
+package ExceptionHandling.ThrowVSThrows6;
 
 import java.io.BufferedReader;
 import java.io.IOException;

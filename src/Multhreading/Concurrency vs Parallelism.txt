@@ -1,0 +1,55 @@
+1. Multitasking
+ability of an operating system to handle multiple tasks during the same period of time.
+
+Imagine you are using your laptop:
+- Listening to music.
+- Downloading a file.
+- Browsing the internet.
+- Typing code in IntelliJ IDEA.
+All these activities are happening during the same period.
+
+2. Multithreading:
+Multithreading means executing multiple threads within a single process.
+A thread is the smallest unit of execution within a process.
+
+Imagine a restaurant:
+- One employee takes customer orders.
+- One employee prepares food.
+- One employee handles payments.
+All employees work within the same restaurant.
+
+
+Concurrency:( Task switching)
+Concurrency means executing multiple tasks at the same time but not necessarily simultaneously.
+
+Real-life example:
+
+Imagine one chef preparing three orders.
+1. Chef starts preparing pizza.
+2. While pizza is baking, chef prepares a burger.
+3. While burger is cooking, chef prepares pasta.
+4. Chef switches between tasks.
+One chef handles multiple tasks by switching between them. This is concurrency.
+
+Parallelism:(Simultaneous execution)
+
+
+Parallelism means that an application divide its tasks into smaller subtasks which can be processed in parallel.
+A system is said to be parallel if it can support two or more actions executing simultaneously.
+
+Real-life example:
+
+Imagine a restaurant with four chefs.
+- Chef 1 prepares pizza.
+- Chef 2 prepares burgers.
+- Chef 3 prepares pasta.
+- Chef 4 prepares sandwiches.
+All four chefs work at the same time. This is parallelism.
+
+
+5. Difference between all four concepts
+
+Multitasking	 Handling multiple tasks	                            Laptop running music, browser and IntelliJ
+Multithreading	     Multiple threads in one process	                    Multiple employees in one restaurant
+Concurrency	       Multiple tasks make progress in overlapping periods	      One chef switching between orders
+Parallelism	      Multiple tasks execute at the exact same time	          Four chefs cooking four dishes simultaneously

@@ -1,0 +1,13 @@
+=> still java 1.6v whatever resource we have opened compulsary we have to close it inside finally block.
+   because of this complexity increases.
+
+=> Length of code will increase and readibility will be down
+
+what is try with resource: 1.7v
+whatever resource we have opened we do not to close it explicitly. Automatically recourse will be closed.
+
+=> we can take any number of resource but male sure resource should be seprated by semicolon.
+=> resource should be Autoclosable.
+ if the class implements the java.lang.Autoclosable(interface) the the resouece said to be Autoclosable.
+
+=> try without cath and finally we can write from java 1.7v onwareds

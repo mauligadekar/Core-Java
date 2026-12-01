@@ -1,4 +1,4 @@
-package ExceptionHandling.CustomOrUserDefinedException6;
+package ExceptionHandling.CustomOrUserDefinedException7;
 import java.util.Scanner;
 
 class InvalidAgeException extends Exception{

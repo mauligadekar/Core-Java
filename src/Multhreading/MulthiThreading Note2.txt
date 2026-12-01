@@ -1,0 +1,97 @@
+What is Deadlock?
+
+When both threads are waiting for each other to release the lock simultaneously,
+this condition is called deadlock in Java.
+
+Thread 1 holds Lock A and waits for Lock B
+Thread 2 holds Lock B and waits for Lock A
+
+Why DeadLock Occured?
+Deadlock can occur when all four conditions exist simultaneously.
+
+1. Mutual Exclusion =>	Only one thread can hold a particular lock at a time.
+
+2. Hold and Wait => 	A thread holds one lock while waiting for another.
+
+3. No Preemption => 	A lock cannot normally be forcibly taken away from its owner.
+
+4. Circular Wait => 	Threads wait for each other in a circular chain.
+
+Deadlock Prevention:
+Method 1: Maintain a fixed lock ordering
+Always acquire locks in the same order.
+
+For example:
+- Thread 1 acquires Lock-1, then Lock-2.
+- Thread 2 also acquires Lock-1, then Lock-2.
+This prevents circular waiting in this example.
+
+Method 2: Avoid unnecessary nested synchronized blocks
+Don't acquire multiple locks unless necessary.
+
+Method 3: Use tryLock()
+
+Java provides ReentrantLock with tryLock().
+It allows a thread to attempt to acquire a lock without waiting forever.
+
+
+Simple application with multiple synchronized objects => 	Fixed lock ordering
+Complex application with multiple lock dependencies	=> ReentrantLock with tryLock()
+
+Why do we neet sinchronized ?
+
+=> to protect shared data
+=> to make any applicagtion automic
+=> to ensure visibility
+=> to prevent re-ordering
+
+1. What is a synchronized block?
+
+A synchronized block in Java is used to control access to a shared resource by multiple threads.
+It allows only one thread at a time to execute the code inside the block using the same lock object.
+
+                 How synchronization works?
+                 Thread-1
+                 Lock acquired
+                 Executes withdrawal
+
+                 Thread-2 must wait
+
+                 Thread-2
+                 Waiting for lock
+                 Cannot enter synchronized block yet.
+
+
+                 After Thread-1 exits
+
+                 Lock released automatically.
+
+                         Thread-2 acquires the lock and executes.
+
+3. What is a Monitor Lock?
+
+A monitor lock is a mechanism provided by Java to control access to shared resources.
+Every Java object can be used as a monitor lock.
+
+Synchronized Method vs Synchronized Block
+=> Synchronizes the entire method.
+=> Synchronizes only a specific block
+
+=> Less efficient due to locking the entire method.
+=> More efficient because only a small portion of the code is locked.
+
+
+4. Can two threads execute two synchronized methods on the same object simultaneously?
+No
+  Both methods use the same object's monitor lock.
+- If Thread-1 enters method1(), Thread-2 cannot enter method2() on the same object.
+- Thread-2 must wait until Thread-1 releases the lock.
+
+5. Why do we use synchronized(this)?
+
+this represents the current object.
+When we use synchronized(this), the current object acts as a lock.
+
+6. Does synchronized prevent deadlock?
+Answer: No
+Synchronization provides thread safety, but it does not guarantee deadlock prevention.

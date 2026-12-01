@@ -5,34 +5,47 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="first commit">
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/Custom Or User Defined Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/UserDefinedException1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/UserDefinedException2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/UserDefinedException3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowExample_1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowExample_2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowException_3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/ArrayIndexOutOfBoundException1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/AssertionError10.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/ClassCastException4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/ExceptionInInitializerError6.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/IllegalArgumentException7.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/IllegalStateException9.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/NoClassDefFoundError5.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/NullPointerException2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/NumberFormatException8.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/Top10Exceoption/StackOverFlowErrorException3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/MultipleCatchBlock3/UsingPipeOperator_2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/TryWithResource8/Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/ByImplementingRunableInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/Concurrency vs Parallelism.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/CreateMultipleThreads.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/CreateThreadByExtendingThreadClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/DeadlockExample5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/DeadlockHandling6.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/DeadlockUsingTryLock7.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/ExecutionOrder4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/GetThreadNameAndID2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/JoinMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/MainThread1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/MulthiThreading Note2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/MultiThreading Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/MultipleThreadPriority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/StartAndRunDifference3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/StopThreadUsingBooleanVarable1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/SynchronizationExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/ThreadClass and Methods.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/ThreadLifeCycle/ThreadLifeCycle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/ThreadPriority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/ThreadSleepMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/ThreadSynchronization.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/UsingRunnableInterface2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Multhreading/YeildMethod.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Core Java/ExceptionHandling/ExceptionHandling Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Core Java/ExceptionHandling/ExceptionHandling Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Core Java/ExceptionHandling/TryCatchBlock2/Try Catch Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Core Java/ExceptionHandling/TryCatchBlock2/Try Catch Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ExceptionHandling Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ExceptionHandling Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/Finally5/Finally Noes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/Finally5/Finally Noes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/Throw and Throws Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/Throw and Throws Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/TryCatchBlock2/Try Catch Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/TryCatchBlock2/Try Catch Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Core Java/ExceptionHandling/MultipleCatchBlock3/Multi catch Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Core Java/ExceptionHandling/MultipleCatchBlock3/Multi catch Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/Custom Or User Defined Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException7/Custom Or User Defined Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/UserDefinedException1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException7/UserDefinedException1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/UserDefinedException2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException7/UserDefinedException2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException6/UserDefinedException3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/CustomOrUserDefinedException7/UserDefinedException3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/MultipleCatchBlock3/Multi catch Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/MultipleCatchBlock3/Multi catch Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/Throw and Throws Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/Throw and Throws Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowExample_1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/ThrowExample_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowExample_2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/ThrowExample_2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowException_3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/ThrowException_3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/ThrowsExample_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/ThrowsExample_2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/ThrowsExample_3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows5/ThrowsExample_4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ExceptionHandling/ThrowVSThrows6/ThrowsExample_4.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,58 +88,58 @@
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.6742585241512101E-193" />
-      <entry key="S10" value="4.0917704287401196E-97" />
-      <entry key="S30" value="7.42398501242797E-33" />
-      <entry key="S60" value="8.616254994153763E-17" />
-      <entry key="M2" value="9.282378463962818E-9" />
-      <entry key="M5" value="6.125213695330697E-4" />
-      <entry key="M10" value="0.025241280454537423" />
-      <entry key="M15" value="0.09400116872360904" />
-      <entry key="M30" value="0.4726992170887986" />
-      <entry key="H1" value="1.548370761433827" />
-      <entry key="H2" value="3.997961128726219" />
-      <entry key="H4" value="9.99502413351484" />
-      <entry key="D1" value="42.07711086802056" />
-      <entry key="W1" value="58.53570216901931" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="8.37220183411706E-145" />
+      <entry key="S60" value="9.149973679807529E-73" />
+      <entry key="M2" value="9.565549477278725E-37" />
+      <entry key="M5" value="3.911183999005703E-15" />
+      <entry key="M10" value="6.305283612821396E-8" />
+      <entry key="M15" value="1.6516667171247582E-5" />
+      <entry key="M30" value="0.005293859078333062" />
+      <entry key="H1" value="0.12424654228896656" />
+      <entry key="H2" value="0.6969115310130976" />
+      <entry key="H4" value="1.8162927309556987" />
+      <entry key="D1" value="21.012161415500817" />
+      <entry key="W1" value="56.93103326604996" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000000016" />
-      <entry key="S10" value="1.000000057188445" />
-      <entry key="S30" value="1.0097444514923488" />
-      <entry key="S60" value="1.2228994485576954" />
-      <entry key="M2" value="2.193003456116037" />
-      <entry key="M5" value="5.110289063056317" />
-      <entry key="M10" value="8.669485443381987" />
-      <entry key="M15" value="11.722236028769268" />
-      <entry key="M30" value="20.670267990499323" />
-      <entry key="H1" value="36.159420711310375" />
-      <entry key="H2" value="59.2014997007362" />
-      <entry key="H4" value="94.76081384448567" />
-      <entry key="D1" value="256.4993847439755" />
-      <entry key="W1" value="348.8126646158066" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.00000000000006" />
+      <entry key="M10" value="1.0000008110545793" />
+      <entry key="M15" value="1.0002064779599575" />
+      <entry key="M30" value="1.0670342680773177" />
+      <entry key="H1" value="2.7201185305867637" />
+      <entry key="H2" value="11.919180406737564" />
+      <entry key="H4" value="32.02796232350055" />
+      <entry key="D1" value="191.64474249285095" />
+      <entry key="W1" value="425.5422306825231" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.15932007841490778" />
-      <entry key="MS500" value="0.6925547340554623" />
-      <entry key="S2" value="0.9122492722449959" />
-      <entry key="S5" value="0.9639298077406446" />
-      <entry key="S10" value="0.9817993261566228" />
-      <entry key="S30" value="1.0035269273132679" />
-      <entry key="S60" value="1.2184850708290156" />
-      <entry key="M2" value="2.1876171379362215" />
-      <entry key="M5" value="5.104199032683828" />
-      <entry key="M10" value="8.688455942753171" />
-      <entry key="M15" value="11.810467426520143" />
-      <entry key="M30" value="21.137665161524687" />
-      <entry key="H1" value="37.702787324160056" />
-      <entry key="H2" value="63.19505746716975" />
-      <entry key="H4" value="104.75211461885947" />
-      <entry key="D1" value="298.57457297081606" />
-      <entry key="W1" value="407.34797897669233" />
+      <entry key="MS100" value="0.030395467106633916" />
+      <entry key="MS500" value="0.4972350843366072" />
+      <entry key="S2" value="0.8397314929441403" />
+      <entry key="S5" value="0.9325157516094577" />
+      <entry key="S10" value="0.9656685516311783" />
+      <entry key="S30" value="0.9884226664802529" />
+      <entry key="S60" value="0.9941944812159504" />
+      <entry key="M2" value="0.9970930153280337" />
+      <entry key="M5" value="0.9988361904889129" />
+      <entry key="M10" value="0.9994187992856671" />
+      <entry key="M15" value="0.9998347920985585" />
+      <entry key="M30" value="1.0721151321055775" />
+      <entry key="H1" value="2.844025973762007" />
+      <entry key="H2" value="12.615264364635783" />
+      <entry key="H4" value="33.8430941518161" />
+      <entry key="D1" value="212.65557826234965" />
+      <entry key="W1" value="482.4728162259037" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -148,15 +161,27 @@
     "Application.ArrayListExample.executor": "Run",
     "Application.ArrayListMethods.executor": "Run",
     "Application.AssertionError10.executor": "Run",
+    "Application.ByImplementingRunableInterface (1).executor": "Run",
+    "Application.ByImplementingRunableInterface (2).executor": "Run",
+    "Application.ByImplementingRunableInterface.executor": "Run",
     "Application.CheckedException_1.executor": "Run",
     "Application.ClassCastException4.executor": "Run",
     "Application.CollectionFrameWork.ListInterface.ArrayList.UserDefinedClassObject.Example_1.executor": "Run",
     "Application.CopyOnWriteArrayListClass.executor": "Run",
+    "Application.CreateMultipleThreads (1).executor": "Run",
+    "Application.CreateMultipleThreads (2).executor": "Run",
+    "Application.CreateMultipleThreads (3).executor": "Run",
+    "Application.CreateMultipleThreads.executor": "Run",
+    "Application.CreateThreadByExtendingThreadClass.executor": "Run",
+    "Application.DeadlockExample5.executor": "Run",
+    "Application.DeadlockHandling6.executor": "Run",
+    "Application.DeadlockUsingTryLock7.executor": "Run",
     "Application.Example_1.executor": "Run",
     "Application.Example_2.executor": "Run",
     "Application.Example_3.executor": "Run",
     "Application.Example_4.executor": "Run",
     "Application.ExceptionInInitializerError6.executor": "Run",
+    "Application.ExecutionOrder4.executor": "Run",
     "Application.FinallyExample_1.executor": "Run",
     "Application.FinallyExample_2.executor": "Run",
     "Application.FinallyExample_3.executor": "Run",
@@ -165,6 +190,7 @@
     "Application.FinallyExample_6.executor": "Run",
     "Application.FinallyExample_7.executor": "Run",
     "Application.FinallyNotExecute.executor": "Run",
+    "Application.GetThreadNameAndID2.executor": "Run",
     "Application.IllegalArgumentException7.executor": "Run",
     "Application.IllegalStateException9.executor": "Run",
     "Application.IterareUsingIterator2.executor": "Run",
@@ -175,14 +201,18 @@
     "Application.IteratorExample.executor": "Run",
     "Application.IteratorExample_2.executor": "Run",
     "Application.IteratorExample_3.executor": "Run",
+    "Application.JoinMethod (1).executor": "Run",
+    "Application.JoinMethod.executor": "Run",
     "Application.LinkedListMethods.executor": "Run",
     "Application.ListInterfaceMethods.executor": "Run",
     "Application.ListIteratorExample_3.executor": "Run",
     "Application.ListIteratorExample_4.executor": "Run",
     "Application.ListItertatorExample_1.executor": "Run",
+    "Application.MainThread1.executor": "Run",
     "Application.MethodsPrintExceoptionInfo_1.executor": "Run",
     "Application.MultiCatchExample_1.executor": "Run",
     "Application.MultiCatchExample_2.executor": "Run",
+    "Application.MultipleThreadPriority.executor": "Run",
     "Application.NestedExample_2.executor": "Run",
     "Application.NestedTryExample_1.executor": "Run",
     "Application.NoClassDefFoundError5.executor": "Run",
@@ -195,7 +225,25 @@
     "Application.ReturnStatementEx_2.executor": "Run",
     "Application.SetMethods.executor": "Run",
     "Application.StackOverFlowErrorException3.executor": "Run",
+    "Application.StartAndRunDifference3.executor": "Run",
+    "Application.StopRunningThread.executor": "Run",
+    "Application.StopThreadUsingBooleanVarable1 (1).executor": "Run",
+    "Application.StopThreadUsingBooleanVarable1.executor": "Run",
+    "Application.SynchronizationExample.executor": "Run",
     "Application.SynchronizedArraylist.executor": "Run",
+    "Application.ThreadLifeCycle (1).executor": "Run",
+    "Application.ThreadLifeCycle (2).executor": "Run",
+    "Application.ThreadLifeCycle (3).executor": "Run",
+    "Application.ThreadLifeCycle.executor": "Run",
+    "Application.ThreadPriority (1).executor": "Run",
+    "Application.ThreadPriority.executor": "Run",
+    "Application.ThreadSleepMethod.executor": "Run",
+    "Application.ThreadSynchronization (1).executor": "Run",
+    "Application.ThreadSynchronization (2).executor": "Run",
+    "Application.ThreadSynchronization (3).executor": "Run",
+    "Application.ThreadSynchronization (4).executor": "Run",
+    "Application.ThreadSynchronization (5).executor": "Run",
+    "Application.ThreadSynchronization.executor": "Run",
     "Application.ThrowExample_1.executor": "Run",
     "Application.ThrowExample_2.executor": "Run",
     "Application.ThrowException_3.executor": "Run",
@@ -225,8 +273,14 @@
     "Application.UserDefinedException3.executor": "Run",
     "Application.UsingForEachLoop.executor": "Run",
     "Application.UsingPipeOperator_1.executor": "Run",
+    "Application.UsingPipeOperator_2.executor": "Run",
+    "Application.UsingRunnableInterface2 (1).executor": "Run",
+    "Application.UsingRunnableInterface2 (2).executor": "Run",
+    "Application.UsingRunnableInterface2.executor": "Run",
     "Application.UsingStackTraceMethod_1.executor": "Run",
     "Application.WaysToIterateArrayList.executor": "Run",
+    "Application.YeildMethod (1).executor": "Run",
+    "Application.YeildMethod.executor": "Run",
     "Application.listIteratorExample_2.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -253,13 +307,13 @@
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.AssertionError10">
-    <configuration name="AssertionError10" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ExceptionHandling.Top10Exceoption.AssertionError10" />
+  <component name="RunManager" selected="Application.SynchronizationExample">
+    <configuration name="DeadlockExample5" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Multhreading.DeadlockExample5" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ExceptionHandling.Top10Exceoption.*" />
+          <option name="PATTERN" value="Multhreading.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -267,12 +321,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ExceptionInInitializerError6" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ExceptionHandling.Top10Exceoption.ExceptionInInitializerError6" />
+    <configuration name="DeadlockHandling6" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Multhreading.DeadlockHandling6" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ExceptionHandling.Top10Exceoption.*" />
+          <option name="PATTERN" value="Multhreading.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -280,12 +334,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="IllegalArgumentException7" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ExceptionHandling.Top10Exceoption.IllegalArgumentException7" />
+    <configuration name="DeadlockUsingTryLock7" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Multhreading.DeadlockUsingTryLock7" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ExceptionHandling.Top10Exceoption.*" />
+          <option name="PATTERN" value="Multhreading.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -293,12 +347,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="IllegalStateException9" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ExceptionHandling.Top10Exceoption.IllegalStateException9" />
+    <configuration name="SynchronizationExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Multhreading.SynchronizationExample" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ExceptionHandling.Top10Exceoption.*" />
+          <option name="PATTERN" value="Multhreading.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -306,12 +360,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="NumberFormatException8" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ExceptionHandling.Top10Exceoption.NumberFormatException8" />
+    <configuration name="ThreadSynchronization" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Multhreading.ThreadSynchronization" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ExceptionHandling.Top10Exceoption.*" />
+          <option name="PATTERN" value="Multhreading.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -387,19 +441,19 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Application.AssertionError10" />
-      <item itemvalue="Application.ExceptionInInitializerError6" />
-      <item itemvalue="Application.IllegalArgumentException7" />
-      <item itemvalue="Application.IllegalStateException9" />
-      <item itemvalue="Application.NumberFormatException8" />
+      <item itemvalue="Application.DeadlockExample5" />
+      <item itemvalue="Application.DeadlockHandling6" />
+      <item itemvalue="Application.DeadlockUsingTryLock7" />
+      <item itemvalue="Application.SynchronizationExample" />
+      <item itemvalue="Application.ThreadSynchronization" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.AssertionError10" />
-        <item itemvalue="Application.IllegalStateException9" />
-        <item itemvalue="Application.NumberFormatException8" />
-        <item itemvalue="Application.IllegalArgumentException7" />
-        <item itemvalue="Application.ExceptionInInitializerError6" />
+        <item itemvalue="Application.SynchronizationExample" />
+        <item itemvalue="Application.DeadlockUsingTryLock7" />
+        <item itemvalue="Application.DeadlockHandling6" />
+        <item itemvalue="Application.DeadlockExample5" />
+        <item itemvalue="Application.ThreadSynchronization" />
       </list>
     </recent_temporary>
   </component>

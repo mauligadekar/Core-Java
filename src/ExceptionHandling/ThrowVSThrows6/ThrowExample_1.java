@@ -1,4 +1,4 @@
-package ExceptionHandling.ThrowVSThrows5;
+package ExceptionHandling.ThrowVSThrows6;
 
 public class ThrowExample_1 {
     public static void main(String[] args) {
