@@ -1,4 +1,4 @@
-package Multhreading;
+package Multhreading.DeadLock9;
 
 // Maintain a fixed lock ordering
 

@@ -1,4 +1,4 @@
-package Multhreading;
+package Multhreading.DeadLock9;
 import java.util.concurrent.locks.ReentrantLock;
 public class DeadlockUsingTryLock7 {
     public static void main(String[] args) {

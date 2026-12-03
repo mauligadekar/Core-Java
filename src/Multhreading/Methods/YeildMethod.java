@@ -1,6 +1,4 @@
-package Multhreading;
-
-import java.awt.geom.Dimension2D;
+package Multhreading.Methods;
 
 class D implements Runnable {
     public void run() {

@@ -1,4 +1,4 @@
-package Multhreading;
+package Multhreading.Methods;
 
 class C implements Runnable {
     public void run() {

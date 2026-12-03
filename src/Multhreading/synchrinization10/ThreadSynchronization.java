@@ -1,4 +1,4 @@
-package Multhreading;
+package Multhreading.synchrinization10;
 
 class Table{
     synchronized void printTable(int n){

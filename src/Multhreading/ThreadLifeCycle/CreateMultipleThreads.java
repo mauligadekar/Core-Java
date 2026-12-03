@@ -1,5 +1,5 @@
 
-package Multhreading;
+package Multhreading.ThreadLifeCycle;
 
 class MultipleThread extends Thread {
     // Declare a String variable to represent task.

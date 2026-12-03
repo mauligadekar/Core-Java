@@ -1,4 +1,4 @@
-package Multhreading;
+package Multhreading.ThreadLifeCycle;
 
 class MyThread implements Runnable{
 

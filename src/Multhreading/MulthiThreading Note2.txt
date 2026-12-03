@@ -95,3 +95,140 @@ When we use synchronized(this), the current object acts as a lock.
 6. Does synchronized prevent deadlock?
 Answer: No
 Synchronization provides thread safety, but it does not guarantee deadlock prevention.
+
+
+InterThread Communcation in java:
+
+Why Is Inter-Thread Communication Needed?(ITC)
+In a multi-threaded environment, multiple threads may attempt to access or modify a shared resource concurrently.
+This can lead to: 1. Race Conditions, 2. Deadlocks
+3. Wasted CPU Cycles — If a thread continuously checks for a condition without waiting efficiently,
+it may cause high CPU usage.
+4.producer consumer problem- consumer try to consume the null value
+                             producer produce a value without consumer consume previous one.
+
+
+How to Achieve Inter Thread Communication in Java?
+wait() => release the monitor locks, it goes in waiting state, it stay there untill another thread wake it up.
+
+notify() => If more than one thread is waiting, this method will awake one of them.
+            => blokced state
+            => compete for the lock once lock occupied comes under the running state
+
+
+notifyAll() => used to wake up all threads that called wait() method on the same object.
+
+A shared resource must always be accessed within a synchronized block.
+
+Why wait(), notify() and notifyAll() Methods are Defined inside Object Class, not Thread Class?
+
+This is because all these three methods are related to lock and Java provides lock at Object level,
+not at the Thread level. Therefore, they are defined in Object class.
+
+Difference between wait() and sleep() in Java:
+
+1. wait() method is always called from synchronized block otherwise,
+   it will throw IllegalMonitorStateException whereas sleep() method can be called from any code block.
+
+2. wait() method releases the acquired lock while sleep() method does not release the lock.
+
+3. wait() is called on Object whereas sleep() is called on Thread.
+
+4. waiting thread can be awakened by invoking notify()/notifyAll() methods while sleeping thread cannot be awakened.
+
+5. wait is a non-static method while sleep is a static method.
+
+Daemon Thread in Java:
+A Daemon Thread is a background thread in Java that provides services to user threads.
+JVM does not wait for daemon threads once all user threads have terminated.
+
+Imagine you are working on your computer:
+- You are editing a document.
+- An autosave service runs in the background.
+- The autosave service supports your main work.
+Here:
+- Your main work represents a User Thread.
+- The background autosave service represents a Daemon Thread.
+
+A daemon thread performs background tasks to support other threads.
+methods:
+setDaemon(true) => 	Makes a thread daemon.
+isDaemon() => 	Checks whether a thread is daemon.
+
+Q. What happens if all user threads finish but daemon threads are still running?
+
+The JVM can terminate, and the daemon threads may stop without completing their tasks.
+
+Q. Give examples of daemon threads in Java.
+- Garbage Collector threads.
+- Background cleanup services.
+- Monitoring and maintenance threads.
+
+Disadvantage of Volatile Keyword:
+creating and maintaining a separate copy for every thread increases the complexity of programming
+and creates performance problems. almost deprecated keyword.
+
+Thread Pool in Java:
+
+Thread Pool = Collection of reusable threads that execute multiple tasks.
+Instead of creating a new thread every time, Java reuses existing threads from the pool.
+Example :
+Suppose you are developing a banking application where 1,000 customers perform transactions simultaneously.
+
+Without a thread pool:
+- Java may create 1,000 separate threads.
+- Creating threads consumes memory and CPU resources.
+- Managing too many threads becomes expensive.
+- Once tasks finish, threads are destroyed.
+This creates unnecessary overhead.
+
+Solution: Thread Pool
+Instead of creating 1,000 threads, we can create a pool of 10 threads and reuse them to execute the 1,000 tasks.
+
+How to create a Thread Pool in Java?
+ExecutorService framework to manage thread pools.
+ExecutorService is an interface available in the java.util.concurrent package.
+
+How to Create Executor Object in Java Program?
+1. newFixedThreadPool(int): This method is used to create a fixed number of threads in a pool concurrently.
+                            Number of worker threads remains fixed.
+2. newCachedThreadPool(): Creates threads as needed and reuses idle threads.
+                          Number of worker threads can increase dynamically.
+
+ExecutorService in Java Methods:
+
+execute() => 	Submits a task for execution.
+submit() => 	Submits a task and returns a Future.
+
+1. shutdown(): This method is used to shut down the executor, but allow tasks in the executor to complete.
+               Once the executor shuts down, it cannot accept new tasks.
+
+2. shutdownNow(): This method is used to shut down the executor immediately even though there are unfinished tasks in the pool.
+                  It also returns the list of uncompleted tasks
+
+3. isShutdown(): This method returns true if the executor has been shut down.
+
+4. isTerminated(): This method returns true if all the tasks in the pool are terminated.
+
+7. Thread                                        vs                          Thread Pool
+
+Represents an individual execution thread.                                   	Manages multiple reusable threads.
+We manually create threads using new Thread().	                             We manage threads using ExecutorService.
+Creating threads repeatedly has overhead.	                                       Reuses existing threads.
+Thread management is manual.	                                           Thread management is handled by the executor.
+
+2. Why do we use Thread Pools instead of creating threads manually?
+creating and destroying threads repeatedly consumes system resources such as memory and CPU time.
+
+Adventages thread pool
+Thread Reusability: Existing threads can execute multiple tasks.
+Better Performance: Reduces the overhead of creating and destroying threads.
+Resource Management: Helps control the number of active threads.
+Task Management: Tasks can wait in a queue until a thread becomes available.
+Scalability: Helps applications handle multiple tasks efficiently.
+
+5. What happens if all threads in a Thread Pool are busy?
+
+If all threads in a Thread Pool are busy executing tasks,
+newly submitted tasks wait in the task queue until a worker thread becomes available.
+Once a thread completes its current task, it picks up the next available task from the queue.

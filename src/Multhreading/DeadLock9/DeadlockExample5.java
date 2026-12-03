@@ -1,4 +1,4 @@
-package Multhreading;
+package Multhreading.DeadLock9;
 
 public class DeadlockExample5 {
     public static void main(String[] args) {

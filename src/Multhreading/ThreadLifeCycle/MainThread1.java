@@ -1,4 +1,4 @@
-package Multhreading;
+package Multhreading.ThreadLifeCycle;
 
 public class MainThread1 {
     public static void main(String[] args) {

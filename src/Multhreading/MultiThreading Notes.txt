@@ -1,8 +1,6 @@
 What is Thread in Java:
 
 A thread is the smallest unit of execution within a process.
-It allows parallel execution of tasks within a program, leading to better resource utilization
-and improved application performance.
 
 => When a program contains a single flow of control, it is called single-threaded program.
     program can only perform one task at a time before moving on to the next.
@@ -13,7 +11,7 @@ and improved application performance.
    Each thread can execute a separate task, which improves the efficiency and responsiveness of a program.
 
 what is context Switching:
-Context switching means shifting from one task, process, to another.
+Context switching means shifting from one task to another by cpu.
 
 Use of Thread in Java:
 => We mainly used threads in server-side programs where we need to handle multiple clients on the internet simultaneously.
@@ -22,6 +20,7 @@ Use of Thread in Java:
 
 What is Process in Java?
 when an executable program is loaded into memory, it is called process.
+thread is a part of process. one process can contain multiple thread.
 
 Points to be Noted:
 
@@ -95,10 +94,10 @@ must recommand is the second approach
 
 2. by implementing java.lang.Runnable interface
 
-because in first apprach we can extedns only thread calss we cannot extends other classes
+because in first approach we can extedns only thread class we cannot extends other classes
 so we miss the inheritence here
 
-in second apprach while implementing the runable inteface we cna extends other classe.
+in second apprach while implementing the runable inteface we can extends other classe.
 
 Life Cycle of Thread in Java:
 Thread States:
@@ -110,23 +109,23 @@ Thread States:
 
 1. New State:
 When we create a thread object using the Thread class, the thread is born and enters the New state.
-This means the thread is created, but the start() method has not yet been called on the instance.
+This means the thread is created, but the start() method has not yet been called.
 
 2. Runnable State
 A thread enters the Runnable state after calling start(). It is ready for execution but waiting for the CPU.
 
 3. Running State
-A thread enters the Running state when the get the CPU from the Runnable state for execution.
+A thread enters the Running state when he get the CPU from the Runnable state for execution.
 
 4. Blocked (Non-runnable state)
 A thread enters the Blocked state when it is suspended, sleeping,
 or waiting for some time in order to satisfy some condition.
 
 5. Dead or Terminated State:
-A thread moves into dead state automatically when its run() method completes the execution of statements.
+A thread moves into dead state automatically when its run() method completes the execution.
 
 Thread Priority:
-feature in Java that helps the thread scheduler to determine the order in which threads are executed.
+it is a feature in Java that helps thread scheduler to determine the order in which threads are executed.
 
 Every thread will have a priority number that is from 1 to 10. 5 is a Normal priority
 1 is the minimum priority and 10 is the maximum priority of a thread.
@@ -185,3 +184,26 @@ it can result to incorrect.
 Can We Synchronize Static Method in Java?
 Yes, a static method can also be synchronized. In this case, the lock is placed on the class, not on the object.
 
+difference between user thread and daemon thread ?
+ Daemon Thread                           	                 User Thread
+ Performs background services.       	                   Performs application tasks.
+ Does not keep JVM alive.	                             Keeps JVM alive while running.
+ JVM can terminate it when user threads finish.	           JVM waits for it to finish.
+
+Volatile Keyword in Java :
+it is modifier that ensures changes made to a variable by one thread are immediately visible to all other threads.
+Any change in the value of variable will immediately be visible to all threads.
+
+Simple explanation:
+
+Suppose two threads are accessing the same variable.
+- Thread-1 changes the variable's value.
+- Thread-2 is also accessing that variable.
+Without volatile, Thread-2 might continue seeing an outdated value due to caching
+
+When to Use Volatile Keyword?
+1. when value of variables is to be shared among threads. no use of volatile => non-multithreading environment.
+2. We can use a volatile variable to stop a thread by using the value of variable as a flag.
+3. It can be used as an alternative way of performing synchronization in Java.
+4. All threads will read the updated value of volatile variable after completion of the write operation.
+  If we do not use the volatile keyword, different threads may read different values.
