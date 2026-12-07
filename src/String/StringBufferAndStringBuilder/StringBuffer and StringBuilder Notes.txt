@@ -1,0 +1,70 @@
+Whst is StringBuffer: 1.0v
+As we know that a string is fixed-length, immutable, and cannot be modified. That is, once we create a String object,
+we cannot change its content.
+To overcome this, Java language introduced another class called StringBuffer.
+It represents a growable in nature and mutable.(changable)
+
+=> StringBuffer class extends Object class and implements Serializable, Appendable, and CharSequence interfaces.
+
+Difference between Length and Capacity in Java StringBuffer:
+
+ => initial capacity of StringBuffer is a 16 characters.
+
+Length: The number of characters already present in the StringBuffer object is called length.(present)
+Capacity: The total number of characters hold in the StringBuffer object is called capacity. (Hold)
+
+Q. What is the new capacity of a new StringBuffer object?
+New capacity = ( Current capacity + 1 ) * 2
+Thus, New capacity = (16 + 1) * 2 = 34
+Once the 16th character is completed, the next capacity will be 34 if we add 17th character.
+Once the capacity of StringBuffer object is filled, a new StringBuffer object will be created with bigger capacity.
+
+How to Create StringBuffer Objects in Java:
+
+1. StringBuffer sb = new StringBuffer();
+allocate the memory for the StringBuffer object by using the new operator and then store the string into it.
+
+2. StringBuffer sb = new StringBuffer(String s); => passing the string to the object.
+
+3.StringBuffer sb = new StringBuffer(int initialCapacity);
+declaring a size as an argument for storing characters.
+
+1. When content is fixed and it will not change frequently. In this case, String class should be used.
+2. In the case of String, for every small change, a new object will be created.
+
+1. If the content is not fixed and frequently changing but thread safety is also required,
+   in this case, we should use the StringBuffer class.
+2. with the small change No new object will be created in the memory by JVM.
+
+What is StringBuilder? 1.5v
+
+StringBuilder is mutable.
+Mutable means we can modify the same object without creating a new String object for every modification.
+
+Why do We Need StringBuilder in Java?
+
+StringBuffer is thread-safe and StringBuilder is not thread-safe
+Stringuffer Methods are synchronized, means that only one thread is allowed to access StringBuffer object at a time.
+
+Most of the time, we do not require thread safety.
+In such as case, if we use StringBuffer, the performance of the application will be down.
+
+thats why StringBulder comes in java 1.5v
+multiple threads have not to wait to access the same string builder object at a time.
+That’s why, performance is relatively high.
+
+StringBuilder is used in a single threaded environmet where no thread-safty in needed
+
+8. What is the intern() method?
+used to manage memory efficiently by storing only one copy of each distinct(unique) string value in the String Pool.
+
+How it Works:
+
+When you call s.intern(), it checks if the string already exists in the String Pool
+
+If it exists, it returns the reference to the existing string.
+
+If it does not exist, it adds the string to the pool and returns the reference to the newly added string
+
+
+Difference Between String, StringBuffer, and StringBuilder:

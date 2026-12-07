@@ -5,27 +5,31 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="first commit">
-      <change afterPath="$PROJECT_DIR$/src/Multhreading/DaemonThread8.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Multhreading/Methods/WaitNotifyExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Multhreading/ThreadPoolExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Multhreading/VolatileExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/HowManyObjectcreated.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/ImmutableTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/LoginExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StrignComparision/CompareMethodAndOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StrignComparision/CompareToMethodTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StrignComparision/DoubleEqualOperatorTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StrignComparision/DoubleEqualOperatorTest2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StrignComparision/EqualMethodTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StrignComparision/EqualsIgnoreCaseTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/String Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/CollectorsJoiningExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/InternMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/StringBuffer and StringBuilder Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/StringBufferExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/StringBufferMethods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/StringBuilderExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/StringJoinMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringBufferAndStringBuilder/StringJoinerMethodJava8.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringExample1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringMethods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/StringPoolExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/SubStringExample1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/SubStringExample2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String/splitMethod.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/ByImplementingRunableInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/ThreadLifeCycle/ByImplementingRunableInterface.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/CreateMultipleThreads.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/ThreadLifeCycle/CreateMultipleThreads.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/CreateThreadByExtendingThreadClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/ThreadLifeCycle/CreateThreadByExtendingThreadClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/DeadlockExample5.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/DeadLock9/DeadlockExample5.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/DeadlockHandling6.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/DeadLock9/DeadlockHandling6.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/DeadlockUsingTryLock7.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/DeadLock9/DeadlockUsingTryLock7.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/JoinMethod.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/Methods/JoinMethod.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/MainThread1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/ThreadLifeCycle/MainThread1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/MulthiThreading Note2.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/MulthiThreading Note2.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/MultiThreading Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/MultiThreading Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/SynchronizationExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/synchrinization10/SynchronizationExample.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/ThreadClass and Methods.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/Methods/ThreadClass and Methods.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/ThreadSleepMethod.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/Methods/ThreadSleepMethod.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/ThreadSynchronization.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/synchrinization10/ThreadSynchronization.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/UsingRunnableInterface2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/ThreadLifeCycle/UsingRunnableInterface2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/YeildMethod.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/Methods/YeildMethod.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,60 +70,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="5.679139667449478E-88" />
-      <entry key="S2" value="1.5643057868686823E-22" />
-      <entry key="S5" value="2.2852132557257157E-9" />
-      <entry key="S10" value="6.984329963372618E-5" />
-      <entry key="S30" value="0.08339539234703422" />
-      <entry key="S60" value="0.593387083796615" />
-      <entry key="M2" value="1.990952809748783" />
-      <entry key="M5" value="4.735802118705027" />
-      <entry key="M10" value="6.491915602835805" />
-      <entry key="M15" value="7.274487186198112" />
-      <entry key="M30" value="8.703201658435056" />
-      <entry key="H1" value="11.06184218649825" />
-      <entry key="H2" value="14.186951697171764" />
-      <entry key="H4" value="17.460094867289726" />
-      <entry key="D1" value="38.48611858537393" />
-      <entry key="W1" value="76.09354853487231" />
+      <entry key="MS500" value="3.400801315778028E-113" />
+      <entry key="S2" value="7.63651686109285E-29" />
+      <entry key="S5" value="5.664454934895213E-12" />
+      <entry key="S10" value="2.3800115409163914E-6" />
+      <entry key="S30" value="0.013351386074466036" />
+      <entry key="S60" value="0.11554819805806599" />
+      <entry key="M2" value="0.33992381213746414" />
+      <entry key="M5" value="0.6494603398176655" />
+      <entry key="M10" value="0.8058910225059096" />
+      <entry key="M15" value="0.8659996915646729" />
+      <entry key="M30" value="0.9317899970255311" />
+      <entry key="H1" value="1.0843945796920063" />
+      <entry key="H2" value="2.4887106715608676" />
+      <entry key="H4" value="6.890932991027208" />
+      <entry key="D1" value="34.1298821546215" />
+      <entry key="W1" value="76.88216800269409" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000705229322" />
-      <entry key="S10" value="1.0004516952066391" />
-      <entry key="S30" value="1.182013955273543" />
-      <entry key="S60" value="1.9841022660597976" />
-      <entry key="M2" value="3.6966627138897046" />
-      <entry key="M5" value="6.635044844270638" />
-      <entry key="M10" value="8.516818749691932" />
-      <entry key="M15" value="9.425462443966378" />
-      <entry key="M30" value="11.396853461792354" />
-      <entry key="H1" value="16.09431644699618" />
-      <entry key="H2" value="26.550221453449737" />
-      <entry key="H4" value="47.4900203723766" />
-      <entry key="D1" value="211.97134107835168" />
-      <entry key="W1" value="458.75289877630615" />
+      <entry key="MS100" value="1.0000000000000022" />
+      <entry key="MS500" value="1.0011821127078964" />
+      <entry key="S2" value="1.2458770867377353" />
+      <entry key="S5" value="1.9727798280451831" />
+      <entry key="S10" value="2.931480871382255" />
+      <entry key="S30" value="5.5594452304418525" />
+      <entry key="S60" value="8.174093694335681" />
+      <entry key="M2" value="10.908839451532234" />
+      <entry key="M5" value="13.674357272600297" />
+      <entry key="M10" value="15.097920079750132" />
+      <entry key="M15" value="15.792995178313042" />
+      <entry key="M30" value="17.157384110408547" />
+      <entry key="H1" value="20.097167306839687" />
+      <entry key="H2" value="28.492077106735533" />
+      <entry key="H4" value="48.497712197017314" />
+      <entry key="D1" value="221.2596431243011" />
+      <entry key="W1" value="497.12024595695226" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.1975103279658443" />
-      <entry key="MS500" value="0.7229661472728737" />
-      <entry key="S2" value="0.9221031179126312" />
-      <entry key="S5" value="0.96808128176009" />
-      <entry key="S10" value="0.9843768446211166" />
-      <entry key="S30" value="1.249419234699037" />
-      <entry key="S60" value="2.5451267797604467" />
-      <entry key="M2" value="5.6445654617372965" />
-      <entry key="M5" value="11.334304818580915" />
-      <entry key="M10" value="14.98434967957908" />
-      <entry key="M15" value="16.681907816030908" />
-      <entry key="M30" value="20.089617310969334" />
-      <entry key="H1" value="27.14980513026874" />
-      <entry key="H2" value="40.73299910717064" />
-      <entry key="H4" value="64.94716187519396" />
-      <entry key="D1" value="250.4558008814716" />
-      <entry key="W1" value="534.8459392577037" />
+      <entry key="MS100" value="3.574427968617473E-4" />
+      <entry key="MS500" value="0.20495323333113744" />
+      <entry key="S2" value="0.8764387464371538" />
+      <entry key="S5" value="1.7480123261701401" />
+      <entry key="S10" value="2.7626877739265723" />
+      <entry key="S30" value="5.466410683616174" />
+      <entry key="S60" value="8.208530890670824" />
+      <entry key="M2" value="11.191114655551104" />
+      <entry key="M5" value="14.293349329190017" />
+      <entry key="M10" value="15.88677310540084" />
+      <entry key="M15" value="16.647095000021366" />
+      <entry key="M30" value="18.082768752891308" />
+      <entry key="H1" value="21.17790846973196" />
+      <entry key="H2" value="30.978180819052962" />
+      <entry key="H4" value="55.386355557066246" />
+      <entry key="D1" value="255.38785359805374" />
+      <entry key="W1" value="574.0018723366547" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -147,6 +151,10 @@
     "Application.CheckedException_1.executor": "Run",
     "Application.ClassCastException4.executor": "Run",
     "Application.CollectionFrameWork.ListInterface.ArrayList.UserDefinedClassObject.Example_1.executor": "Run",
+    "Application.CollectorsJoiningExample.executor": "Run",
+    "Application.CollectorsJoiningMethodJava8.executor": "Run",
+    "Application.CompareMethodAndOperator.executor": "Run",
+    "Application.CompareToMethodTest.executor": "Run",
     "Application.CopyOnWriteArrayListClass.executor": "Run",
     "Application.CreateMultipleThreads (1).executor": "Run",
     "Application.CreateMultipleThreads (2).executor": "Run",
@@ -157,6 +165,10 @@
     "Application.DeadlockExample5.executor": "Run",
     "Application.DeadlockHandling6.executor": "Run",
     "Application.DeadlockUsingTryLock7.executor": "Run",
+    "Application.DoubleEqualOperatorTest.executor": "Run",
+    "Application.DoubleEqualOperatorTest2.executor": "Run",
+    "Application.EqualMethodTest.executor": "Run",
+    "Application.EqualsIgnoreCaseTest.executor": "Run",
     "Application.Example_1.executor": "Run",
     "Application.Example_2.executor": "Run",
     "Application.Example_3.executor": "Run",
@@ -174,6 +186,7 @@
     "Application.GetThreadNameAndID2.executor": "Run",
     "Application.IllegalArgumentException7.executor": "Run",
     "Application.IllegalStateException9.executor": "Run",
+    "Application.ImmutableTest.executor": "Run",
     "Application.IterareUsingIterator2.executor": "Run",
     "Application.IterateSetUsingIterator.executor": "Run",
     "Application.IterateUsingAdvanceForLoop1.executor": "Run",
@@ -210,6 +223,16 @@
     "Application.StopRunningThread.executor": "Run",
     "Application.StopThreadUsingBooleanVarable1 (1).executor": "Run",
     "Application.StopThreadUsingBooleanVarable1.executor": "Run",
+    "Application.StringBufferExample.executor": "Run",
+    "Application.StringBufferMethods.executor": "Run",
+    "Application.StringBuilderExample.executor": "Run",
+    "Application.StringExample1.executor": "Run",
+    "Application.StringJoinMethod.executor": "Run",
+    "Application.StringJoinerMethodJava8.executor": "Run",
+    "Application.StringMethods.executor": "Run",
+    "Application.StringPoolExample.executor": "Run",
+    "Application.SubStringExample1.executor": "Run",
+    "Application.SubStringExample2.executor": "Run",
     "Application.SynchronizationExample.executor": "Run",
     "Application.SynchronizedArraylist.executor": "Run",
     "Application.ThreadLifeCycle (1).executor": "Run",
@@ -267,6 +290,7 @@
     "Application.YeildMethod (1).executor": "Run",
     "Application.YeildMethod.executor": "Run",
     "Application.listIteratorExample_2.executor": "Run",
+    "Application.splitMethod.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -297,13 +321,13 @@
       <recent name="D:\Backend DevelopMent\Core Java\src\Multhreading\Methods" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ThreadPoolExample">
-    <configuration name="DaemonThread8" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Multhreading.DaemonThread8" />
+  <component name="RunManager" selected="Application.LoginExample">
+    <configuration name="LoginExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String.LoginExample" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Multhreading.*" />
+          <option name="PATTERN" value="String.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -311,12 +335,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ThreadPoolExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Multhreading.ThreadPoolExample" />
+    <configuration name="StringBufferExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String.StringBufferAndStringBuilder.StringBufferExample" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Multhreading.*" />
+          <option name="PATTERN" value="String.StringBufferAndStringBuilder.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -324,12 +348,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="VolatileExample (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Multhreading.VolatileExample" />
+    <configuration name="StringBufferMethods" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String.StringBufferAndStringBuilder.StringBufferMethods" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Multhreading.*" />
+          <option name="PATTERN" value="String.StringBufferAndStringBuilder.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -337,12 +361,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="VolatileExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Multhreading.VolatileExample" />
+    <configuration name="StringMethods" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String.StringMethods" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Multhreading.*" />
+          <option name="PATTERN" value="String.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -350,12 +374,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="WaitNotifyExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Multhreading.Methods.WaitNotifyExample" />
+    <configuration name="splitMethod" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String.splitMethod" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Multhreading.Methods.*" />
+          <option name="PATTERN" value="String.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -431,19 +455,19 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Application.DaemonThread8" />
-      <item itemvalue="Application.ThreadPoolExample" />
-      <item itemvalue="Application.VolatileExample" />
-      <item itemvalue="Application.VolatileExample (1)" />
-      <item itemvalue="Application.WaitNotifyExample" />
+      <item itemvalue="Application.LoginExample" />
+      <item itemvalue="Application.StringBufferExample" />
+      <item itemvalue="Application.StringBufferMethods" />
+      <item itemvalue="Application.StringMethods" />
+      <item itemvalue="Application.splitMethod" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.ThreadPoolExample" />
-        <item itemvalue="Application.VolatileExample (1)" />
-        <item itemvalue="Application.VolatileExample" />
-        <item itemvalue="Application.DaemonThread8" />
-        <item itemvalue="Application.WaitNotifyExample" />
+        <item itemvalue="Application.LoginExample" />
+        <item itemvalue="Application.StringBufferMethods" />
+        <item itemvalue="Application.StringBufferExample" />
+        <item itemvalue="Application.StringMethods" />
+        <item itemvalue="Application.splitMethod" />
       </list>
     </recent_temporary>
   </component>

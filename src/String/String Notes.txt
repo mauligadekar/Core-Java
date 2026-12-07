@@ -1,0 +1,139 @@
+1. What is String in Java?
+A String is a sequence of characters used to store text.
+String is a predefined class available in the java.lang package.
+For example:
+- "Mauli"
+- "Java Developer"
+
+Important: String is not a primitive data type like int, char, float, or double.
+String is a class in Java.String is a reference type.
+
+=>  The number of characters in a string is called length of string. For example, the length of “Hello” is 5.
+
+2. How many ways can we create a String?
+Method 1: Using String Literal => String s1 = "Java";
+Method 2: Using the new Keyword => String s1 = new String("Java");
+method 3: By converting character arrays into strings => char arr[ ] = {'j','a','v','a'};
+
+String Literal                          	Using new
+
+Reuses pooled objects	                 Explicitly creates a new object
+More memory efficient	                 Can create unnecessary objects
+Uses String Pool	                      Creates object on heap
+
+3. What is String Constant Pool (SCP)?
+The String Constant Pool is a special pool of String objects maintained by the JVM.
+Its purpose is to reuse String objects instead of creating duplicate objects unnecessarily.
+
+String Compare in Java:
+By equals() method
+By = = operator (double equal operators)
+By compareTo() method.
+compares the current string object with the specified string object in the method argument lexicographically
+and returns an integer value.
+
+Remember:
+=>  == checks whether two references point to the same object.
+=> .equals() checks whether two Strings contain the same characters.
+
+Comparison table
+==	                                   .equals()
+Compares references	                   Compares String content
+Checks object identity                	Checks character equality
+Operator                              	Method
+Can return false for same content	    Returns true for same content
+
+4. What is String Immutability?
+immutable is unchangeable or unmodifiable.
+Immutable means an object cannot be changed after its creation.
+In Java, String is immutable.
+
+=> If no reference points to object, it may eventually become eligible for garbage collection,
+
+Why String Objects are Immutable in Java?
+
+1. Security
+Strings are frequently used for:
+- Database URLs.
+- File paths.
+- Usernames.
+- Class loading.
+Immutability prevents accidental modification of an existing String object.
+
+2. String Pool
+Because Strings cannot changed, multiple variables can safely share the same String object.
+
+3. Thread Safety
+Immutable objects can be shared between multiple threads without synchronization for their internal state.
+
+4. Hashcode Caching
+Strings are commonly used as keys in HashMap. Their content does not change, so their hash code remains consistent.
+
+
+String Methods:
+
+1. length() => Returns the number of characters in a String.
+               Note: Spaces are also counted.
+2. charAt() => Returns the character at a particular index.
+
+3. toUpperCase() => Converts all characters into uppercase.
+
+4. toLowerCase() => Converts all characters into lowercase.
+
+4. trim(): => This trim() method removes spaces from the beginning and ending from a string.
+              when dealing with non-standard Unicode spaces, trim() fails to clean the string
+              "\u2000Hello World\u2000"
+
+5. strip() => Available since Java 11. Removes leading and trailing Unicode whitespace.
+
+6. contains() => Checks whether a String contains a particular sequence of characters.
+
+7. equals() => Checks whether two Strings have exactly the same content.
+
+8. equalsIgnoreCase()
+Compares two Strings without considering uppercase or lowercase differences.
+
+8. substring()
+Extracts a part of a String.
+
+9. isBlank()
+Available since Java 11.
+Checks whether a String is empty or contains only whitespace.
+
+Difference:
+isEmpty()                                 isBlank()
+
+Checks length is zero	                 Checks empty or whitespace-only
+" " returns false	                   " " returns true
+Java 6	                                     Java 11
+
+10. join()
+Joins multiple Strings using a delimiter.
+
+11. lastIndexOf()
+Returns the index of the last occurrence.
+
+12. indexOf()
+Returns the index of the first occurrence of a character or substring.
+
+13. startsWith()
+Checks whether a String starts with a particular value.
+
+14. endsWith()
+Checks whether a String ends with a particular value.
+
+remember:
+1. 97 is the Unicode value of a, 98 ➨ b, 99 ➨ c, 100 ➨ d.
+2. 65 is the Unicode value of A.
+
+String Constructor :
+1. String(): To create an empty string, we can call it as the default constructor.
+             String s = new String(); => It will create a string object in the heap area with no value.
+
+2. String(String str): => create a new string object in the heap area and stores the given value in it.
+
+3. String(char chars[ ]): => creates a string object and stores the array of characters in it.
+  char chars[] = { 'a', 'b', 'c', 'd' };
+
+4. String(char chars[ ], int startIndex, int count):
+creates and initializes a string object with a subrange of a character array.
