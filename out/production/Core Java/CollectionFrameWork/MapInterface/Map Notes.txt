@@ -1,6 +1,58 @@
-Map Interface:
+Map Interface in Java:
+
+The Map interface is part of the Java Collection Framework. It is used to store data in the form of Key-Value pairs.
+
+- A Key is used to identify something uniquely.
+- A Value represents the actual information associated with that key.
+
+=> defined in java.util.Map package.
+=> It is a part of the Java collections framework but it does not extend the collection interface.
+
+This data structure is extremely useful when we need a mapping between a unique key and a value,
+such as usernames and passwords, or employee IDs and names.
+
 => Key value pairs (key, value)
 => duplicate key not allowed
 => constant time search => (O)n
+=> Values can be duplicated.
+=> Map allows one null key in HashMap.
+=> Map is not a child of Collection interface.
 
-=> NO indexed Based search
+
+1. SortedMap Interface: A SortedMap is a subinterface of Map interface that extends Map interface.
+                        The entries in the map are maintained in ascending order based on the keys.
+
+2. NavigableMap Interface: NavigableMap interface is a recent addition to the Collections Framework
+                           that was added by Java 1.6 version. It extends SortedMap interface.
+                           provides many useful methods that make Map navigation easy.
+
+Map Implementation Classes:
+
+1. AbstractMap: It is an abstract class that implements map interface.
+    It is the parent class of all concrete map implementation classes such as HashMap, TreeMap, and LinkedHashMap
+
+2. EnumMap: The EnumMap class extends AbstractMap and implements Map interface.
+            It is especially use with keys of Enum type.
+
+IMP
+3. HashMap: It is a concrete class that extends AbstractMap. It uses a hash table to store elements.
+IMP
+4. LinkedHashMap: concrete class that implement Java map interface.
+                  It extends HashMap class with a linked-list implementation that supports the insertion order.
+IMP
+5. TreeMap: concrete class that extends AbstractMap and implements NavigableMap interface.
+            It used a tree for storing elements and traversing keys in sorted order.
+            The keys can be sorted using the Comparable or Comparator interface.
+
+6. WeakHashMap: The WeakHashMap class extends AbstractMap interface to use a hash table with keys of weak type.
+                Weak keys allow an element in a map to be garbage collected
+                when its key is no longer used anywhere in the program.
+
+7. IdentityHashMap: This class extends AbstractMap and uses reference equality for comparing entries. This class is not used for general purposes.
+
+8. How to iterate through Map?
+There are four commonly used approaches.
+ 1: Using keySet()
+ 2: Using entrySet()
+ 3: Using forEach()
+ 4. Using Iterator

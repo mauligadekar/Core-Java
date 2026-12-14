@@ -1,0 +1,44 @@
+TreeSet:
+=> TreeSet stores unique elements in sorted order automatically.
+=> implements SortedSet interface.
+
+reeSet internally uses a TreeMap, which is based on a Red-Black Tree (a self-balancing binary search tree).
+
+What does that mean?
+A Red-Black Tree is a special type of binary search tree that
+automatically balances itself when elements are inserted or removed.
+
+access and retrieval of elements are fast because of using tree structure.
+TreeSet is an excellent choice when we have to fastly access to large amounts of sorted data.
+
+=> TC -> O(log n
+Features:
+
+TreeSet does not allow inserting null element.
+TreeSet class is non-synchronized. That means it is not thread-safe.
+Java TreeSet internally uses a TreeMap for storing elements.
+
+When to Use TreeSet in Java?
+TreeSet can be used when we want unique elements in sorted order.
+
+Which is better to Use: HashSet or TreeSet?
+If you want to store unique elements in sorted order then use TreeSet,
+otherwise, use HashSet with no ordering of elements, because HashSet is much faster than TreeSet.
+
+
+These four methods are particularly important in interviews.
+
+10    20    30    40   50
+
+1. higher(30)  => Returns the next greater value.   => 40
+
+2. lower(30) => Returns the next smaller value.  =>  20
+
+3. ceiling(30) =>  Returns the same value if present, otherwise the next greater value. =>  30
+
+floor(30) => Returns the same value if present, otherwise the next smaller value.   => 30
+
+How to Sort TreeSet in Java:
+By implements java.lang.Comparable interface.
+The ordering produced by comparable interface is called natural ordering.
+=> The compareTo() method of this interface is implemented by TreeSet class to compare the current element

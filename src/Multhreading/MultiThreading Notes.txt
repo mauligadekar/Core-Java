@@ -88,7 +88,10 @@ Note: main thread and new thread are two separate processes and are not executed
 
 Difference Between t.start() method and t.run() method
 => Calling t.start() creates a new thread
-=> t.run() new thread wont be created, method will be called just like  normal method call by main thread.
+=> start method Allows for concurrent execution.
+
+=> t.run() new thread wont be created, method will be called just like normal method call by main thread.
+=> Executed in the current thread’s stack.Does not allow for concurrent execution and behaves like a normal method call.
 
 must recommand is the second approach
 

@@ -68,3 +68,44 @@ If it does not exist, it adds the string to the pool and returns the reference t
 
 
 Difference Between String, StringBuffer, and StringBuilder:
+
+1. Immutable and Mutable:
+a) String in Java is immutable and final class.
+b) StringBuffer in Java is a mutable class.
+c) StringBuilder is a mutable class in Java.
+
+2. String Constant Pool:
+String class uses the string constant pool (SCP) for storing string objects
+There is no concept of String constant pool in the case of StringBuffer and StringBuilder.
+
+3. Uses:
+
+a) String class should be used when the content is fixed and not change frequently.
+b) StringBuffer class should be used when content is not fixed and often changing but also need thread safety.
+c) StringBuilder class should be used when content is not fixed and often changing but also do not need thread safety.
+
+4. Memory:
+
+a) String consume more memory when we concat too many strings because every time it creates a new object.
+b) StringBuffer and StringBuilder consume less memory when we append strings.
+
+5. Speed:
+
+a) String is slower than StringBuffer and StringBuilder.
+b) StringBuffer is slower than StringBuilder, but it is faster than String.
+c) StringBuilder is faster than string and StringBuffer.
+
+6. Thread-safe:
+
+a) String class is not recommended to use in threaded environment.
+b) StringBuffer class is recommended to use in multithreaded environment.
+c) StringBuilder class is recommended to use in a single threaded environment.
+
+7. Object Creation:
+
+a) An instance of String can be created into two ways:
+Using string literal
+Using new operator
+
+b) An instance of StringBuffer and StringBuilder can be created in only one way:
+Using new operator

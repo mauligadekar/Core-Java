@@ -1,0 +1,20 @@
+LinkedHashSet: 1.4 version.
+
+LinkedHashSet is a class in the Java Collection Framework that stores unique elements and maintains insertion order.
+=> What is the average time complexity of add() in LinkedHashSet?
+   O(1)
+- Duplicate elements are not allowed.
+- Insertion order is maintained.
+- It allows one null value.
+- It is not synchronized (not thread-safe by default).
+- It uses a HashSet-like hashing mechanism internally.
+
+When to Use LinkedHashSet in Java?
+
+LinkedHashSet can be used when want to remove duplicate elements and
+want to maintain order in which elements are inserted.
+
+Features:
+1. LinkedHashSet class preserve the insertion order of elements
+2. It is slightly slower than HashSet.
+3. Linked hash set is very efficient for insertion and deletion of elements.

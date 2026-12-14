@@ -21,7 +21,8 @@ Features of Java List Interface :
 
 4. It allows for storing many null elements.
 
-5. Java list uses a resizable array for its implementation. Resizable means we can increase or decrease the size of the array.
+5. Java list uses a resizable array for its implementation.
+   Resizable means we can increase or decrease the size of the array.
 
 6. Except for LinkedList, ArrayList, and Vector is an indexed-based structure.
 

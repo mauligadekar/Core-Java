@@ -1,0 +1,48 @@
+HashMap in Java: 1.2 version
+
+HashMap is a class in Java that implements the Map interface.
+It stores data in the form of Key-Value pairs.
+found in Java.util.HashMap<K, V> package.
+=> HashMap makes key-based searching convenient and
+   generally provides average O(1) TC insertion, retrieval and removal.
+
+Map<Integer, String> students = new HashMap<>();
+- Integer represents the Key.
+- String represents the Value.
+- HashMap is the implementation class.
+
+=> HashMap uses an object to retrieve another object.
+   it means we use one object as a Key to retrieve another object as a Value.
+
+2. Real-life example: Bank Account Management
+Imagine you are developing a banking application.
+You have thousands of bank customers. Each customer has a unique account number.
+You want to retrieve customer information using their account number.
+
+Features of Java HashMap Class:
+
+1. HashMap internally uses hash table for storing entries.
+2. insertion order is not preserved
+3. It is based on the Hashcode of keys, not on the hash code of values.
+4. HashMap contains only unique keys that means duplicate keys are not allowed but values can be duplicated.
+5. Heterogeneous objects are allowed for both keys and values.
+6. Java HashMap can have only one null key because duplicate keys are not allowed.
+7. Multiple null values are allowed in the HashMap.
+8. HashMap in Java is not synchronized.
+9. Java HashMap implements Cloneable, and Serializable interfaces but not implements Random Access.
+10. HashMap is the best choice if our frequent operation is a search operation.
+11. If no element exists in the HashMap, it will throw an exception named NoSuchElementException.
+
+Constructors of HashMap Class:
+
+1. HashMap():
+used to construct an empty HashMap object with the default initial capacity of 16
+
+2. HashMap(int initialCapacity):
+used to create an empty hash map object with a specified initial capacity.
+
+3. HashMap(Map m):
+used to create hash map object by initializing the elements of the given Map object m.
+
+4. HashMap(int initialCapacity, float loadFactor):
+used to create hash map object with specified initial capacity and load factor.

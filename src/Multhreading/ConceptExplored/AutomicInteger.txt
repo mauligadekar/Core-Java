@@ -1,0 +1,66 @@
+1. What is AtomicInteger in Java?
+
+AtomicInteger is a class in Java that allows us to perform integer operations safely when multiple threads access
+and modify the same variable.
+=> it provide thread safty
+=> AtomicInteger ensures that each increment operation is thread-safe.
+
+why => To perform thread-safe integer operations
+
+it belongs to the => java.util.concurrent.atomic package.
+
+Example: Online shopping product stock management
+Imagine an e-commerce website like Amazon.
+
+A product has only 100 items in stock.
+Now, multiple customers are trying to purchase the same product at the same time.
+- Customer 1 purchases 1 item.
+- Customer 2 purchases 1 item.
+- Customer 3 purchases 1 item.
+- Many other customers are purchasing simultaneously.
+The website must correctly update the available stock.
+
+1. Without AtomicInteger
+Suppose the stock is 100.
+
+Two customers try to purchase simultaneously.
+Available stock
+100
+
+Customer 1
+Reads stock = 100
+Purchases 1
+New stock = 99
+
+Customer 2
+Reads stock = 100
+Purchases 1
+New stock = 99
+
+
+Incorrect final stock: 99
+Expected final stock: 98
+
+Why does this happen?
+Because both customers read the same stock value before either updates it.
+This problem is called a Race Condition.
+
+How does AtomicInteger solve this problem?
+AtomicInteger provides thread-safe operations.
+
+4. Important AtomicInteger methods
+
+Method	                                                           Meaning
+get()	                                                 Returns current value
+set(10)	                                                  Sets a new value
+incrementAndGet()	                                 Increments by 1 and returns updated value
+getAndIncrement()                                     	Returns old value, then increments
+decrementAndGet()	                                   Decrements by 1 and returns updated value
+getAndDecrement()	                                   Returns old value, then decrements
+addAndGet(5)	                                         Adds 5 and returns updated value
+getAndAdd(5)                                             	Returns old value, then adds 5
+compareAndSet(5, 10)                           	Updates 5 to 10 only if current value is 5
+
+Understand the difference:
+- incrementAndGet() → First increments, then returns the updated value.
+- getAndIncrement() → First returns the old value, then increments.

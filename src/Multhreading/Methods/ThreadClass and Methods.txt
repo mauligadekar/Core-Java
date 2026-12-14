@@ -67,3 +67,21 @@ This method is used to resume the suspended thread.
 
 12. isDaemon():
 used to check the thread is daemon thread or not.
+
+why wait(), notify(), notifyAll() these methods are belonging to object class rather than thread calss.
+
+these methods are defined in object class because synchronization happens using an object monitor (lock).
+every object has monitor lock associated with it, to acccess the object we must aquire the monotor lock.
+threads communicate through the same shared object monitor.
+
+Thread class = Thread execution and lifecycle
+Object class = Object locking and inter-thread communication
+
+3. Understand with a real-life example
+Imagine two people:
+- Person A is waiting for a train.
+- Person B knows when the train arrives.
+The process:
+1. Person A waits.
+2. Person B announces that the train has arrived.
+3. Person A wakes up and continues.

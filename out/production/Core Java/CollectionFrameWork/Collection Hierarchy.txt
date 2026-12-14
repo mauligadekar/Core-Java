@@ -26,6 +26,12 @@
                             |
                        ArrayDeque
 
+Iterable interface
+Iterable is the top-level interface in the main Collection hierarchy.
+It represents an object whose elements can be accessed one by one using an iterator.
+
+ArrayList indirectly implements Iterable.
+Internally, the enhanced for loop uses an Iterator to traverse the collection.
 
 Collection Interface:
 =>  root interface of the Java Collections Framework
@@ -45,7 +51,7 @@ Vector
 
 Set Interface:
 => This interface is used to store the collection of unique elements.
-=> Set does not maintain any order while storing elements. While retrieving, the order of elements may differ.
+=> Set does not maintain any order while storing and retriving the elements.
 => does not allow any duplicate elements
 subclasses: HashSet
             LinkedHashSet
@@ -86,8 +92,8 @@ LinkedHashMap
 TreeMap
 
 SortedMap Interface
-The SortedMap interface represents a Map whose entries are stored in ascending order of keys.
-It extends the Map interface which in turn is implemented by TreeMap class.
+represents a Map whose entries are stored in ascending order of keys.
+It extends the Map interface which is implemented by TreeMap class.
 
 Methods of Collection Interface in Java
 
@@ -99,62 +105,47 @@ Methods of Collection Interface in Java
 => the collection doesn’t allow duplicates.
 
 2. addAll(): => addAll(Collection c) : boolean
-
 This method adds a collection of elements to the collection.
 
 3. clear(): => clear() : void
-
-The clear() method clears or removes all the elements from the collection.
+clears or removes all the elements from the collection.
 
 4. contains(): => contains(Object element) : boolean
-
 The contains() method checks that element is present or not in a collection
 
 5. containsAll(): =>  containsAll(Collection c) : boolean
-
 The containsAll() method checks that specified a collection of elements are present or not.
 
 6. equals(): => equals(Object element) : boolean
-
 The equals() method checks for equality with another object.
 
 7. hashCode():
-
 The hashCode() method returns the hash code number for the collection.
 Its return type is an integer.
 
 8. isEmpty(): => isEmpty() : boolean
-
 The isEmpty() method returns true if a collection is empty.
 
 9. iterator(): => iterator() : Iterator
-
 This method returns an iterator.
 
 11. removeAll(): => remove(Object element) : boolean
-
-The removeAll() method removes all elements from the collection.
+removes all elements from the collection.
 
 11. removeAll(): => removeAll(Collection c) : boolean
-
-The removeAll() method removes all elements from the collection.
+removes all elements from the collection.
 
 12. retainAll(): => retainAll(Collection c) : boolean
-
- remove all elements from the collection except the specified collection.
+remove all elements from the collection except the specified collection.
 
 13. size():
-
  The size() method returns the total number of elements in the collection.
  Its return type is an integer.
 
 14. toArray(): => toArray() : Object[]
-
  The toArray() method convert the elements of a collection in the array.
  The array elements are copies of the collection elements.
 
 15. Object[ ] toArray():
-
-
 most commonly used methods of collection interface include
 add(), remove(), size(), isEmpty(), contains(), and clear().
