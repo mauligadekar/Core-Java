@@ -1,0 +1,21 @@
+TreeMap: JDK 1.2
+TreeMap in Java is a concrete class that is provide red-black tree based implementation.
+way of storing key/value pairs in sorted order automatically.
+present in java.util.TreeMap.
+log(n) TC for dding, retrieval, and removal operations.
+
+differences between HashMap and TreeMap :
+
+HashMap is an unordered collection of elements while TreeMap is sorted in the ascending order of its keys.
+sorted either using Comparable interface or Comparator interface.
+HashMap allows only one null key while TreeMap does not allow any null key.
+
+=> Java TreeMap is non synchronized. That means it is not thread-safe.
+  to create synchronized version => Collections.synchronizedMap()
+
+=> The iterator returned by TreeMap is fail-fast. That means we cannot modify map during iteration.
+
+When to Use TreeMap in Java?
+TreeMap is slower than HashMap:
+When we do not want null key in the map.
+When we want the order of entries in sorted ascending order.

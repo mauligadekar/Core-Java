@@ -5,6 +5,7 @@ It stores data in the form of Key-Value pairs.
 found in Java.util.HashMap<K, V> package.
 => HashMap makes key-based searching convenient and
    generally provides average O(1) TC insertion, retrieval and removal.
+=> It is not thread-safe
 
 Map<Integer, String> students = new HashMap<>();
 - Integer represents the Key.
@@ -46,3 +47,119 @@ used to create hash map object by initializing the elements of the given Map obj
 
 4. HashMap(int initialCapacity, float loadFactor):
 used to create hash map object with specified initial capacity and load factor.
+
+A. Initial Capacity(HashMap)
+Initial capacity means the initial number of buckets in the HashMap's internal array.
+Default initial capacity = 16
+
+B. Load Factor
+Load factor determines when HashMap should increase its capacity.
+Default load factor = 0.75 => HashMap can reach 75% of its capacity before resizing is triggered.
+
+4. Role of hashCode() and equals():
+A. hashCode():
+hashCode() generates an integer hash code for an object.
+
+String key = "John";
+int hash = key.hashCode();
+HashMap uses this hash code to calculate the bucket index.
+
+Remember => hashCode() helps HashMap find the bucket.
+
+B. equals() => equals() checks whether two keys are logically equal.
+If you override equals(), you should also override hashCode().
+
+VVM(IMP) 100% Interview
+Internal Working Of HashMap:
+---------------------------
+
+ Map<Integer, String> map = new HashMap<>();
+ map.put(101, "Mauli");
+
+ 1. when we create a HashMap Object of object internally 16 Array of Bucket will be created.
+
+ 2.When we pass key-value pair to the put() method, then put() method internally call putVal(key) method,
+   and pass key to the putVal() method.
+
+
+ 3. putVal() method internally call to the hash(key) method and pass the key.
+
+ 4. hash() method internally call to hashcoed() method by using the key => just like key.hashcode();
+    To callulate hashcode of our key.(hashcode return for the puvVal() method)
+
+ 5. By Using this hashcode internally putVal() method perform one logical operation to findout index form 0 to 15.
+
+ 6. Doubly LinkedList will be created at this index.
+
+   performing logical operation =>  we will get index(2) assume
+                                        |
+                                        |
+                                        |
+                                   doublu linkedlist will
+                                   be created at this index
+                                        |
+                                        |
+                                    that index(2) contain
+                                    => hashcode - 234455
+                                    => Key    - 101
+                                    => value  -Mauli
+                                    => Next Node Address - Null
+
+1. hashCode(): A Java method that returns an integer.
+2. Hash: The result obtained after HashMap performs its hash-spreading calculation on the hashCode.
+3. Bucket Index: The array position where HashMap stores the Key-Value pair.
+
+Internal Working Of get() method :
+-----------------------------
+
+map.get(101);
+1. HashMap receives the key 101.
+2. Calculate hash using hashCode() => key.hashCode();
+3. Calculate bucket index => index = (n - 1) & hash;
+3. Search the bucket and compare keys using equals()
+4.If the matching key is found: It returns , If the key is not found, get() returns null
+
+
+
+How is Hash Collision Occurred and Resolved?
+
+(Before Java 8) :
+=> It is possible that more than one key can have same hashcode.
+=> Then the keys having same hashcode will be fighting for same bucket index in table[].
+In such cases, all key-value pairs fighting for the same bucket index are chained together as linked list
+This is called chaining. (to Overcoem use LinkedList)
+
+(form java 8) :
+if this linked list grows beyond certain limit then that linked list is converted to a balanced binary search tree.
+This is called treeification.
+If this binary tree shrinks to a certain limit (due to removal or resizing of HashMap)
+then that binary tree is converted back to linked list. This is called untreeification.
+
+chaining was the preferred method to handle the hash collisions.
+But from Java 8, treeification is also added to improve the performance.
+it prevents unnecessary tree creation for small maps.
+
+To implement the treeification and untreeification, three more fields are added to HashMap from Java 8.
+
+treeify_threshold :
+------------------
+
+It is the maximum number of nodes (key-value pairs) that a linked list can have.
+If the number of nodes in a linked list exceeds this limit, that linked list is converted to binary search tree.
+By default, it is 8.
+
+untreeify_threshold :
+---------------------
+
+It is the minimum number of nodes that a binary tree must have.
+If the number of nodes in a binary tree comes under this limit then that binary tree is converted back to linked list.
+By default, it is 6.
+
+min_treeify_capacity :
+----------------------
+
+It is the minimum capacity that an array of buckets (table[]) must have
+before a bucket is converted from linked list to binary tree. it is 64.
+
+
+

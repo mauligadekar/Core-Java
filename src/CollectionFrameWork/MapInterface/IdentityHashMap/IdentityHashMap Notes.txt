@@ -1,0 +1,73 @@
+IdentityHashMap in Java:
+
+=> IdentityHashMap in Java is a concrete class that is similar to HashMap
+=> IdentityHashMap is a special Map implementation in Java where keys are compared using == instead of equals().
+=> It belongs to the java.util package.
+
+This means:
+Two keys are considered equal only if they refer to the same object in memory
+Even if two different objects have the same content, they are treated as different keys
+
+What is IdentityHashMap?
+An IdentityHashMap is a hash table–based Map implementation that:
+
+=> Uses reference equality (==) for comparing keys
+=> Uses System.identityHashCode() instead of hashCode()
+=> Allows null keys and null values
+=> Is not synchronized
+=> Is faster in some specialized cases (like object identity tracking)
+
+Featrures Of IdentityHashMap:
+=> Used refrence Equality ==
+=> Allow Duplicate Key with the same value.
+=> No HashCollision Based content
+=> good for framework and low lwvel Use
+-=> Not for daly use
+
+Constructors of IdentityHashMap:
+
+1. Default Constructor
+IdentityHashMap<>(); => Creates an empty IdentityHashMap.
+
+2. With Initial Capacity
+IdentityHashMap<>(32); => Sets initial size for better performance.
+
+3. From Another Map
+IdentityHashMap<>(existingMap); => Copies entries from another Map into IdentityHashMap.
+
+Common Methods of IdentityHashMap:
+
+putAll() => 	         Copies all entries from another map.
+
+clone()	 =>              Creates a shallow copy of the IdentityHashMap.
+
+equals(Object o) => 	 For IdentityHashMap, equals() compares entries normally (value-equal),
+                         but internal comparison still uses == for keys.
+
+hashCode()  =>        	 Returns a hash code of the map. (IdentityHashMap uses identityHashCode() internally.)
+
+Difference Between HashMap vs IdentityHashMap:
+
+1. In HashMap We use equal() method to compare Key.
+1. In IdentityHashMap We use == operator to comapre Key.
+
+2. Keys with same content considered same in HashMap.
+2. keys considered equal or same only if they refer to the same object in memory.
+
+3.Duplicate-keys are Not allowed in HashMap.
+3. Allowed (if different objects)
+
+4. We Uses hashCode() Method in HashMap
+4. We use identityHashCode() Method
+
+5. Performance	Slightly slower due to equals/hashCode
+5. Faster key comparison
+
+=> It is useful when you need to track object identity, not object value.
+
+Perfect for:
+
+serialization frameworks
+caching by reference
+tracking visited objects
+graphs / tree processing

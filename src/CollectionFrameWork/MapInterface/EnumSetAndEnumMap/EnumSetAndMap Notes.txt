@@ -1,0 +1,64 @@
+What is EnumSet?
+It stores enum constants using a bit-vector representation, making it extremely fast and memory-efficient.
+
+Works only with Enums --> Cannot store any other type.
+
+Backed by Bit Vector --> Highly optimized for speed and memory.
+
+Natural Ordering --> Order follows the enum declaration.
+
+Null Not Allowed --> Adding null → NullPointerException.
+
+Very Fast (O(1) operations) --> Faster than HashSet for add, remove, and contains.
+
+Common EnumSet Methods:
+
+EnumSet.of()	              Create a set with selected enum constants
+EnumSet.allOf()	                     Includes all enum constants
+EnumSet.noneOf()	           Creates an empty EnumSet of given enum type
+EnumSet.range(e1, e2)	              Includes values from e1 → e2
+EnumSet.complementOf()	           Returns all enums not in the given set
+add() / remove()	                     Add or remove an element
+contains()	                               Check if element exists
+
+When to Use EnumSet?
+
+=> You need to store multiple enum values
+=> You want fast and memory-efficient operations
+=> You need range or complement functionality
+=> The order must follow enum declaration
+
+Limitations of EnumSet
+=> Works only with enum types
+=> Null not allowed
+=> Not thread-safe
+
+What is EnumMap? =>  5.0 version and present in java.util.EnumMap package.
+
+EnumMap is a specialized Map implementation where keys must be enum constants.
+It is backed internally by a simple array, making it faster and lighter than HashMap whenever the keys are enums.
+
+=> Keys must be enum type
+=> Values can be any type
+=> Internally backed by an array, making it extremely fast
+=> Maintains natural ordering of keys (enum declaration order)
+=> Null keys not allowed, null values allowed
+
+Mrhods :
+
+   put(key, value)  => 	Adds a key–value pair
+   get(key)         => 	Gets the value
+   containsKey(key) => 	Checks if key exists
+   remove(key)	    => Removes an entry
+   entrySet()	    => Returns all entries
+   size()	        => Returns total number of entries
+
+
+Difference :
+Feature                   	EnumSet                               	EnumMap
+
+Stores	               Only enum values	                      Key = Enum, Value = Any type
+Internal structure	     Bit-vector                               	Array-based
+Order	               Natural order of enums	                Natural order of enum keys
+Performance	               Very fast	                                 Fast
+Use-case	          Representing group of enum constants	          Mapping enum → value

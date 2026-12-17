@@ -1,0 +1,55 @@
+WeakHashMap in Java :JDK 1.2
+
+class that provides another Map implementation based on weak keys
+present in java.util.WeakHashMap.
+
+=> entry in a WeakHashMap will be automatically removed from the map by the garbage-collector
+   when its key is unused.
+
+Features of WeakHashMap:
+1. Garbage collector may remove keys and their associated values from the WeakHashMap at any time in java.
+
+2. It enables us to store data in form of key-value pairs in java.
+
+3. Java WeakHashMap does not allow storing duplicate keys.
+
+4. It allows to insert only one null key in the map but several null values can be added.
+
+5. WeakHashMap does not maintain insertion order in java.
+
+6. WeakHashMap in Java is not synchronized. So, it is not thread-safe.
+
+Internal Working of WeakHashMap in Java:
+
+WeakHashMap uses a weak reference to hold keys. An object can have both weak and strong (normal) references.
+If an object has a strong reference, it can never be garbage collected.
+
+weak reference does not prevent an object from being garbage collected.
+
+WeakHashMap periodically checks objects that have weak references.
+A weak reference signifies that the key is no longer used by anyone and is collected GC.
+Then WeakHashMap removes the associated entry from the map.
+
+WeakHashMap Methods in Java:
+
+1. Methods inherited from class java.util.AbstractMap are:
+
+clone()
+equals()
+hashCode()
+toString()
+
+2. Methods inherited from class java.lang.Object are:
+
+finalize()
+getClass()
+notify()
+notifyAll()
+wait()
+
+When to Use WeakHashMap in Java?
+
+=> Want to remove keys and their associated values automatically by garbage-collector when keys are no longer in use.
+=> Don’t care about insertion order in Java.
+=> Can use when we are not working in a multithreading environment in Java.
+

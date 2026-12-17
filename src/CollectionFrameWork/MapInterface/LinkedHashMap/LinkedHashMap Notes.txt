@@ -1,0 +1,16 @@
+ LinkedHashMap :JDK 1.4 version.
+
+LinkedHashMap in Java is a concrete class that is HashTable and LinkedList implementation of Map interface.
+It stores entries using a doubly-linked list.
+This class extends the HashMap
+
+2. Insertion order is not preserved in the HashMap because it is based on the hashCode of Key.
+LinkedHashMap =>  the insertion order of elements is preserved because it is based on the Key insertion order,
+
+=> Adding, removing, and finding entries in a LinkedHashMap is slightly slower.
+
+When to Use LinkedHashMap in Java?
+
+LinkedHashMap can be used when you want to preserve the insertion order.
+Java LinkedHashMap is slower than HashMap but it is suitable when more number of insertions and deletions happen.
+

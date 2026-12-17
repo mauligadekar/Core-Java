@@ -1,0 +1,59 @@
+What is an Enum in Java?
+
+An enum is a special data type in Java that defines a fixed set of named constants.
+It is used when you know all the possible values at compile time.
+
+Ex.
+enum Day {
+    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+}
+
+Why Do We Use Enums?
+
+=> Prevents invalid values
+=> Reduces errors caused by strings or integers
+=> Supports switch-case
+=> Thread-safe by default
+=> Can include fields, methods, and constructors
+=> More structured than public static final constants
+
+Enum is a Special Type in Java
+Internally, every enum:
+
+=> Extends java.lang.Enum
+=> Is treated like a final class
+=> Cannot extend any other class
+=> Can implement interfaces
+
+Built-in Enum Methods:
+
+Method	                    Description
+values()	                Returns all enum constants
+valueOf(String name)	    Returns constant with given name
+ordinal()	                Returns index (0-based)
+name()	                    Returns constant name
+
+=> Enums Can Have Custom Methods
+=> Enums Can Implement Interfaces
+
+Enum Best Practices
+
+Use UPPERCASE for enum constants
+Use enums instead of static constants
+Don't overuse fields unless necessary
+Use EnumSet and EnumMap for performance
+Use switch-case for clean conditional logic
+
+
+   Summary of Enum Types in Java
+   Enum Type	                                      Description
+   Simple Enum	                                    Constants only
+   Enum with Fields	                               Store extra data
+   Enum with Methods	                            Add behavior
+   Enum with Abstract Methods	                Different behavior per constant
+   Enum with Constructor	                      Initialize constants
+   Enum Implementing Interface	                      Add contract
+   Nested Enum	                                     Enum inside class
+   Enum with main()                               	Runnable enum
+   Enum Singleton	                                Best Singleton
+   Enum with Multiple Fields	                 Complex domain models
