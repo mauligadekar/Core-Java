@@ -123,7 +123,7 @@ Difference between Iterator and ListIterator:
 3. It is known as a uni-directional iterator.
    It is also known as bi-directional iterator.
 
-4. Iterator supports only read and delete operations.
+4. Iterator supports only read and remove operations.
    ListIterator supports all the operations such as read, remove, replacement, and the addition of the new elements.
 
 5. We can get the Iterator object by calling iterator() method.

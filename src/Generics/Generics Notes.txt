@@ -1,0 +1,173 @@
+Without Generics :
+
+No Type safety
+Manual casting
+No Compile Time checking
+
+type safty:
+Arrays are a type safe but the collection are not a type safe.
+
+=> In ArrayList if we try to add any diffferent types of elements we wont get any compile time error but at runtime,
+   we will get the Exception.
+
+=> so thats why collection are not safe to use with respect to type, means collection are not a type safe.
+
+=> Purpose of generics is to provide the type safty to collection.
+
+type casting :
+-------------
+
+ArrayList list = new ArrayList()
+list.add("mauli");
+
+String name = list.get(0); error Incompatable type
+
+String name = (String)list.get(0); now it will become valid
+
+Explicit typecasting to overcome this problem we should go for the generics;
+
+=> whle retriving the Array we do not need to perform the type casting bcoz
+    there is gurantee for type of elements present inside the Array.
+
+=> by using generics in collection at the time of retriving we are not require to perform the type casting.
+  ArrayList<String> l = new ArrayList<>();
+  l.add("Mauli");
+
+  String name = l.get(0);
+
+=> in collection no gurantee for type of elements so explicit type casting is required
+
+----ArrayList<Object> l = new ArrayList<String>(); --- incompatable type error
+
+polymorphasim concept is applicable only for the base type but not for the parameter type
+(usage of parent refrence to hold child object is concpept of ploymorphasim)
+
+Even though String is a subclass of Object, ArrayList<String> is not considered a subclass of ArrayList<Object>.
+Java enforces this rule to protect type safety at runtime.
+
+By rejecting ArrayList<Object> l = new ArrayList<String>(); at compile time,
+Java guarantees that a list of Strings can never be corrupted with non-String objects.
+
+Generics in Java:
+
+Java Generics adds type safety to the code. Using generics, we can hold only a single type of object.
+It does not allow to store other types of objects. Without Generics, we can store all types of objects
+
+=> It helps to detect and fix errors at compile time rather than runtime.
+=> Java permits to define generic classes, interfaces, and methods from Java 1.5 version.
+=> Java Generics work only with objects. cannot be primitive types such as int, float, char, etc.
+
+What Are Generics in Java?
+
+Generics let you define classes, interfaces, and methods with a type parameter (T, E, K, V),
+which is replaced with a concrete type when used.(T- Type, E-Element, K- Key, V-Value)
+
+Example:
+
+List<String> list = new ArrayList<>();
+list.add("Hello");
+// list.add(123); //  Compile-time error
+
+Without generics, ArrayList can store any Object, which may cause runtime errors.
+
+why Generics:
+
+collection classes could hold any type of object.
+While retrieving an element from the collection, we need to type cast explicitly.
+
+Benefits of Generics:
+
+Type Safety: Catch errors at compile-time, preventing ClassCastException.
+
+No Type Casting: Avoid explicit casting when retrieving objects.
+
+Generic Classes:
+----------------
+A generic class works with any object type.
+Parameterized classes are nothing but the Genercs classes
+=> Based on our requirement we can define our own generics classes.
+why generics classes => catching wrong-type mistakes at compile time instead of crashing at runtime.
+
+from java 1.5v generics version of ArrayList class is declerad as follows
+
+class Box<T> { //  one or more type parameters
+    //  These type parameters are placeholders that are replaced with specific types when the class is instantiated.
+
+  add(T K)
+   T get(int index)
+    }
+
+=> Based on our requiremnt T will be replaced with our provided type
+
+Ex String type
+
+class Box <String>{
+
+add(String s)
+
+String get(int index)
+}
+---------------------------------------------------------------------------
+
+class Test<T>{
+}
+
+here we can pass any type of parameter no restriction, hence it is unbonded
+we can pass number of parameter by seprating then with commas
+Bounded Type Generics
+-------------------
+
+Bounded Types :
+Sometimes, you want to restrict generic types.
+
+class Test <T extends Number>
+
+we can pass any type(T) which should be child of Number like => Integer, Float, Double
+we can bound the type parameter for particular range using extends kaywords.
+
+Generics Method and Wildcard(?) character  or role of wildchard character ?
+-----------------------------------------
+=> Wildcards (?) allow flexibility in method parameters:
+
+1) m1(ArrayList<String>  s) => we can call this method by ArrayLisgt od type String.
+
+2) m1(ArrayList<?> s)
+{
+s.add(10.5) => not valid
+s.add(null); => valid
+}
+=> we can call this method by passing ArrayList of any type
+
+=> here within the method we can add only null => s.add(null);
+   why null => null is valid value for any type
+
+3)m1(ArrayList<? extends x> s) =>
+x => can be calss or interface
+if x is a class => we can call this method using ArrayList of x type or its child classes
+if x is a interface => we can call this method using ArrayList of x type or its implementation classes
+
+
+4) m1(ArrayList<? super x> s){
+   s.add(x) => we can add x type of object
+   s.add(null);
+}
+x => can be calss or interface
+if x is a class => we can call this method using ArrayList of x type or its super classes
+if x is a interface => we can call this method using ArrayList of x type or super calss of x type of its implementation casses.
+
+Wildcard	          Meaning	           Example
+<?>             	Any type	          List<?> list
+<? extends T>	    T or subclass	      List<? extends Number>
+<? super T>	       T or superclass	     List<? super Integer>
+
+Method Level Type safty :
+We can delcear the type parameter either class level or method level
+we ccan declear the type parameter just befor the return type
+
+class Test {
+
+public <T> void m1(T Obj)
+
+=> we can use T anywhere within the method based on our requirement.
+}
+

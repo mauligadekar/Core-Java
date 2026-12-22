@@ -1,0 +1,216 @@
+
+ ConcurrentHashMap:
+ ------------------
+
+=> ConcurrentHashMap is a high-performance, thread-safe version of HashMap designed for concurrent access by multiple threads.
+=> It is part of the java.util.concurrent package and introduced in Java 5 as part of the Java Concurrency API.
+
+=> it does not throw ConcurrentModificationException when modified during iteration and
+=> provides better performance than synchronized HashMap or Hashtable.
+
+ What is ConcurrentHashMap?
+
+ A ConcurrentHashMap is a thread-safe hash table that supports:
+
+ => Multiple threads reading/writing concurrently without corrupting data.
+ => Thread-safe operations without locking the entire map.
+ => Atomic operations for putIfAbsent, compute, merge.
+ => Fail-safe iterators (weakly consistent).
+ => No null keys or null values.
+
+ Key Points:
+ Part of the Java Collections Framework (java.util.concurrent).
+ High performance under concurrent access.
+ Ideal for multi-threaded applications like caches, session stores, or shared counters.
+
+ Implements:
+ ConcurrentMap<K, V>
+ Serializable
+ Cloneable
+
+ Hierarchy:
+ Map ->interface
+   ConcerrentMap -> interface
+        ConcerrentHashMap -> Class
+
+ Features of ConcurrentHashMap in Java :
+ ---------------------------------------
+
+ 1. Thread-Safe
+    Designed for concurrent access by multiple threads.
+    Multiple threads can read and write without corrupting the data.
+
+ 2. High Performance
+    Uses fine-grained locking (segment/bin-level) in Java 8+, instead of locking the entire map.
+    Reads are mostly non-blocking, allowing high throughput.
+
+ 3. No Null Keys or Values
+    Unlike HashMap, it does not allow null keys or null values.
+    Using null will throw NullPointerException.
+
+ 4. Implements Map Interface
+    Fully compatible with Map<K, V> interface methods.
+    Supports all typical map operations.
+
+ 5. Iterator is Weakly Consistent
+    Iterators do not throw ConcurrentModificationException.
+    Reflects the state of the map at some point during or after iteration, but may not include all updates.
+
+ 6. Atomic Operations
+    Supports atomic methods like putIfAbsent(), compute(), replace(), and merge().
+    Helps avoid explicit synchronization when performing conditional updates.
+
+ 7. Segmented Locking / CAS
+    Java 7: used segment-based locks.
+    Java 8+: uses CAS operations + synchronized bins, improving concurrency.
+
+ 8. Fail-Safe Iteration
+    Safe to iterate while other threads are updating the map.
+    Iterators never fail due to concurrent updates.
+
+ 9. Supports High Concurrency Level
+    Can be tuned for expected number of concurrent updates.
+    Default concurrency level is 16 (Java 7), optimized internally in Java 8+.
+
+ 10. Memory Efficient
+     Only locks small portion of the map during updates, reducing contention and overhead.
+
+ 11. Lambda-friendly (Java 8+)
+     Supports forEach(), compute(), merge(), and replaceAll() with lambda expressions.
+
+
+ConcurrentHashMap vs HashMap vs Hashtable:
+--------------------------------------------
+
+ Feature	      HashMap	                Hashtable	              ConcurrentHashMap
+ Thread-safe	    No	                   Yes (global lock)	       Yes (segment/bin-level lock)
+ Null keys	       Yes (1 null)	              No	                   No
+ Null values	   Yes	                      No	                   No
+ Iterator	      Fail-fast	                Fail-fast	              Weakly consistent (safe)
+ Performance	  High (single-threaded)	 Low (multi-threaded)	  High (multi-threaded)
+ Lock granularity	None	                  Entire table	            Segment/bin level
+
+ Constructors of ConcurrentHashMap :
+ ----------------------------------
+
+ 1. Default constructor
+ Creates an empty ConcurrentHashMap with:
+
+ Initial Capacity: 16
+ Load Factor: 0.75
+ Concurrency Level: Default (internally decided)
+ ConcurrentHashMap<K,V> map = new ConcurrentHashMap<>();
+
+ 2. Constructor with initial capacity
+ Creates a map with the specified initial capacity, allowing you to pre-size the map to reduce resizing operations.
+
+ ConcurrentHashMap<K,V> map = new ConcurrentHashMap<>(initialCapacity);
+
+ 3. Constructor with initial capacity & load factor
+ Creates a map using:
+
+ Your custom initial capacity
+ Your custom load factor (how full the map can get before resizing)
+
+ ConcurrentHashMap<K,V> map = new ConcurrentHashMap<>(initialCapacity, loadFactor);
+
+ 4. Constructor with initial capacity, load factor, and concurrency level
+
+ Creates a map with custom:
+
+ Initial capacity
+ Load factor
+ Concurrency level → expected number of threads updating the map concurrently
+
+ ConcurrentHashMap<K,V> map = new ConcurrentHashMap<>(initialCapacity, loadFactor, concurrencyLevel);
+
+ Note:
+ Concurrency level was important in Java 7 (segment-based design).
+ In Java 8+, segments are removed & concurrencyLevel is only a hint, not a strict value.
+
+ Java 8 Functional & Atomic Methods (Important)
+ -----------------------------------------------
+ Java 8 introduced several atomic update methods for concurrent maps.
+
+ 17. compute(K key, BiFunction remappingFunction)
+     Atomically updates the value for the key.
+     Useful for counters, aggregations, etc.
+
+ 18. computeIfAbsent(K key, Function mappingFunction)
+     Computes and inserts a value only when the key is missing.
+
+ 19. computeIfPresent(K key, BiFunction remappingFunction)
+     Updates the value only when the key already exists.
+
+ 20. merge(K key, V value, BiFunction remappingFunction)
+     If the key exists → merges the old and new values using the function.
+     If the key does NOT exist → adds the value.
+     This is atomic and very useful for grouping data.
+
+
+ Java 8 Bulk / Parallel Operations
+ ----------------------------------
+ These methods allow scalable parallel processing on large maps.
+
+ 21. forEach(BiConsumer action)
+     Applies an action to each entry in a thread-safe manner.
+
+ 22. forEach(long parallelismThreshold, BiConsumer action)
+     Runs forEach in parallel if the map size is above the given threshold.
+
+ 23. search(long parallelismThreshold, BiFunction searchFunction)
+     Searches for a value in parallel.
+     Stops as soon as a result is found.
+
+ 24. reduce(long parallelismThreshold, BiFunction reducer)
+     Reduces all map values into a single result (parallel reduction).
+
+ 25. reduceEntries(), reduceKeys(), reduceValues()
+     Special versions of reduce focusing only on:
+ Keys
+ Values
+ Entries
+ Additional Utility Methods
+
+ 26. newKeySet()
+     Creates a thread-safe Set backed internally by ConcurrentHashMap.
+
+ 27. newKeySet(int initialCapacity)
+     Same as above but with a custom initial capacity.
+
+ 28. keys()
+     Returns an Enumeration of keys (legacy style).
+
+ 29. elements()
+     Returns an Enumeration of values (legacy style).
+
+
+ Time Complexity
+ ----------------
+ Operation	       Average	       Notes
+ get()	            O(1)	     Constant time with hashing
+ put()          	O(1)	     Amortized, uses CAS
+ remove()         	O(1)	      Fast deletion
+ containsKey()	    O(1)	      Constant lookup
+ iteration	        O(n)	   Iterates all elements
+
+ Advantages
+ -----------
+ High-performance, thread-safe map.
+ Does not block readers while writing.
+ Supports fail-safe iterators.
+ Atomic operations using putIfAbsent, compute, merge.
+ Great for multi-threaded applications.
+
+ Disadvantages
+ -------------
+ Slightly higher memory overhead than HashMap.
+ Does not allow null keys or values.
+ More complex internal structure than a simple HashMap.
+
+ Real-World Use Cases-
+ ---------------------
+ Multi-threaded caches.
+ Shared counters or lookup tables.
+ Session storage in web applications.
+ Thread-safe data sharing in concurrent apps.

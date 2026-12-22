@@ -1,0 +1,21 @@
+
+ArrayDeque in Java is a concrete class that creates a dynamic array (resizable array)
+to store its elements from both sides of the queue.
+It provides a resizable-array implementation of deque interface
+
+Features of ArrayDeque:
+
+1. Java ArrayDeque class provides a resizable array implementation of Deque interface.
+
+2. It has no capacity restrictions. So, it can grow according to the need to handle elements added to the collection.
+
+3. Array deque is not synchronized. That means it is not thread-safe.
+
+4. Null elements are restricted in the ArrayDeque.
+
+5. ArrayDeque class performs faster operations than Stack when used as a stack.
+
+6. ArrayDeque class performs faster operations than LinkedList when used as a queue.
+
+7. The iterators returned by array deque class are fail-fast:
+If the deque is modified during iteration, the iterator will generally throw an exception named ConcurrentModificationException.

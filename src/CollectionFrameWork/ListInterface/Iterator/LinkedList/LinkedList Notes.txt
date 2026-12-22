@@ -1,4 +1,5 @@
 LinkedList:
+
 ➲ LinkedList uses a doubly linked list internally to store a group of elements.
 
 ➲ Each node contains three fields: a data field that stored in the node,

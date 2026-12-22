@@ -1,0 +1,93 @@
+Legacy Collections in Java – Vector, Stack, Hashtable, Properties & More
+
+Legacy Collections are the oldest data structure classes in Java,
+created before Java 1.2—before the modern Collection Framework was introduced.
+
+All legacy classes are available in the java.util package.
+
+=> Vector
+=> Stack
+=> Hashtable
+=> Properties
+=> Enumeration (legacy iterator)
+
+These classes:
+
+=> Are synchronized (thread-safe by default)
+=> Belong to JDK 1.0
+=> Have older method names like addElement()
+=> Use Enumeration instead of Iterator
+=> Are slower than modern alternatives
+=> Still supported—but not recommended for new projects
+
+1. Vector (Legacy List Implementation)
+
+What is Vector?
+Vector is a dynamic array similar to ArrayList, but it is synchronized, making it thread-safe but slower.
+
+Iterable
+   └── Collection
+          └── List
+                └── Vector
+Key Points:
+
+=> Maintains insertion order
+=> Allows duplicates
+=> Thread-safe → slower than ArrayList
+=> Part of List hierarchy
+
+2. Stack (Legacy LIFO Implementation)
+
+What is Stack?
+Stack is a legacy LIFO (Last-In-First-Out) data structure that extends Vector.
+
+Key Points:
+
+Built on top of Vector
+Fully synchronized
+Works on push/pop operations
+
+Modern Replacement:
+Use ArrayDeque instead (much faster and recommended).
+
+3. Hashtable (Legacy Map Implementation)
+
+What is Hashtable?
+Hashtable is a synchronized Map implementation that stores data in key-value pairs.
+
+Map
+   └── Hashtable
+
+Key Points:
+
+Thread-safe
+Does not allow null key or null values
+Slower than HashMap
+Legacy alternative to HashMap
+
+Modern Replacement:
+Use HashMap or ConcurrentHashMap (better performance).
+
+4. Enumeration (Legacy Iterator)
+
+What is Enumeration?
+Enumeration is an old interface used to iterate over legacy classes like Vector and Hashtable.
+
+Key Points:
+
+Forward-only traversal
+Cannot remove elements
+Used only in legacy classes
+Replaced by Iterator & ListIterator
+
+Why Are They Called "Legacy"?
+
+
+=> created before the modern Collection Framework
+=> Use old method names (addElement(), removeElement())
+=> Use Enumeration instead of Iterator
+=> Are synchronized by default → slower
+=> Have outdated design
+=> Replaced by newer classes like ArrayList, HashMap, ArrayDeque
+
+

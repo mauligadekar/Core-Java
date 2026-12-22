@@ -34,6 +34,7 @@ The Java Collection Framework is a set of interfaces, classes, and methods that 
 
 4. Advantages of the Collection Framework
 Advantage	                                   Explanation
+
 Dynamic sizing	                                Collections like ArrayList grow automatically
 Ready-made methods	                            Add, remove, search, sort, etc.
 Reusability	                                    Use predefined implementations

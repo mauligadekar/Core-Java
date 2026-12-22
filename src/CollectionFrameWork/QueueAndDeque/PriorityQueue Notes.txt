@@ -1,0 +1,109 @@
+PriorityQueue in Java – Ordering, Methods, and Examples:
+
+PriorityQueue in Java:
+
+A PriorityQueue in Java is a special type of queue where elements are ordered based on priority, not insertion order.
+It is part of the java.util package and implements the Queue interface.
+
+What Is PriorityQueue?
+A PriorityQueue arranges elements in natural ordering (ascending order for numbers, alphabetical for strings)
+unless a custom Comparator is given.
+
+Not FIFO
+Ordered by priority
+Backed internally by a binary heap (min-heap)
+Fast for insertion & removal
+
+Example:
+If you insert → 30, 10, 20
+PriorityQueue stores → 10, 30, 20 (internally, heap structure)
+
+Where PriorityQueue Fits in Hierarchy
+
+Iterable
+   └── Collection
+          └── Queue
+                └── PriorityQueue
+
+Key Features of PriorityQueue:
+
+=> Orders elements by priority (default: natural order)
+=> Does NOT allow null
+=> No random access (like list.get())
+=> Not thread-safe
+=> Duplicates allowed
+=> Uses min-heap internally
+=> Head = smallest element (highest priority)
+
+Important Methods:
+
+boolean offer(E e)
+Adds an element to the queue. Returns true on success.
+
+boolean add(E e)
+Adds an element. Throws exception if it fails.
+
+E peek()
+Returns the highest priority element (head) without removing it.
+Returns null if empty.
+
+E element()
+Same as peek() but throws an exception when empty.
+
+E poll()
+Removes and returns the head (highest priority).
+Returns null if empty.
+
+E remove()
+Removes and returns the head.
+Throws exception if empty.
+
+
+Internal Working :
+
+=> Uses Binary Heap
+=> Stored in an array internally
+=> Head contains minimum element
+=> Insert → O(log n)
+=> Remove → O(log n)
+=> Peek → O(1)
+
+When to Use PriorityQueue?
+
+Scheduling tasks
+Dijkstra’s shortest path
+CPU job scheduling
+Managing real-time queues
+Handling messages by priority
+Event-driven simulations
+
+
+ Queue VS  PriorityQueue
+
+ Ordering Rule:
+ Queue: Maintains insertion order.
+ PriorityQueue: Maintains priority order (natural or custom comparator).
+
+ Removal Type:
+ Removes the first inserted element.
+ Removes the highest-priority element.
+
+ Internal Working
+ Usually backed by LinkedList or ArrayDeque.
+ Internally implemented using a Binary Heap.
+
+ Performance (Insertion/Removal)
+ O(1) in most implementations.
+ O(log n) because heap needs reordering.
+
+ Use Case
+ Simple FIFO operations (queueing tasks, buffering).
+ Priority-based tasks (task scheduling, algorithms like Dijkstra, Huffman).
+
+ Custom Sorting
+ Not supported.
+ Supported using Comparator.
+
+ Examples
+ LinkedList, ArrayDeque, PriorityQueue (as Queue), etc.
+ PriorityQueue (only one implementation).

@@ -1,0 +1,79 @@
+Fail-Fast vs Fail-Safe Iterators in Java:
+
+Iterators in Java behave differently when the underlying collection is modified during iteration.
+This difference creates two important types:
+
+=> Fail-Fast Iterators
+=> Fail-Safe Iterators
+
+Understanding these behaviors is very important for interviews and real-world multithreaded applications.
+
+Fail-Fast Iterators:
+
+A Fail-Fast Iterator immediately throws a ConcurrentModificationException if the collection is structurally modified
+during iteration (other than using iterator.remove()).
+
+Found In (Non-Concurrent Collections)
+Fail-fast iterators are used in normal Java collections:
+
+ArrayList
+LinkedList
+HashSet
+LinkedHashSet
+TreeSet
+HashMap (via keySet(), values(), entrySet())
+LinkedHashMap
+TreeMap
+Vector (modern iterator)
+These belong to the java.util package.
+
+
+How to Use Fail-Fast Safely?
+=> Use iterator.remove(), not list.remove():
+ => This avoids fail-fast exception because removal happens through the iterator itself.
+ => Faster (no copy is created)
+
+
+ 2. Fail-Safe Iterators:
+
+A Fail-Safe Iterator does not throw exceptions even if the collection is modified during iteration.
+
+ Why?
+ Because it works on a copy (snapshot) of the underlying collection.
+
+Found In (Concurrent Collections)
+Fail-safe iterators come from the java.util.concurrent package:
+
+ConcurrentHashMap
+CopyOnWriteArrayList
+CopyOnWriteArraySet
+ConcurrentSkipListMap
+ConcurrentSkipListSet
+These collections are designed for multithreading.
+
+How Fail-Safe Works Internally:
+
+Creates a clone or snapshot copy of the collection
+Iterator works on the copy, not the original
+Original collection can be safely modified during iteration
+Does not throw ConcurrentModificationException
+Changes made during iteration are NOT visible to the iterator
+
+Characteristics of Fail-Safe:
+
+=> No ConcurrentModificationException
+=> Safe in multi-threaded environments
+=> Allows modification during iteration
+=> Slower due to copying
+=> The iterator does not reflect new changes
+=> Thread-safe
+
+
+ Fail-Fast vs Fail-Safe Iterators difference :
+
+Feature	               Fail-Fast Iterator                    	      Fail-Safe Iterator
+Works on	           Original collection	                          Copy of collection
+Throws exception?	    Yes, ConcurrentModificationException	           No
+Safety	                  Not thread-safe	                              Thread-safe
+Performance	                 Faster	                                 Slower (due to copy)
+Used in	                   Normal Collections	                         Concurrent Collections

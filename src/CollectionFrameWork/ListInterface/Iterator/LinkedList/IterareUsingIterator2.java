@@ -1,4 +1,4 @@
-package CollectionFrameWork.ListInterface.LinkedList;
+package CollectionFrameWork.ListInterface.Iterator.LinkedList;
 
 import java.util.Iterator;
 import java.util.LinkedList;

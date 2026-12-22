@@ -57,7 +57,7 @@ public class ArrayListMethods {
         // 11. isEmpty() - Checks whether the list is empty
         System.out.println(names.isEmpty()); // false
 
-        // 12. boolean addAll(Collection c):  -  used to add a group of elements in a particular collection at the end of the list.
+        // 12. boolean addAll(Collection c):  - used to add a group of elements in a particular collection at the end of the list.
         List<String> moreNames = Arrays.asList("Sneha", "Kiran");
         names.addAll(moreNames);
         System.out.println(names); // [Mohan, Amit, Rahul, Sneha, Kiran]

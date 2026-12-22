@@ -1,0 +1,10 @@
+SortedMap:  1.2 version.
+
+The entries in the map are maintained in sorted ascending order based on their keys.
+It is present in java.util.SortedMap package.
+
+NevigablMap: 1.6 version : subinterface of SortedMap interface
+
+NavigableMap interface (commonly implemented using TreeMap) extends SortedMap to provide navigation methods that
+return the closest matches for given search targets.
+It is present in java.util.NavigableMap package.

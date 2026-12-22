@@ -19,13 +19,19 @@ public class Synchronization implements Runnable {
     // this is method level synchronization
     public synchronized void run(){ // only one thread can execute particular block of code
 
-        // this is block level synchronized
-        synchronized (this){ // this keywordss refer to the currect object or thread
+        for(int i = 0; i < 3; i++){
+               System.out.println("Counter is " + i + " Currently executing thread " +Thread.currentThread().getName());
 
-            for(int i = 0; i < 3; i++){
-                System.out.println("Counter is " + i + " Currently executing thread " +Thread.currentThread().getName());
+
+        // this is block level synchronized
+//        synchronized (this){ // this keywordss refer to the currect object or thread
+//
+
+//            for(int i = 0; i < 3; i++){
+//                System.out.println("Counter is " + i + " Currently executing thread " +Thread.currentThread().getName());
+////
             }
         }
 
     }
-}
+

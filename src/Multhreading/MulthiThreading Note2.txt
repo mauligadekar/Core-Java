@@ -139,6 +139,7 @@ Difference between wait() and sleep() in Java:
 5. wait is a non-static method while sleep is a static method.
 
 Daemon Thread in Java:
+
 A Daemon Thread is a background thread in Java that provides services to user threads.
 JVM does not wait for daemon threads once all user threads have terminated.
 

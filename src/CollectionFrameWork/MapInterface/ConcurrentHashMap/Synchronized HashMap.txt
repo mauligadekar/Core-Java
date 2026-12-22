@@ -1,0 +1,90 @@
+
+Synchronized HashMap in Java:
+-------------------------------
+A Synchronized HashMap is simply a thread-safe version of HashMap,
+created using the Collections.synchronizedMap() wrapper method.
+
+=> It ensures only one thread can access the map at a time, providing full synchronization (global lock).
+
+ If multiple threads modify it simultaneously, it may cause:
+
+ Data inconsistency
+ Race conditions
+ ConcurrentModificationException
+ Even structure corruption (in older JVMs)
+ To make a HashMap thread-safe, Java provides:
+
+ Map<K, V> syncMap = Collections.synchronizedMap(new HashMap<>());
+
+ This wraps the HashMap inside a synchronized wrapper.
+ All operations (put(), get(), remove()) become synchronized internally.
+
+ Package:
+ import java.util.Collections;
+ import java.util.HashMap;
+ import java.util.Map;
+
+ How Synchronized HashMap Works Internally:
+ -----------------------------------------
+
+ It uses a single lock for the entire map.
+
+ Simplified internal code:
+
+ public V put(K key, V value) {
+     synchronized (mutex) {
+         return m.put(key, value);
+     }
+ }
+ Effects:
+ Thread-safe
+ Slower when multiple threads operate
+ Only one thread can access any map operation at a time
+
+ Creating a Synchronized HashMap
+ 1. Using Collections.synchronizedMap()
+
+ Drawbacks of SynchronizedHashMap:
+ Weak concurrency => 	Iteration needs manual synchronization
+ Slow	    => Entire map is locked for every operation
+
+ Difference: SynchronizedMap vs ConcurrentHashMap
+ ------------------------------------------------
+
+
+ Feature	                      SynchronizedMap	                                                ConcurrentHashMap
+ Thread Safety	         Thread-safe using global lock	                          Thread-safe using fine-grained locking
+                                                                                      (Java 8+ uses CAS + bins)
+
+ Locking Mechanism	    Locks the entire map for every operation	              Locks only portions (buckets/segments),
+                                                                                     allowing concurrent reads/writes
+
+ Performance	       Slow under heavy concurrency	                   High-performance, scalable under multiple threads
+
+ Null Keys/Values	       Not allowed	                                               Not allowed
+
+ Iteration	               Fail-fast                                       Weakly consistent (does not throw exceptions,
+                         (throws ConcurrentModificationException)                        may reflect some updates)
+
+ Read Operations	     Require lock → slower	                                             Mostly lock-free → faster
+
+ Write Operations	     Single thread at a time	                            Multiple threads can update concurrently
+
+ Use Case	            Simple thread safety for small maps	                    High-performance concurrent applications
+
+
+ When to Use Synchronized HashMap?
+ --------------------------------
+
+ Few threads
+ Small data volume
+ Performance is not critical
+ You need simple, full synchronization
+
+ Avoid it when:
+ --------------
+
+ Many threads
+ High read/write operations
+ You need scalability
+ In such cases, always use ConcurrentHashMap.
