@@ -1,0 +1,17 @@
+
+ CopyOnWriteArraySet in Java
+ ----------------------------
+ CopyOnWriteArraySet is a thread-safe Set implementation in Java that is based on CopyOnWriteArrayList.
+
+ It is part of the java.util.concurrent package and is useful in multi-threaded scenarios
+ where reads are more frequent than writes.
+
+ Difference Between CopyOnWriteArraySet & CopyOnWriteArrayList
+ -------------------------------------------------------------
+ Feature	                      CopyOnWriteArraySet	                                 CopyOnWriteArrayList
+ Interface Implemented	         Set interface	                                     List interface
+ Duplicates Allowed	            No duplicates allowed (Set property)	           Duplicates allowed (List property)
+ Ordering	                  No guaranteed order                                        	Maintains insertion order
+ Underlying Structure	   Backed by CopyOnWriteArrayList internally	                   Backed by array
+ Best Use-case	          Mostly-read sets; where uniqueness is required	   Mostly-read lists; duplicates and order matter
+ Allows null	             Yes, allows one null	                                       Yes, allows multiple nulls

@@ -1,0 +1,236 @@
+
+ BlockingQueue in Java:
+ ---------------------
+
+ A BlockingQueue is a thread-safe queue in Java.
+
+ => The queue is full → producers wait until space becomes available
+ => The queue is empty → consumers wait until an element becomes available
+ => It is part of java.util.concurrent package.
+
+ What is BlockingQueue?
+ A BlockingQueue is a special queue designed for producer–consumer problems.
+
+=> Producers add items
+=> Consumers remove items
+=> If the queue can’t perform the operation (full/empty), it pauses automatically
+=> No need for manual synchronization
+
+ Simple Example:
+
+ BlockingQueue<Integer> queue = new ArrayBlockingQueue<>(5);
+
+ // Producer
+ queue.put(10);  // waits if full
+
+ // Consumer
+ int value = queue.take();  // waits if empty
+
+ Features of BlockingQueue:
+ -------------------------
+
+ Feature	                                                   Description
+
+ Thread-safe	                                   All operations are synchronized internally
+ Blocking operations	                           put() waits if full, take() waits if empty
+ No null values                                     	BlockingQueue does not allow null
+ Ideal for producer–consumer	                          Used in multi-threading applications
+
+
+ Important Methods:
+ -----------------
+ Method	                            Behavior
+ put(e)	                        Inserts element, waits if queue is full
+ take()	                        Removes element, waits if empty
+ offer(e)	                    Inserts without waiting, returns false if full
+ offer(e, time, unit)	             Waits for limited time
+ poll()	                        Removes and returns element, returns null if empty
+ poll(time, unit)	               Waits for limited time
+ remainingCapacity()	             Space left in queue
+
+ BlockingQueue implementations two types :
+ -----------------------------------------
+
+=> Bounded BlockingQueue
+=> Unbounded BlockingQueue
+
+ Bounded BlockingQueue
+ ---------------------
+ A bounded queue has a fixed capacity (maximum size).
+ It cannot grow beyond the given limit.
+
+ Characteristics:
+ Has a maximum limit (e.g., 10 elements)
+ put() blocks when full
+ Great for controlling memory usage
+ Prevents producers from producing too fast
+
+ Example (Bounded)
+ BlockingQueue<Integer> queue = new ArrayBlockingQueue<>(5);
+
+ Unbounded BlockingQueue
+ -----------------------
+ An unbounded queue has no fixed capacity.
+ It can grow until system memory is exhausted.
+
+ Characteristics:
+ No maximum limit
+ offer() never fails due to capacity
+ put() never blocks because capacity never fills
+ Good when producers should never be stopped
+
+ But risk:
+ If producers produce too fast → memory may fill up
+
+ Example (Unbounded)
+ BlockingQueue<Integer> queue = new LinkedBlockingQueue<>();
+
+ When to Use BlockingQueue?
+ --------------------------
+ when your application needs:
+
+=> Thread-safe communication between producer & consumer
+=> Automatic waiting/blocking behavior
+=> Safe handling of tasks in multi-threaded systems
+=> Queues used inside Executor Framework
+
+ Real-World Use Cases:
+
+ Producer–Consumer problem
+ Thread pools
+ Message passing systems
+ Job scheduling
+ Asynchronous logging
+
+  Types Of BlockingQueue:
+  --------------------
+  1. ArrayBlockingQueue
+
+  ArrayBlockingQueue is a fixed-size blocking queue backed by an array.
+
+  If the queue is full, producers wait.
+  If the queue is empty, consumers wait.
+  Type: Bounded (fixed size)
+  Internal Structure: Array
+  Thread Safety: Yes (locks)
+
+  Features:
+  Must specify capacity
+  Optional fairness policy (FIFO fairness)
+  Predictable memory usage
+  Slightly faster for small queues
+
+  Best Use Case:
+  Use it when queue size is known and memory should remain fixed.
+
+  2. LinkedBlockingQueue
+
+  LinkedBlockingQueue can be used as:
+
+  Bounded queue (recommended)
+  Unbounded queue (default almost unlimited)
+  Type: Bounded or Unbounded
+
+  Internal Structure: Linked Nodes
+
+  Features
+  Larger capacity
+  Higher throughput
+  Uses separate locks for put and take → less contention
+  Best Use Case:
+  Use it for high-throughput producer-consumer systems.
+
+  3. PriorityBlockingQueue
+  PriorityBlockingQueue removes elements based on priority, not order of insertion.
+
+  Type: Unbounded
+
+  Internal Structure: Priority Heap (min-heap)
+  Ordering: Natural order OR custom Comparator
+
+  Features
+  Always removes the smallest element first
+  Unbounded → grows automatically
+  Elements must be Comparable or require a Comparator
+  Best Use Case
+
+  Use it when tasks must execute based on priority.
+
+  4. DelayQueue
+
+  DelayQueue holds elements that become available after a specific delay expires.
+
+  Type: Unbounded
+
+  Special Feature: Delayed element availability
+
+  Requirement: Elements must implement Delayed interface
+
+  Features
+  Excellent for scheduling
+  Ideal for caching with expiration
+  Internally uses PriorityQueue for delay order
+  Best Use Case
+
+  Use it for delayed tasks, retry systems, scheduled jobs.
+
+  5. SynchronousQueue
+
+  SynchronousQueue does not store elements.
+
+  Each put() waits for a corresponding take().
+
+  Type: No Capacity (size = 0)
+  Special Behavior: Direct handoff
+
+  Features
+  Producer and consumer meet immediately
+  Used in cached thread pools
+  Extremely fast task handoff
+  Best Use Case
+
+  Use it when one thread hands tasks directly to another (no buffering).
+
+  6. LinkedTransferQueue
+
+  LinkedTransferQueue is an advanced, non-blocking, highly optimized queue.
+
+  It supports:
+
+  transfer(e): instantly hands off element if consumer exists
+  Otherwise, producer waits
+  Type: Unbounded
+
+  Special Feature: transfer() method
+
+  Internal Structure: Linked nodes (high-performance)
+
+  Features
+  Faster than LinkedBlockingQueue
+  Ideal for heavy producer-consumer workloads
+  High throughput
+  Best Use Case
+
+  Use it for high-performance message passing between threads.
+
+  7. LinkedBlockingDeque (BlockingDeque)
+
+  LinkedBlockingDeque is a double-ended blocking queue (Deque + BlockingQueue).
+
+  You can insert/remove from both ends:
+
+  putFirst(), putLast()
+  takeFirst(), takeLast()
+  Type: Bounded / Unbounded
+
+  Internal Structure: Linked Nodes
+
+  Category: Double-ended BlockingQueue
+
+  Features
+  Supports FIFO + LIFO
+  Larger and flexible
+  Useful for work-stealing patterns
+  Best Use Case
+
+  Use it when you need both queue and stack operations in a thread-safe manner.

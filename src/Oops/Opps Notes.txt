@@ -1,0 +1,114 @@
+
+ What is classes and Object:
+
+ Difference between Classes and Objects in Java
+
+ A class is a user-defined data type, whereas an object is an instance of class data type.
+ A class generates objects, whereas an object gives life to a class.
+ Classes do not occupy memory location, but objects occupy memory location.
+ Classes cannot be manipulated due to not available in the memory location, but objects can be manipulated.
+
+ Can we call Class as Data type in Java?
+ Yes, a class is also considered a user-defined data type. This is because a user creates a class.
+
+ For Which Purpose Do We Create Object of Class in Java?
+
+ => everything is done in the form of objects only.
+=> The object provides temporary storage for our data.
+=> By creating an object, we can call the members of one class from another class.
+   To access members of any particular class, we have to create an object of the respective class
+
+  How Many Ways to Create Object in Java:
+
+  Using the new keyword
+  Using Class.forName
+  Using Clone.
+  Using Object Deserialization.
+  Using ClassLoader.
+
+  What is System.out.println()
+
+  1. System is a class that is predefined by the Sun Microsystem.
+
+  2. out is a variable declared in the System class of type PrintStream.
+
+  3. println is a method defined in PrintStream class.
+
+  Object Declaration in Java:
+   process of defining a reference variable of a class type is called object declaration in Java.
+   ClassName objectName;
+
+  Object Initialization in Java:
+  process of assigning initial values to the instance variables of an object is called object initialization in Java.
+  // Initialize the value of variables.
+     String name = "PIET";
+     String city = "Nagpur";
+
+  Object Initialization:
+  Ways to Initialize an Object in Java:
+
+  Initialize object using constructor
+  Initialize object using reference variable
+  Initialize object using method
+  Initialize object using instance block
+
+  Overview of Object Life Cycle in Java:
+  --------------------------------------
+
+  Creation of .class file
+  Class loading into memory
+  Class initialization
+  Object creation (Instantiation)
+  Memory allocation
+  Constructor execution
+  Object usage
+  Object becomes eligible for Garbage Collection
+  Garbage Collection and destruction
+
+  Step 1: Creation of .class File on Disk
+  -----------------------------------------
+  When you write a Java program, it is saved with a .java extension
+  When you compile it, the Java compiler creates a bytecode file named Student.class on the disk.
+  This .class file contains platform-independent bytecode that can run on any system with a JVM installed.
+
+ Step 2: Loading .class File into Memory
+ ---------------------------------------
+  After compilation, the JVM loads the .class file into memory using the ClassLoader subsystem.
+  This process is called class loading, which usually happens when:
+  You create an object of the class.
+  You access a static variable of the class.
+  You call a static method of the class.
+
+ Step 3: Looking for Initialized Static Members of Class
+ -------------------------------------------------------
+ After loading the .class file into memory, JVM looks static members of the class in the program.
+ Static members include:
+ Static variables
+ Static blocks
+ Static methods
+ The JVM initializes values to static variables, method and static blocks.
+
+ Step 4: Object Creation (Instantiation)
+ ----------------------------------------
+ When you create an object using the new keyword,
+ the JVM creates the object in heap memory and the reference variable points to that object.
+ refrence is stored into stack memory if declared inside a method.
+
+ Step 6: Constructor Execution
+ ------------------------------
+ After allocating memory for the object in heap memory,
+ the JVM automatically calls the constructor of the class to initialize the object.
+ The JVM performs the following steps:
+
+ Allocates memory for the object in heap memory.
+ Assigns default values to instance variables (0, null, false, etc.).
+
+ Step 7: Object Usage
+ After object creation, you can use it to access instance variables and methods.
+
+ Step 8: Object Becomes Eligible for Garbage Collection
+ --------------------------------------------------------
+ When the refrence = null the object is eligible for GC
+
+ Student s = new Student(); // object created
+ s = null; // reference set to null

@@ -1,0 +1,96 @@
+Constructor:
+-----------
+ a constructor is a special member of a class used to initialize instance variables of a class.
+ purpose of a constructor is to initialization of data fields of an object in the class.
+
+Characteristics of Java Constructor:
+-------------------------------------
+ 1. Constructor’s name must be exactly the same as the class name in which it is defined.
+ 2. The constructor should not have any return type even void also because if there is a return type,
+    JVM would consider as a method, not a constructor.
+
+ 3. A constructor is automatically called and executed by JVM at the time of object creation.
+ 4. The default values for variables are:
+    a. Numeric variables are set to 0.
+    b. Strings are set to null.
+    c. Boolean variables are set to false.
+ 7. In Java, constructors also provide thread safety,
+    meaning no thread can access the object until the execution of constructor is completed.
+
+ How to Call Constructor in Java
+ ------------------------------
+ There are the following ways to call a constructor in Java.
+
+ A a = new A(); // Here, A is name of class.
+ new A(); // It is calling A() constructor.
+ super();
+ this();
+ class.forName(“com.scientecheasy.A”).newInstance();
+
+ Types of Constructors in Java:
+ ------------------------------
+ Default Constructor
+ Non-parameterized constructor
+ Parameterized Constructor
+
+ Default Constructor in Java
+ ------------------------------
+ A constructor that has no parameter is known as default constructor in Java.
+ When a class does not declare a constructor, Java compiler automatically add default constructor for that class.
+ it is also known as a no-argument constructor in Java.
+
+ Features of Default Constructor
+ -------------------------------
+ (1) When Java compiler adds a default constructor, it also adds super() to call the superclass constructor.
+ (2) Default constructor does not accept any argument value and has no statements in body except super() statement.
+ (3) A default constructor automatically initializes instance variables with default values.
+ (4) The access modifiers of the default constructor should be the same as the access modifier of the class.
+
+ Non-parameterized Constructor in Java:
+ -------------------------------------
+ A constructor which has no parameters but contains statements inside its body is called non-parametrized constructor.
+ We also call it as a non-argument constructor in Java.
+ Using non-parameterized constructor, we can initialize any values for the instance variables.
+
+ Parameterized Constructor in Java:
+ ----------------------------------
+ A constructor that takes one or more parameters and contains statements inside its body
+ is called parameterized constructor in Java.
+
+ To call the parameterized constructor, we need to pass arguments while creating the object.
+ Therefore, parameterized constructor is also called argument constructor in Java.
+
+ In Java, we cannot define two constructors in the same class
+ with the same number of parameters of the same types in the same order.
+
+ Difference between Constructor and Method in Java:
+ --------------------------------------------------
+
+	                     Constructor	                                          Method
+ 1.	Constructor is a special type of method that is 	          Method is used to expose the behaviour of an object.
+    used to initialize the state of an object.
+
+ 2.	It has no return type even void also.	                        It has both void and return type.
+
+ 3.	If we don’t provide any constructor in the class, 	           Method is not provided by the compiler in any case.
+    Java Compiler provides a default constructor for that class.
+
+ 4.	Constructor’s name must be the same as the name of the class.	Method name may or may not be the same name as the class name.
+
+ 5.	The purpose of a constructor is to create an object of a class.	The purpose of a method is to execute the
+                                                                     functionality of the application.
+
+ 6.	They are not inherited by subclasses.	                               They are inherited by subclasses.
+
+
+ Key Points of Java Constructor:
+ -------------------------------
+ The task of a constructor in Java is to initialize instance variables of an object.
+ A constructor of class is automatically executed by JVM when an object is instantiated.
+ When an object of class is instantiated, the constructor is called before any methods.
+ this and super keyword must be the first line in the constructor.
+ Constructor overloading is possible in Java, but overriding is not possible.
+ A constructor cannot be inherited in the subclass.
+ It can also call another constructor of the same class using ‘this’ and for argument constructor use ‘this(para_list).
+ A constructor is not a keyword in Java programming.
+ In Java, a constructor is the third possibility to initialize instance variables in a class.

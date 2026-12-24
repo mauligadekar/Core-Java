@@ -1,0 +1,41 @@
+ CopyOnWriteArrayList:
+ ---------------------
+ CopyOnWriteArrayList is a thread-safe, high-performance alternative to ArrayList
+ java.util.concurrent package.
+
+ Every write operation creates a new copy of the internal array,
+ ensuring that readers always see a consistent and safe snapshot without locks.
+
+ What is CopyOnWriteArrayList?
+ ---------------------------
+ CopyOnWriteArrayList is a special list where:
+
+ All writes (add, remove, set) create a new array copy
+ Reads are extremely fast
+ No locking is required for reading
+ Iterators are fail-safe (never throw ConcurrentModificationException)
+ Perfect for concurrent read-mostly applications
+
+ Why “Copy On Write”? (Internal Working)
+ ---------------------------------------
+ When you do:
+
+ list.add("A");
+ Internally, it performs:
+
+ Creates a new array
+ Copies old elements into the new array
+ Adds the new element
+ Replaces the old array reference
+
+ Feature	                    CopyOnWriteArrayList	                             ArrayList
+
+ Thread-safe?	            Yes (internally uses copy-on-write)	                         No
+ Performance – Read        Fastest (no locking, snapshot-based)	                        Fast
+ Performance – Write	   Slow (creates a new array on every write)	                Fastest
+ Iterator Type	           Fail-safe (no ConcurrentModificationException)	            Fail-fast	Fail-fast
+ Used for	                Read-mostly, low-write operations	                       General purpose list
+ Allows null?	                       Yes	                                                  Yes
+ Underlying Structure	            Array	                                                    Array
+ Package	                    java.util.concurrent	                                       java.util
+ Write During Iteration	              Safe                                  	Throws ConcurrentModificationException

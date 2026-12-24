@@ -1,0 +1,14 @@
+
+  Key Differences Between Legacy and Modern Collections:
+  ----------------------------------------------------
+  Feature	             Legacy Collections	                                Modern Collections
+
+  Introduced	          Java 1.0 – 1.1	                               Java 2 (1.2+)
+  Examples	           Vector, Stack, Hashtable, Enumeration	       ArrayList, LinkedList, HashMap, HashSet
+  Generics Support	           No	                                       Yes (from Java 5)
+  Synchronization	 Synchronized by default	                       Not synchronized by default(can use concurrent classes)
+  Performance	            Slower (default locks)	                              Faster
+  Iteration	             Enumeration	                                       Iterator,for-each loop, Stream API
+  API Flexibility	          Limite                                         Rich and unified API
+  Null Support	      Hashtable does not allow null keys or values	          HashMap allows null keys and values
+  Advanced Features	           None                                  	Concurrency utilities, Streams, Lambda support

@@ -1,0 +1,51 @@
+
+ Immutable Collections in Java 9+:
+ ---------------------------------
+
+=> Immutable collections are collections that cannot be modified after creation.
+=> Once you create them, you cannot add, remove, or change elements.
+=> Java 9 introduced new convenient factory methods to create immutable List, Set, and Map objects easily and safely.
+
+   Useful for read-only data
+   Thread-safe without external synchronization
+   Prevents accidental modifications
+
+ Why Immutable Collections?
+ -------------------------
+ Ensure Thread Safety – Safe for concurrent use without synchronization.
+ Avoid Bugs – Prevent accidental modifications of data.
+ Improve Readability – Code clearly shows that collection is unmodifiable.
+ Optimize Performance – Some implementations can be more memory-efficient.
+
+ Immutable Collections in Java 9+
+ Java 9 introduced factory methods in List, Set, and Map interfaces to create immutable collections:
+
+
+ List.of(...)
+ Set.of(...)
+ Map.of(...)
+
+1. Immutable List
+-----------------
+ Key Points:
+ Fixed size
+ Thread-safe
+ Cannot contain null elements (throws NullPointerException)
+
+2.Immutable Set:
+----------------
+ Key Points:
+ Unique elements only
+ Cannot contain null
+ Thread-safe
+
+3. Immutable Map:
+-----------------
+ Key Points:
+ Key-value pairs
+ Fixed size
+ Thread-safe
+ null keys or values are not allowed
+
+ Multi-Element Maps (Java 9+)
+ For maps with more than 10 entries, use Map.ofEntries()

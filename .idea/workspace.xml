@@ -5,53 +5,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="first commit">
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ComparabeVSComparator/ComparabeVSComparator Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ComparabeVSComparator/comparableExample/CpmparableExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ComparabeVSComparator/comparableExample/Student.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ComparabeVSComparator/comparatorExample/Ascend.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ComparabeVSComparator/comparatorExample/ComparatorExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/FailFastVSFailSafeIterator/Fail-Fast vs Fail-Safe Iterators.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/FailFastVSFailSafeIterator/FailFastExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/FailFastVSFailSafeIterator/FailSafeExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/LegacyCollectionInJava/HashTable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/LegacyCollectionInJava/Legacy Collection Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/LegacyCollectionInJava/StackExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/LegacyCollectionInJava/VectorExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/ConcurrencyAction.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/ConcurrentHashMap Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/ConcurrentHashMapExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/ConcurrentHashMapExample2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/SycnhronizedHashMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/Synchronized HashMap.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/SortedMap/NevigableMapMethods.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/SortedMap/SortedMap Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/SortedMap/SortedMapMethods.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/QueueAndDeque/ArrayDeque.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/QueueAndDeque/ArrayDuqueExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/QueueAndDeque/DequeExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/QueueAndDeque/PriorityQueue Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/QueueAndDeque/PriorityQueueExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/QueueAndDeque/QueueAndDeque Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ExceptionHandling/RulesExceptionOverriding/Rules Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Generics/Generics Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Generics/GenericsExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Generics/GenericsExample2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/CollectionsUtilityClass/Collections Utility Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/Immutable Collection Features Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/ImmutableList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/ImmutableMap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/ImmutableSet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/Java8VSJava9.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/Legacy VS Modern Collections.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/BlockingQueue.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/BlockingQueueExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/CopyOnWriteArrayList Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/CopyOnWriteArraySet Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/Java8 Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/Constructor Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/DefaultConstructor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/NonParamaterizedConstructor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ParameterizedConstructor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/ObjectLifeCycle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Opps Notes.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Core Java/CollectionFrameWork/Collection Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Core Java/CollectionFrameWork/Collection Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Core Java/CollectionFrameWork/ListInterface/ArrayList/ArrayList Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Core Java/CollectionFrameWork/ListInterface/ArrayList/ArrayList Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Core Java/CollectionFrameWork/ListInterface/Iterator/Iterator.txt" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Core Java/CollectionFrameWork/ListInterface/Iterator/Iterator.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Core Java/CollectionFrameWork/ListInterface/LinkedList/LinkedList Notes.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/Collection Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/Collection Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/ArrayList/ArrayList Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/ArrayList/ArrayList Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/ArrayList/ArrayListMethods.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/ArrayList/ArrayListMethods.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/Iterator/Iterator.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/Iterator/Iterator.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/LinkedList/IterareUsingIterator2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/Iterator/LinkedList/IterareUsingIterator2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/LinkedList/IterateUsingAdvanceForLoop1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/Iterator/LinkedList/IterateUsingAdvanceForLoop1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/LinkedList/LinkedList Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/Iterator/LinkedList/LinkedList Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/LinkedList/LinkedListMethods.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/Iterator/LinkedList/LinkedListMethods.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/LinkedList/TraveseUsingListIterator3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ListInterface/Iterator/LinkedList/TraveseUsingListIterator3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/MulthiThreading Note2.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/MulthiThreading Note2.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Multhreading/synchrinization10/Synchronization.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Multhreading/synchrinization10/Synchronization.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Generics/Generics Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Generics/Generics Notes.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -94,59 +67,59 @@
     <decayedCancelled>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.046429535949678E-202" />
-      <entry key="S5" value="1.613927403558775E-81" />
-      <entry key="S10" value="4.0173715331778523E-41" />
-      <entry key="S30" value="3.424903086343174E-14" />
-      <entry key="S60" value="1.8534813355697475E-7" />
-      <entry key="M2" value="4.497878420589583E-4" />
-      <entry key="M5" value="0.06347056938068588" />
-      <entry key="M10" value="0.40173413299396904" />
-      <entry key="M15" value="0.7735430862388438" />
-      <entry key="M30" value="1.6305014236453383" />
-      <entry key="H1" value="3.0984363624953017" />
-      <entry key="H2" value="6.399609651303322" />
-      <entry key="H4" value="13.354354082484578" />
-      <entry key="D1" value="52.90117936116948" />
-      <entry key="W1" value="109.09652470804744" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="2.2572768738278845E-261" />
+      <entry key="M5" value="9.281909436503087E-105" />
+      <entry key="M10" value="1.860853878677173E-52" />
+      <entry key="M15" value="5.615061637109346E-35" />
+      <entry key="M30" value="1.9385906339760097E-17" />
+      <entry key="H1" value="1.3427572456887608E-8" />
+      <entry key="H2" value="4.5622767681757965E-4" />
+      <entry key="H4" value="0.11523787802589987" />
+      <entry key="D1" value="24.835399028371086" />
+      <entry key="W1" value="101.09668893285016" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000048255934256" />
-      <entry key="S2" value="1.0981031656485396" />
-      <entry key="S5" value="1.6139715720985959" />
-      <entry key="S10" value="2.2853737443589677" />
-      <entry key="S30" value="3.231015844467092" />
-      <entry key="S60" value="3.582503691786091" />
-      <entry key="M2" value="3.783682384463744" />
-      <entry key="M5" value="4.145499242056527" />
-      <entry key="M10" value="5.775802454070891" />
-      <entry key="M15" value="7.922049935966023" />
-      <entry key="M30" value="14.257490701692205" />
-      <entry key="H1" value="25.829463560728037" />
-      <entry key="H2" value="48.02550333521666" />
-      <entry key="H4" value="93.06402821303163" />
-      <entry key="D1" value="358.97236306369456" />
-      <entry key="W1" value="728.356753977418" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.000000000001228" />
+      <entry key="M10" value="1.0000015145390013" />
+      <entry key="M15" value="1.0001648314782678" />
+      <entry key="M30" value="1.0180826223492108" />
+      <entry key="H1" value="1.189976308323922" />
+      <entry key="H2" value="1.6202611680644807" />
+      <entry key="H4" value="3.010002419015329" />
+      <entry key="D1" value="177.8828364410481" />
+      <entry key="W1" value="691.7826279715757" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="6.624044567615586E-4" />
-      <entry key="MS500" value="0.23133041338706833" />
-      <entry key="S2" value="0.7494880109010107" />
-      <entry key="S5" value="1.368177124140721" />
-      <entry key="S10" value="2.1035756225934956" />
-      <entry key="S30" value="3.1449265188309186" />
-      <entry key="S60" value="3.5349039307526247" />
-      <entry key="M2" value="3.7590335084586473" />
-      <entry key="M5" value="4.1972756746786875" />
-      <entry key="M10" value="6.167261409691527" />
-      <entry key="M15" value="8.685050640041103" />
-      <entry key="M30" value="15.87809613655657" />
-      <entry key="H1" value="28.919624035087" />
-      <entry key="H2" value="54.41806580069295" />
-      <entry key="H4" value="106.41207555466247" />
-      <entry key="D1" value="411.8701751354548" />
-      <entry key="W1" value="837.4523797607976" />
+      <entry key="MS100" value="0.0040440036087553794" />
+      <entry key="MS500" value="0.33217145352412786" />
+      <entry key="S2" value="0.7591726901037946" />
+      <entry key="S5" value="0.8956456700908493" />
+      <entry key="S10" value="0.9463855821444287" />
+      <entry key="S30" value="0.9817992705948825" />
+      <entry key="S60" value="0.9908578458057858" />
+      <entry key="M2" value="0.9954184274996047" />
+      <entry key="M5" value="0.9981648459309518" />
+      <entry key="M10" value="0.9990835154668326" />
+      <entry key="M15" value="0.9995526897754843" />
+      <entry key="M30" value="1.017773835239317" />
+      <entry key="H1" value="1.1898091098530739" />
+      <entry key="H2" value="1.6206173634239707" />
+      <entry key="H4" value="3.125122376690474" />
+      <entry key="D1" value="202.71656431395462" />
+      <entry key="W1" value="792.878455492395" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -171,6 +144,7 @@
     "Application.AssertionError10.executor": "Run",
     "Application.AutomicIntegerExample.executor": "Run",
     "Application.AutomicIntegerExample2.executor": "Run",
+    "Application.BlockingQueueExample.executor": "Run",
     "Application.ByImplementingRunableInterface (1).executor": "Run",
     "Application.ByImplementingRunableInterface (2).executor": "Run",
     "Application.ByImplementingRunableInterface.executor": "Run",
@@ -199,6 +173,7 @@
     "Application.DeadlockExample5.executor": "Run",
     "Application.DeadlockHandling6.executor": "Run",
     "Application.DeadlockUsingTryLock7.executor": "Run",
+    "Application.DefaultConstructor.executor": "Run",
     "Application.DequeExample.executor": "Run",
     "Application.DoubleEqualOperatorTest.executor": "Run",
     "Application.DoubleEqualOperatorTest2.executor": "Run",
@@ -255,6 +230,9 @@
     "Application.IdentityHashMapExample.executor": "Run",
     "Application.IllegalArgumentException7.executor": "Run",
     "Application.IllegalStateException9.executor": "Run",
+    "Application.ImmutableList.executor": "Run",
+    "Application.ImmutableMap.executor": "Run",
+    "Application.ImmutableSet.executor": "Run",
     "Application.ImmutableTest.executor": "Run",
     "Application.IntegerObjectsExample.executor": "Run",
     "Application.IterareUsingIterator2.executor": "Run",
@@ -266,6 +244,7 @@
     "Application.IteratorExample.executor": "Run",
     "Application.IteratorExample_2.executor": "Run",
     "Application.IteratorExample_3.executor": "Run",
+    "Application.Java8VSJava9.executor": "Run",
     "Application.JoinMethod (1).executor": "Run",
     "Application.JoinMethod.executor": "Run",
     "Application.LInkedHashMapExample.executor": "Run",
@@ -288,9 +267,12 @@
     "Application.NevigableMapMethods.executor": "Run",
     "Application.NoClassDefFoundError5.executor": "Run",
     "Application.NoClassDefFoundExcepiton5.executor": "Run",
+    "Application.NonParamaterizedConstructor.executor": "Run",
     "Application.NullPointerException2.executor": "Run",
     "Application.NumberFormatException8.executor": "Run",
+    "Application.ObjectLifeCycle.executor": "Run",
     "Application.OrderInHashMap_LinkedHash_TreeMap.executor": "Run",
+    "Application.ParameterizedConstructor.executor": "Run",
     "Application.PriorityQueueExample.executor": "Run",
     "Application.RemoveDuringIteration.executor": "Run",
     "Application.RetriveStudent.executor": "Run",
@@ -414,13 +396,13 @@
       <recent name="D:\Backend DevelopMent\Core Java\src\Multhreading\Methods" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.SycnhronizedHashMap">
-    <configuration name="ArrayDuqueExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="CollectionFrameWork.QueueAndDeque.ArrayDuqueExample" />
+  <component name="RunManager" selected="Application.ParameterizedConstructor">
+    <configuration name="DefaultConstructor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Oops.Constructor.DefaultConstructor" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="CollectionFrameWork.QueueAndDeque.*" />
+          <option name="PATTERN" value="Oops.Constructor.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -428,12 +410,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ConcurrencyAction" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.ConcurrencyAction" />
+    <configuration name="Java8VSJava9" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="CollectionFrameWork.ImmutableCollectionsinJava9Feature.Java8VSJava9" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.*" />
+          <option name="PATTERN" value="CollectionFrameWork.ImmutableCollectionsinJava9Feature.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -441,12 +423,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ConcurrentHashMapExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.ConcurrentHashMapExample" />
+    <configuration name="NonParamaterizedConstructor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Oops.Constructor.NonParamaterizedConstructor" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.*" />
+          <option name="PATTERN" value="Oops.Constructor.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -454,12 +436,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ConcurrentHashMapExample2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.ConcurrentHashMapExample2" />
+    <configuration name="ObjectLifeCycle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Oops.ObjectLifeCycle" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.*" />
+          <option name="PATTERN" value="Oops.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -467,12 +449,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SycnhronizedHashMap" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.SycnhronizedHashMap" />
+    <configuration name="ParameterizedConstructor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Oops.Constructor.ParameterizedConstructor" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="CollectionFrameWork.MapInterface.ConcurrentHashMap.*" />
+          <option name="PATTERN" value="Oops.Constructor.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -548,19 +530,19 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Application.ConcurrencyAction" />
-      <item itemvalue="Application.ConcurrentHashMapExample" />
-      <item itemvalue="Application.ConcurrentHashMapExample2" />
-      <item itemvalue="Application.SycnhronizedHashMap" />
-      <item itemvalue="Application.ArrayDuqueExample" />
+      <item itemvalue="Application.DefaultConstructor" />
+      <item itemvalue="Application.Java8VSJava9" />
+      <item itemvalue="Application.NonParamaterizedConstructor" />
+      <item itemvalue="Application.ObjectLifeCycle" />
+      <item itemvalue="Application.ParameterizedConstructor" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.SycnhronizedHashMap" />
-        <item itemvalue="Application.ConcurrencyAction" />
-        <item itemvalue="Application.ConcurrentHashMapExample2" />
-        <item itemvalue="Application.ConcurrentHashMapExample" />
-        <item itemvalue="Application.ArrayDuqueExample" />
+        <item itemvalue="Application.ParameterizedConstructor" />
+        <item itemvalue="Application.NonParamaterizedConstructor" />
+        <item itemvalue="Application.DefaultConstructor" />
+        <item itemvalue="Application.ObjectLifeCycle" />
+        <item itemvalue="Application.Java8VSJava9" />
       </list>
     </recent_temporary>
   </component>
