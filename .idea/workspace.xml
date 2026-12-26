@@ -4,27 +4,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="first commit">
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/CollectionsUtilityClass/Collections Utility Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/Immutable Collection Features Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/ImmutableList.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/ImmutableMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/ImmutableSet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/ImmutableCollectionsinJava9Feature/Java8VSJava9.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/Legacy VS Modern Collections.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/BlockingQueue.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/BlockingQueueExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/CopyOnWriteArrayList Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/CollectionFrameWork/MapInterface/ConcurrentHashMap/CopyOnWriteArraySet Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Java8Features/Java8 Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/Constructor Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/DefaultConstructor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/NonParamaterizedConstructor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ParameterizedConstructor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Oops/ObjectLifeCycle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Oops/Opps Notes.txt" afterDir="false" />
+    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="second commit">
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/FunctionalInterface3/Functional Interface Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/FunctionalInterface3/FunctionalInterfaceExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/InterfaceChanges1/DefaultAndStaticMethodsEx.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/InterfaceChanges1/DefaultStaticExample2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/InterfaceChanges1/Defult And Statci Method Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/InterfaceChanges1/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/LambdaExpression2/LambdaExpression Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/LambdaExpression2/LambdaExpressionExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/LambdaExpression2/Test2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/LambdaExpression2/Test3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/LambdaExpression2/Test4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ConstructorChainingDifferentClass2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ConstructorChainingSameClass1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ConstructorChainingThisSuper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ConstructorOverloading1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ConstructorOverloading2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/ConstructorUsingThisrefrence.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Oops/Constructor/PrivateConstructor.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Generics/Generics Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Generics/Generics Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Java8Features/Java8 Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Java8Features/Java8 Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Oops/Constructor/Constructor Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Oops/Constructor/Constructor Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Oops/Opps Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Oops/Opps Notes.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,8 +36,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
@@ -70,56 +72,56 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="2.2572768738278845E-261" />
-      <entry key="M5" value="9.281909436503087E-105" />
-      <entry key="M10" value="1.860853878677173E-52" />
-      <entry key="M15" value="5.615061637109346E-35" />
-      <entry key="M30" value="1.9385906339760097E-17" />
-      <entry key="H1" value="1.3427572456887608E-8" />
-      <entry key="H2" value="4.5622767681757965E-4" />
-      <entry key="H4" value="0.11523787802589987" />
-      <entry key="D1" value="24.835399028371086" />
-      <entry key="W1" value="101.09668893285016" />
+      <entry key="S30" value="2.109607421541064E-110" />
+      <entry key="S60" value="2.471180548401043E-55" />
+      <entry key="M2" value="8.571458157631598E-28" />
+      <entry key="M5" value="2.8945702320609197E-11" />
+      <entry key="M10" value="9.855233775342793E-6" />
+      <entry key="M15" value="7.299419944212294E-4" />
+      <entry key="M30" value="0.059871599651140604" />
+      <entry key="H1" value="0.5805738702307007" />
+      <entry key="H2" value="1.8503107698059251" />
+      <entry key="H4" value="3.351786135246932" />
+      <entry key="D1" value="24.972151828969707" />
+      <entry key="W1" value="103.60517103751346" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.000000000001228" />
-      <entry key="M10" value="1.0000015145390013" />
-      <entry key="M15" value="1.0001648314782678" />
-      <entry key="M30" value="1.0180826223492108" />
-      <entry key="H1" value="1.189976308323922" />
-      <entry key="H2" value="1.6202611680644807" />
-      <entry key="H4" value="3.010002419015329" />
-      <entry key="D1" value="177.8828364410481" />
-      <entry key="W1" value="691.7826279715757" />
+      <entry key="MS500" value="1.0000642984691086" />
+      <entry key="S2" value="1.104835297750281" />
+      <entry key="S5" value="1.605388443178631" />
+      <entry key="S10" value="2.24395907893025" />
+      <entry key="S30" value="3.222242626910639" />
+      <entry key="S60" value="3.854799110153233" />
+      <entry key="M2" value="4.803041454671751" />
+      <entry key="M5" value="6.3993445493924535" />
+      <entry key="M10" value="7.434526138391231" />
+      <entry key="M15" value="7.887215308709281" />
+      <entry key="M30" value="8.668517849239915" />
+      <entry key="H1" value="11.27530354411113" />
+      <entry key="H2" value="17.646006013843895" />
+      <entry key="H4" value="26.3854050369276" />
+      <entry key="D1" value="178.9839660308316" />
+      <entry key="W1" value="710.868356750612" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0040440036087553794" />
-      <entry key="MS500" value="0.33217145352412786" />
-      <entry key="S2" value="0.7591726901037946" />
-      <entry key="S5" value="0.8956456700908493" />
-      <entry key="S10" value="0.9463855821444287" />
-      <entry key="S30" value="0.9817992705948825" />
-      <entry key="S60" value="0.9908578458057858" />
-      <entry key="M2" value="0.9954184274996047" />
-      <entry key="M5" value="0.9981648459309518" />
-      <entry key="M10" value="0.9990835154668326" />
-      <entry key="M15" value="0.9995526897754843" />
-      <entry key="M30" value="1.017773835239317" />
-      <entry key="H1" value="1.1898091098530739" />
-      <entry key="H2" value="1.6206173634239707" />
-      <entry key="H4" value="3.125122376690474" />
-      <entry key="D1" value="202.71656431395462" />
-      <entry key="W1" value="792.878455492395" />
+      <entry key="MS100" value="2.93135677583315E-6" />
+      <entry key="MS500" value="0.07826726600646325" />
+      <entry key="S2" value="0.6140196467846646" />
+      <entry key="S5" value="1.3198177476342268" />
+      <entry key="S10" value="2.044740355186619" />
+      <entry key="S30" value="3.120967539043256" />
+      <entry key="S60" value="3.791546408115558" />
+      <entry key="M2" value="4.76149720216594" />
+      <entry key="M5" value="6.37621128666073" />
+      <entry key="M10" value="7.421000922651311" />
+      <entry key="M15" value="7.878371331323126" />
+      <entry key="M30" value="8.723089326310054" />
+      <entry key="H1" value="11.852180766833616" />
+      <entry key="H2" value="19.493199442343506" />
+      <entry key="H4" value="29.734839957344107" />
+      <entry key="D1" value="203.9542217743075" />
+      <entry key="W1" value="814.4726057604724" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -162,6 +164,16 @@
     "Application.ConcurrentHashMap.executor": "Run",
     "Application.ConcurrentHashMapExample.executor": "Run",
     "Application.ConcurrentHashMapExample2.executor": "Run",
+    "Application.ConstructorChaining1.executor": "Run",
+    "Application.ConstructorChainingDifferentClass2 (1).executor": "Run",
+    "Application.ConstructorChainingDifferentClass2 (2).executor": "Run",
+    "Application.ConstructorChainingDifferentClass2.executor": "Run",
+    "Application.ConstructorChainingThisSuper (1).executor": "Run",
+    "Application.ConstructorChainingThisSuper (2).executor": "Run",
+    "Application.ConstructorChainingThisSuper (3).executor": "Run",
+    "Application.ConstructorChainingThisSuper.executor": "Run",
+    "Application.ConstructorOverloading1.executor": "Run",
+    "Application.ConstructorOverloading2.executor": "Run",
     "Application.CopyOnWriteArrayListClass.executor": "Run",
     "Application.CpmparableExample.executor": "Debug",
     "Application.CreateMultipleThreads (1).executor": "Run",
@@ -173,7 +185,10 @@
     "Application.DeadlockExample5.executor": "Run",
     "Application.DeadlockHandling6.executor": "Run",
     "Application.DeadlockUsingTryLock7.executor": "Run",
+    "Application.DefaultAndStaticMethodsEx.executor": "Run",
     "Application.DefaultConstructor.executor": "Run",
+    "Application.DefaultStaticExample2 (1).executor": "Run",
+    "Application.DefaultStaticExample2.executor": "Run",
     "Application.DequeExample.executor": "Run",
     "Application.DoubleEqualOperatorTest.executor": "Run",
     "Application.DoubleEqualOperatorTest2.executor": "Run",
@@ -206,6 +221,7 @@
     "Application.FinallyExample_6.executor": "Run",
     "Application.FinallyExample_7.executor": "Run",
     "Application.FinallyNotExecute.executor": "Run",
+    "Application.FunctionalInterfaceExample.executor": "Run",
     "Application.GenericClassExample (1).executor": "Run",
     "Application.GenericClassExample (2).executor": "Run",
     "Application.GenericClassExample.executor": "Run",
@@ -244,10 +260,12 @@
     "Application.IteratorExample.executor": "Run",
     "Application.IteratorExample_2.executor": "Run",
     "Application.IteratorExample_3.executor": "Run",
+    "Application.Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx.executor": "Run",
     "Application.Java8VSJava9.executor": "Run",
     "Application.JoinMethod (1).executor": "Run",
     "Application.JoinMethod.executor": "Run",
     "Application.LInkedHashMapExample.executor": "Run",
+    "Application.LambdaExpressionExample.executor": "Run",
     "Application.LiinkedListExample1.executor": "Run",
     "Application.LinkedListMethods.executor": "Run",
     "Application.ListInterfaceMethods.executor": "Run",
@@ -271,9 +289,11 @@
     "Application.NullPointerException2.executor": "Run",
     "Application.NumberFormatException8.executor": "Run",
     "Application.ObjectLifeCycle.executor": "Run",
+    "Application.Oops.Constructor.PrivateConstructor.executor": "Run",
     "Application.OrderInHashMap_LinkedHash_TreeMap.executor": "Run",
     "Application.ParameterizedConstructor.executor": "Run",
     "Application.PriorityQueueExample.executor": "Run",
+    "Application.PrivateConstructor.executor": "Run",
     "Application.RemoveDuringIteration.executor": "Run",
     "Application.RetriveStudent.executor": "Run",
     "Application.ReturnStatementEx_1.executor": "Run",
@@ -387,22 +407,32 @@
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
+    "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "configurable.group.tools",
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Backend DevelopMent\Core Java\src\Java8Features\InterfaceChanges1" />
       <recent name="D:\Backend DevelopMent\Core Java\src\Multhreading\Methods" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ParameterizedConstructor">
-    <configuration name="DefaultConstructor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Oops.Constructor.DefaultConstructor" />
+  <component name="RunManager" selected="Application.FunctionalInterfaceExample">
+    <configuration name="DefaultStaticExample2 (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="UNNAMED_CLASS_CONFIGURATION" value="true" />
+      <option name="MAIN_CLASS_NAME" value="DefaultStaticExample2" />
+      <module name="Core Java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DefaultStaticExample2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Java8Features.InterfaceChanges1.DefaultStaticExample2" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Oops.Constructor.*" />
+          <option name="PATTERN" value="Java8Features.InterfaceChanges1.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -410,12 +440,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Java8VSJava9" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="CollectionFrameWork.ImmutableCollectionsinJava9Feature.Java8VSJava9" />
+    <configuration name="FunctionalInterfaceExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Java8Features.FunctionalInterface3.FunctionalInterfaceExample" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="CollectionFrameWork.ImmutableCollectionsinJava9Feature.*" />
+          <option name="PATTERN" value="Java8Features.FunctionalInterface3.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -423,12 +453,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="NonParamaterizedConstructor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Oops.Constructor.NonParamaterizedConstructor" />
+    <configuration name="Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Oops.Constructor.*" />
+          <option name="PATTERN" value="Java8Features.InterfaceChanges1.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -436,25 +466,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ObjectLifeCycle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Oops.ObjectLifeCycle" />
+    <configuration name="LambdaExpressionExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Java8Features.LambdaExpression2.LambdaExpressionExample" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Oops.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="ParameterizedConstructor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Oops.Constructor.ParameterizedConstructor" />
-      <module name="Core Java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Oops.Constructor.*" />
+          <option name="PATTERN" value="Java8Features.LambdaExpression2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -530,19 +547,19 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Application.DefaultConstructor" />
-      <item itemvalue="Application.Java8VSJava9" />
-      <item itemvalue="Application.NonParamaterizedConstructor" />
-      <item itemvalue="Application.ObjectLifeCycle" />
-      <item itemvalue="Application.ParameterizedConstructor" />
+      <item itemvalue="Application.FunctionalInterfaceExample" />
+      <item itemvalue="Application.LambdaExpressionExample" />
+      <item itemvalue="Application.DefaultStaticExample2" />
+      <item itemvalue="Application.DefaultStaticExample2 (1)" />
+      <item itemvalue="Application.Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.ParameterizedConstructor" />
-        <item itemvalue="Application.NonParamaterizedConstructor" />
-        <item itemvalue="Application.DefaultConstructor" />
-        <item itemvalue="Application.ObjectLifeCycle" />
-        <item itemvalue="Application.Java8VSJava9" />
+        <item itemvalue="Application.FunctionalInterfaceExample" />
+        <item itemvalue="Application.LambdaExpressionExample" />
+        <item itemvalue="Application.DefaultStaticExample2" />
+        <item itemvalue="Application.DefaultStaticExample2 (1)" />
+        <item itemvalue="Application.Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx" />
       </list>
     </recent_temporary>
   </component>
@@ -581,7 +598,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial commit" />
     <MESSAGE value="first commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="first commit" />
+    <MESSAGE value="second commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="second commit" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

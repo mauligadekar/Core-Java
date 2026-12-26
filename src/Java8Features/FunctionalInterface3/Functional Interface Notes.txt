@@ -1,0 +1,148 @@
+  What is a Functional Interface? also called SAM => single abstract method
+  ------------------------------
+
+  Using Functional Interface Without Lambda => traditional approach using an anonymous inner class.
+  -----------------------------------------
+  MyInterface obj = new MyInterface() {
+      @Override
+      public void sayHello() {
+          System.out.println("Hello World");
+      }
+  };
+  obj.sayHello();
+
+
+  Using Functional Interface With Lambda  => modern approach using lambda expressions,
+  --------------------------------------
+  MyInterface obj = () -> System.out.println("Hello Lambda");
+  obj.sayHello();
+
+  Functional Interface:
+
+  Functional interface is something in which there is only 1 abstract method is present and it can have
+  any number of default or static methods.
+
+  To make or denote the interface as functional interface, we have to annotate it as
+  @FunctionalInterface annotation.
+
+  Once we make the interface annotate with @FunctionalInterface then we cannot add more than 1
+  abstract method.
+
+  @FunctionalInterface annotation is a facility to avoid accidental addition of abstract methods in the
+  functional interfaces. It’s optional but good practice to use it
+
+  A new packagejava.util.function with bunch of functional interfaces
+
+
+  Java SE 8 included four main kinds of functional interfaces which can be applied in multiple situations.
+  by using this we do not need to create multipe interfacs.
+  Consumer
+  Predicate
+  Function
+  Supplier
+
+  Consumer, Predicate, and Function, likewise have additions that are provided beneath
+  Consumer -> Bi-Consumer
+  Predicate -> Bi-Predicate
+  Function -> Bi-Function
+
+  1.Predicate:
+  ------------
+    A function that accepts an argument and, in return, generates a boolean value as answer
+    Used for conditional checks (true/false results).
+    It is mainly used when you want to test a condition.
+
+    boolean test(T paramT);
+
+    Ex. import java.util.function.Predicate;
+
+        Predicate<Integer> isEven = n -> n % 2 == 0;
+
+        System.out.println(isEven.test(10)); // True
+
+    Bi-Predicate
+    -----------
+    Bi-Predicate is also an extension of the Predicate functional interface, which, instead of one,
+    takes two arguments, does some processing, and returns the boolean value
+
+    boolean test(T paramT, U paramU);
+
+  2. Consumer:
+  -----------
+  Consumer<T> is used when you want to take one input and perform an action, but do not return nothing.
+  It is mainly used for executing operations like printing, logging, etc.
+
+  voidaccept(T paramT);
+
+  Ex.
+  import java.util.function.Consumer;
+
+  Consumer<String> print = name -> System.out.println(name);
+
+  print.accept("Java"); // Java
+
+  Bi-Consumer
+  The Bi-consumer interface of the functional interface is the one that accepts two arguments. It
+  returns nothing
+
+  voidaccept(T paramT, U paramU);
+
+
+  3. Function:
+  -----------
+  functional interface in Java that receives only a single argument and
+  returns a value after the required processing.
+  used when you want to take an input and return an output.
+  It is mainly used for data transformation in Java.
+
+  Rapply(T paramT);
+
+  Ex. import java.util.function.Function;
+
+      Function<Integer, Integer> square = x -> x * x;
+
+      System.out.println(square.apply(5)); // 25
+
+
+  Bi-Function
+  -----------
+  it takes two arguments, whereas Function accepts one argument.
+
+  Rapply(T paramT, U paramU);
+
+  Real-World Use Cases:
+  --------------------
+
+  Data transformation (e.g., converting one value to another)
+  Mapping values in collections
+  Formatting or processing input data
+
+  4. Supplier :
+  ---------
+   functional interface that does not take any input or argument and yet returns a single output
+   Used to generate or provide a value without taking input.
+
+   Ex. import java.util.function.Supplier;
+
+       Supplier<Double> randomValue = () -> Math.random();
+
+       System.out.println(randomValue.get()); // (Random value like 0.4567)
+
+  Tget();
+  There is no Bi Supplier because as it doesn't take any argument and any method can have 1
+  return type so bi supplier is not possibl
+
+  Real-World Use Cases
+  -------------------
+
+  Generating values
+  Lazy initialization
+  Factory methods
+
+   Built-in Functional Interfaces Summary:
+   ---------------------------------------
+   Interface	    Input	     Output	      Purpose
+   Predicate<T>	     Yes	    Boolean	    Condition check
+   Function<T, R>	 Yes	     Yes	    Transformation
+   Consumer<T>	     Yes	      No         Action
+   Supplier<T>	      No	      Yes	   Value generation

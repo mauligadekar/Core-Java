@@ -1,0 +1,61 @@
+
+   1. Interface Changes in Java 8 :
+   --------------------------------
+    before java 8, interface in java can only have abstract methods.
+    All the methods of interfaces are public & abstract by default.
+    Java 8 allows the interfaces to have default and static methods.
+
+    Default methods in java 8?
+    --------------------------
+    For example, if several classes such as A, B, C and D implements an interface Test (Interface
+    name is Test) then if we add a new method to the Test, we have to change the code in all the
+    classes(A, B, C and D) that implements this interface. In this example we have only four classes
+    that implements the interface which we want to change but imagine if there are hundreds of
+    classes implementing an interface then it would be almost impossible to change the code in all
+    those classes. This is why in java 8, we have a new concept “default methods”.
+
+    These methods can be added to any existing interface and we do not need to implement these methods in the
+    implementation classes mandatorily, thus we can add these default methods to existing
+    interfaces without breaking the code.
+
+    If we have abstract meethod we need make chanes in the implemnting clasees.
+    private, static and final method cannot be overriden
+    we can override default method
+    To access the static method use interfaceName.staticmethodName()
+    static method cannot be override in interface
+    static variable will get memory at once at time of class Loading ,
+    but instance variable will get memory whenever object is created.
+
+    Why Default Methods?
+    Adding new features without breaking old implementations
+    Provides common reusable behavior in interfaces
+    Reduces code duplication across multiple classes
+    provide backword compatiability
+
+    To access the default method present in interface we can use the below syntax.
+    InterfaceName.super.MethodName()
+    Test.super.display() (in this example display is the default method in interface)
+
+     Static method in Interface in java 8 ?
+     --------------------------------------
+
+     How to call the interface static method ?
+     InterfaceName.methodName()
+
+     How it is different from calling the static method of a class
+     ClassName.methodName for class
+     InterfaceName.methodName for interface
+
+     Java interface static method helps us in providing security by not allowing implementation
+     classes to override them.
+
+     Java interface static methods are good for providing common utility methods, for example null check,
+     collection sorting et
+
+     Difference Between Default and Static Methods:
+    ----------------------------------------------
+    Feature	               Default Method	                     Static Method
+    Belongs to	           Object (instance)	                 Interface itself
+    Can be overridden	     Yes	                               No
+    Called using	        Object	                          Interface name
+    Purpose	           Provide default behavior to classes	  Utility/helper methods

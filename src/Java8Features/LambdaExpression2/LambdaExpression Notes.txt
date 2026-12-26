@@ -1,0 +1,92 @@
+  Lambda Expression :
+ --------------------
+   Without Lambda (Old Approach)
+   -----------------------------
+
+   Runnable r = new Runnable() {
+       public void run() {
+           System.out.println("Hello Java");
+       }
+   };
+   ? In the traditional approach, we use an anonymous inner class, which increases the amount of code.
+
+   With Lambda Expression (Modern Approach)
+   -------------------------------------
+
+   Runnable r = () -> System.out.println("Hello Java");
+
+
+  lambda expression is a short and powerful way to write functions in Java using less code and better readability.
+  Lamda enables Functional Programming - This is the advantage of Lamda in Java 8
+  Lamda enables support for parallel processing
+
+  if there are more abstract methods then Java 8 compiler doesn't know which abstract method it should refer.
+  Hence we should allow only one abstract method per interface.
+  In order to facilitate this feature the corresponding interface should be marked as @FunctionalInterface.
+  Lambda Correspond to an interface and specificially to an abstract method present in interface.
+
+  Syntax:
+  (parameters) -> expression
+
+  (parameters) -> {
+      // multiple statements
+  }
+  Explanation of syntax:
+
+  Parameters → Input values passed to the lambda
+  Arrow (->) → Separates parameters from the body
+  Body → Contains the logic to be executed
+
+  Types of Lambda Expressions:
+  ---------------------------
+  1. Lambda Expression with No Parameters => () -> System.out.println("Hello");
+     used when you just want to run a statement without any input.
+
+  2. Lambda Expression with Parameters =>   (a, b) -> a + b
+     used when you need to accept input values (parameters) and perform some operation on them.
+
+  3. Lambda Expression with Data Types (Optional) => (int a, int b) -> a + b
+     used when you explicitly define the data types of parameters
+
+  4. Lambda Expression with Multiple Statements
+     used when you need to write more than one statement inside the lambda body.
+    In such cases, we use curly braces {} to define a block of code.
+
+    (a, b) -> {
+        int sum = a + b;
+        return sum;
+    }
+
+    When to Use Lambda Expression
+    ------------------------------
+    You are writing short and simple logic.
+    Working with collections or streams API.
+    Replacing anonymous inner classes.
+    Passing behavior as a parameter to methods.
+
+    When NOT to Use Lambda Expressions
+    ----------------------------------
+    Logic is too complex or lengthy.
+    Code becomes hard to read or understand.
+    You need reusable methods in multiple places.
+
+    Real-World Use Cases
+    -------------------
+    Data filtering and transformation – Used to filter, map, and process data easily.
+    Collection processing – Helps in iterating, sorting, and managing collections like List, Set, and Map.
+    Event handling – Commonly used in GUI applications for handling user actions.
+    Multithreading (Runnable tasks) – Simplifies thread creation using Runnable interface.
+    Stream operations – Works with Stream API for functional-style data processing.
+
+
+  What is Functional Programming ?
+  --------------------------------
+  Till now in Java we passed data as method argument. Passing the
+  functionality as method argument is called as Functional programming
+  Example: show(()->System.out.println("hi")); Here show is method. We are passing the lamda as
+  parameter.
+  Earlier we have to pass the object and on this object call the method
+  In object-oriented programming, data is stored in objects.
+
+  In functional programming, data cannot be stored in objects, and it can only be transformed by
+  creating functions.

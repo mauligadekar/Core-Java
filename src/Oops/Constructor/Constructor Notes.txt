@@ -18,7 +18,7 @@ Characteristics of Java Constructor:
     meaning no thread can access the object until the execution of constructor is completed.
 
  How to Call Constructor in Java
- ------------------------------
+ -------------------------------
  There are the following ways to call a constructor in Java.
 
  A a = new A(); // Here, A is name of class.
@@ -75,7 +75,8 @@ Characteristics of Java Constructor:
  3.	If we don’t provide any constructor in the class, 	           Method is not provided by the compiler in any case.
     Java Compiler provides a default constructor for that class.
 
- 4.	Constructor’s name must be the same as the name of the class.	Method name may or may not be the same name as the class name.
+ 4.	Constructor’s name must be the same as the name of the class.	Method name may or may not be the same name as
+                                                                     the class name.
 
  5.	The purpose of a constructor is to create an object of a class.	The purpose of a method is to execute the
                                                                      functionality of the application.
@@ -94,3 +95,53 @@ Characteristics of Java Constructor:
  It can also call another constructor of the same class using ‘this’ and for argument constructor use ‘this(para_list).
  A constructor is not a keyword in Java programming.
  In Java, a constructor is the third possibility to initialize instance variables in a class.
+
+ Constructor Overloading in Java:
+ ---------------------------------
+  defining two or more constructors with the same name but with different signatures
+  is called constructor overloading.
+  We arrange them in a such a way that each constructor performs a different task.
+  Constructor overloading allows initializing objects with different types of data.
+
+ this Reference in Java:
+ -----------------------
+ ‘this’ reference can be used inside any method or constructor to refer to the current object.
+  when the name of the parameters different from the name of the instance variables inside the constructor,
+  we can use ‘this’ reference to access the instance variables.
+  When we need to call a constructor from another constructor, we can use this() syntax.
+
+  Advantage of Constructor Overloading:
+  ------------------------------------
+  Constructor overloading helps to achieve static polymorphism in Java.
+  The main advantage =>  allow an instance of a class to be initialized in various ways.
+  It allows to define of the multiple constructors of a class with different signatures.
+  It helps to perform different tasks for different purposes.
+
+  Constructor Chaining in Java:
+  ----------------------------
+   calling one constructor from another within the same class or between a parent and child class.
+   This technique helps reuse code and reduce redundancy when initializing objects in different ways.
+
+   Java provides two keywords for constructor chaining: this and super.
+   “this” is used to call one constructor from another within the same class.
+   “super” is used to call the parent class (superclass) constructor from child class (subclass) constructor.
+
+  Rules for Using this and super in Constructor Chaining in Java:
+  ---------------------------------------------------------------
+  => The call to this() or super() must be the first statement in a constructor.
+  => You cannot use both this() and super() in the same constructor.
+     a compile-time error will occur because only one constructor call is allowed as the first statement.
+
+ => you do not need to write super or this explicitly,
+    because the Java compiler (not the JVM) automatically inserts.
+
+
+  Copy Constructor in Java :
+  -------------------------
+  used to copy the data of one object into another object of the same class is
+  called copy constructor in Java.
+
+  Private Constructor in Java:
+  ----------------------------
+  useful in Java programming when we want to prevent users from creating an object of class from outside the class.
+
