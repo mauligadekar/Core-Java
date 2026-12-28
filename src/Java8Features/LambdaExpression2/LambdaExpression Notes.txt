@@ -25,6 +25,9 @@
   In order to facilitate this feature the corresponding interface should be marked as @FunctionalInterface.
   Lambda Correspond to an interface and specificially to an abstract method present in interface.
 
+  By using lambda We can call only one abstract method in interface,
+  if more that one abstract method then create ambiguity compiler don't know which method to implement.
+
   Syntax:
   (parameters) -> expression
 
@@ -90,3 +93,9 @@
 
   In functional programming, data cannot be stored in objects, and it can only be transformed by
   creating functions.
+
+  Advantage of Lamda:
+  ------------------
+  It enables functional programming. (Functional programming means sending the functionality as
+  method argument)
+  We can replace the anonymous inner class with Lamda expression

@@ -31,7 +31,7 @@
   @FunctionalInterface annotation is a facility to avoid accidental addition of abstract methods in the
   functional interfaces. It’s optional but good practice to use it
 
-  A new packagejava.util.function with bunch of functional interfaces
+  A new package java.util.function with bunch of functional interfaces
 
 
   Java SE 8 included four main kinds of functional interfaces which can be applied in multiple situations.
@@ -62,7 +62,7 @@
 
     Bi-Predicate
     -----------
-    Bi-Predicate is also an extension of the Predicate functional interface, which, instead of one,
+    Bi-Predicate is also an extension of the Predicate functional interface. instead of one,
     takes two arguments, does some processing, and returns the boolean value
 
     boolean test(T paramT, U paramU);
@@ -82,16 +82,13 @@
   print.accept("Java"); // Java
 
   Bi-Consumer
-  The Bi-consumer interface of the functional interface is the one that accepts two arguments. It
-  returns nothing
+  accepts two arguments. It returns nothing
 
   voidaccept(T paramT, U paramU);
 
 
   3. Function:
   -----------
-  functional interface in Java that receives only a single argument and
-  returns a value after the required processing.
   used when you want to take an input and return an output.
   It is mainly used for data transformation in Java.
 

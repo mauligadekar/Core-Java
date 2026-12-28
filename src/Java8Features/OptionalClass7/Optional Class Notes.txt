@@ -1,0 +1,98 @@
+
+   Optional Class
+   --------------
+   handle one of the most common problems in programming — the NullPointerException.
+   In simple words: It is a wrapper for a value that could be null.
+
+   Syntax of Optional
+   Optional<Type> objectName = Optional.of(value);
+
+   Why Do We Need Optional?
+   ------------------------
+   Before Java 8, developers often wrte:
+
+   if (value != null) {
+       System.out.println(value);
+   }
+
+   This approach leads to: Higher chance of NullPointerException
+   => Optional solves this problem by making null handling explicit, safe, and more readable.
+
+   How to Create Optional Objects:
+   ----------------------------
+   1. Using Optional.of()
+   ------------------------
+   This method is used when the value is always present (not null). It is not safe for null values.
+   Optional<String> name = Optional.of("Java");
+   Throws exception if value is null.
+
+   2. Using Optional.ofNullable()
+   ----------------------------------
+   This method is used when the value may be null or non-null.
+   It safely handles null values without throwing an exception.
+   Optional<String> name = Optional.ofNullable(null);
+   Most commonly used method in real applications.
+
+   3. Using Optional.empty()
+   ----------------------------
+   This method is used to create an empty Optional object when you want to represent that no value is present.
+   Optional<String> empty = Optional.empty();
+
+   Checking Value in Optional:
+   ---------------------------
+   1. isPresent()
+   --------------
+   This method is used to check whether a value is present inside the Optional or not.
+
+   if (name.isPresent()) {
+       System.out.println(name.get());
+   }
+   => This example first checks if the value exists, and then prints it using get().
+
+   2. ifPresent()
+   --------------
+   This method is used to directly perform an action if value is present, without explicit checking.
+
+   name.ifPresent(n -> System.out.println(n));
+   => This example prints the value only if it is present inside Optional.
+      No need to use if condition
+
+   Getting Value from Optional:
+   ----------------------------
+
+   1. get()
+   --------
+   This method is used to directly get the value from Optional.
+   String value = name.get();
+
+   => This example retrieves the value stored inside the Optional.
+
+   Risky method — throws NoSuchElementException if value is not present
+   Should be used only when you are sure value exists
+
+   2. orElse()
+   ----------
+   This method returns the value if present, otherwise returns a default value.
+   String value = name.orElse("Default");
+
+   3. orElseGet()
+   --------------
+   This method returns the value if present, otherwise it generates a value using a Supplier.
+   String value = name.orElseGet(() -> "Generated Value");
+   => This example returns the value if present, otherwise it returns "Generated Value"
+
+   4. orElseThrow()
+   ----------------
+   This method returns the value if present, otherwise it throws an exception.
+
+   String value = name.orElseThrow(() -> new RuntimeException("No value"));
+   => This example returns the value if present, otherwise it throws a RuntimeException with a custom message.
+   Used when value is mandatory
+   Throws custom exception if value is missing
+
+   Difference Between Optional vs Null
+   -----------------------------------
+   Feature        	     Optional	                                          Null
+
+   Safety	           High (prevents NullPointerException)	       Low (can cause NullPointerException)
+   Error Handling	   Better with built-in methods	                Risky and manual checks needed

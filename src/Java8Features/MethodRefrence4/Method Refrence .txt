@@ -1,0 +1,60 @@
+  There are following types of method references in java:
+  ------------------------------------------------------
+
+  A method reference is a shortcut to call an existing method using lambda expression style.
+  using the :: operator.
+  ClassName::methodName
+
+  Why Method References?
+  -----------------------
+  Before method references, we used lambda expressions like this:
+  list.forEach(name -> System.out.println(name));
+
+  With method reference, it becomes:
+  list.forEach(System.out::println);
+
+  Types of Method References:
+  --------------------------
+  In Java, method references are divided into 4 main types.
+
+  1. Reference to a Static Method
+  -------------------------------
+  This type is used to refer to a static method of a class.
+
+  Ex.
+  class MathUtil {
+      static int square(int x) {
+          return x * x;
+      }
+  }
+  => This example defines a static method square() that returns the square of a number.
+
+  Using Lambda Expression
+  Function<Integer, Integer> f = x -> MathUtil.square(x);
+
+  Using Method Reference
+  Function<Integer, Integer> f = MathUtil::square;
+
+  2. Reference to an Instance Method of a Class
+  ---------------------------------------------
+  This type of method reference is used when we call an instance method of an object.
+
+  3. Reference to an Instance Method of an Arbitrary Object
+  ---------------------------------------------------------
+     This type of method reference is used when the method belongs to the class of objects inside a collection,
+     and Java decides which object will call the method at runtime.
+
+  4. Reference to a Constructor
+  ------------------------------
+  This type of method reference is used to create objects using a constructor.
+
+
+  Difference Between Method Reference vs Lambda
+  ----------------------------------------------
+  Feature	             Lambda Expression	                        Method Reference
+
+  Code Length	         Slightly longer	                        Very short and concise
+  Readability	       Good, but depends on logic	                Excellent and clean
+  Flexibility	     High (you can add custom logic)	       Limited (only refers existing method)
+  Performance	      Same as method reference	                      Same as lambda
+  Usage Style	    Used when logic is needed	               Used when only method call is required

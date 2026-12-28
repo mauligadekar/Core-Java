@@ -1,0 +1,153 @@
+
+  Java Stream API
+  ---------------
+
+  A stream is a sequence of elements that supports operations like filtering, mapping, sorting, and collecting data.
+  It helps you write less code and perform complex data operations easily without using traditional loops.
+
+  Stream: Stream is an interface introduced in Java8 under package called java.util.stream
+  Using the stream we can perform the operation on collection objects.
+
+  If we want to represent a group of objects as a single entity then we should go for collection.
+  But if we want to process objects from the collection then we should go for streams.
+
+  Stream’s operations are primarily divided in to two categories : Intermediate operations & Terminal
+  operations.
+
+  Stream works on a concept of ‘Pipeline of Operations’. A pipeline of operations consists of three
+  things : a source, zero or more intermediate operations and a terminal operation.
+
+  In order to gain the performance while processing the large amount of data,
+  Stream has a concept of parallel processing without writing any multi-threaded code.
+
+  A stream is represented by the java.util.stream.Stream<T> interface. This works with objects only.
+  There are also specializations to work with primitive types, such as IntStream, LongStream,
+  and DoubleStream
+
+  If we want to use the concept of streams then stream() is the method to be used. Stream is available
+  as an interface.
+  Stream s = c.stream();
+  Here C represents collection object.
+
+  What is Variable Argements v  args (1.5v):
+  if we use variable argements we dont need to create multiple method.
+
+  public void m1(int ...a){ // only created a single method
+  }
+  s.m1();
+  s.m2(10);
+  s.m3(10, 20, 30); => instead of making the different methods for different arguments we can use V...args method
+
+
+  How To create a Stream in java:
+  ------------------------------
+  1. by using static method of Class Present int Stream Interface =>  .of().
+  2. creating a stream from a java.util.Collection implementation using the stream() method:
+
+  List<String> words = Arrays.asList(new String[]{"hello", "hola", "hallo", "ciao"});
+  Stream<String> stream = words.stream();
+
+  Why Use Stream API:
+
+  Before Java 8, processing collections required:
+  Loops (for, while)
+  Complex logic
+  More lines of code
+
+  Stream API simplifies this by:
+  Reducing code
+  Improving readability
+  Supporting functional programming
+  Enabling parallel processing
+
+
+  How Stream Works
+  ----------------
+  A stream works in three main steps:
+
+  1. Source: The data source from where the stream is created.
+     Example: Collection like List, Set, etc.
+
+  2. Intermediate Operations: Used to transform or filter data. These operations are lazy and can be chained.
+      Examples: filter(), map(), sorted()
+
+  3. Terminal Operation: Produces the final result or output. Without this, the stream will not execute.
+     Examples: forEach(), collect(), count()
+
+     Key Features of Stream API
+     --------------------------
+     Does not store data – Streams do not hold elements; they only process data from a source.
+     Works on collections – Mainly used with collections like List, Set, and Map.
+     Supports functional programming – Works seamlessly with lambda expressions.
+     Processes data lazily – Operations are executed only when needed (improves performance).
+     Can be parallel – Supports parallel processing to improve performance on large data sets.
+
+
+  Types of Stream Operations
+  --------------------------
+
+  1. Intermediate Operations
+  --------------------------
+  These operations transform the stream and return another stream.
+  They are lazy, meaning they do not execute until a terminal operation is called.
+
+  Common intermediate operations:
+
+  filter() → selects elements based on a condition
+  map() → transforms each element
+  sorted() → sorts elements (natural or custom order)
+  distinct() → removes duplicate elements
+  limit() → limits the number of elements
+  flatMap() → flattens nested structures into a single stream
+
+  2. Terminal Operations
+  ----------------------
+  These operations produce the final result and trigger the execution of the stream.
+
+  Common terminal operations:
+
+  forEach() → iterates over elements
+  collect() → converts stream into a collection
+  count() → counts elements
+  findFirst() → gets the first element
+  reduce() → combines values
+
+  Parallel Streams:
+  -----------------
+  Stream API also supports parallel processing, which allows tasks to run on multiple threads.
+  ? This example processes elements in parallel instead of sequentially.
+
+  Faster for large datasets
+  Utilizes multi-core CPU for better performance
+
+  ? Important Notes on Parallel Streams
+  Not always faster (depends on data size)
+  Order may not be maintained
+  Be careful with shared data (thread safety issues)
+
+
+  When to Use Stream API
+  -----------------------
+  Working with collections like List, Set, or Map.
+  Performing data transformations (filtering, mapping, sorting).
+  Writing clean, concise, and readable code.
+  Handling large datasets, especially with parallel processing.
+
+  When NOT to Use Stream API
+  -------------------------
+  Logic is very simple, where loops are easier to understand.
+  Performance overhead matters, especially for small datasets.
+  Debugging is critical, as streams can be harder to trace.
+
+  Real-World Use Cases
+  --------------------
+  Data filtering (e.g., users, products, records).
+  Data transformation (convert or modify data).
+  Aggregation (sum, count, average, etc.).
+  Sorting and searching operations.
+  Backend processing in modern applications.
+
+  Limitations of Stream API
+  Not suitable for very small or simple tasks, where loops may be easier.
+  Debugging can be difficult, especially with chained operations.
+  Cannot reuse a stream once it is consumed (you need to create a new stream).

@@ -1,0 +1,9 @@
+
+  Collection Improvements in Java8:
+  ---------------------------------
+  forEach(): This forEach method takes the argument as Consumer interface.
+             That means we can write lamda and send lamda as a argument to this method.
+
+  removeif():
+    used to remove all of the elements of this ArrayList that satisfies a given condition.
+    predicate filter which is passed as a parameter to the method.
