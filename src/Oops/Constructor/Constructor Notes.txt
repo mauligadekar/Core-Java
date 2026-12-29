@@ -1,11 +1,11 @@
 Constructor:
 -----------
  a constructor is a special member of a class used to initialize instance variables of a class.
- purpose of a constructor is to initialization of data fields of an object in the class.
+ purpose of a constructor is to initialization of an object in the class.
 
-Characteristics of Java Constructor:
+Characteristics of Constructor:
 -------------------------------------
- 1. Constructor’s name must be exactly the same as the class name in which it is defined.
+ 1. Constructor’s name must be exactly the same as the class name.
  2. The constructor should not have any return type even void also because if there is a return type,
     JVM would consider as a method, not a constructor.
 
@@ -73,7 +73,7 @@ Characteristics of Java Constructor:
  2.	It has no return type even void also.	                        It has both void and return type.
 
  3.	If we don’t provide any constructor in the class, 	           Method is not provided by the compiler in any case.
-    Java Compiler provides a default constructor for that class.
+   Java Compiler provides a default constructor for that class.
 
  4.	Constructor’s name must be the same as the name of the class.	Method name may or may not be the same name as
                                                                      the class name.

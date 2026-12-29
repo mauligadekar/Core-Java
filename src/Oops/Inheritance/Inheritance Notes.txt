@@ -1,0 +1,9 @@
+  What is Inheritance in Java?
+  ---------------------------
+  inheritance is a process by which a child class acquires all the properties and behaviors of the parent class.
+  Inheritance represents the IS-A relationship, also known as a parent-child relationship.
+  the extends keyword for class inheritance, and
+  the implements keyword for interface implementation.
+
+  Realtime Example of Inheritance
+  In the real world, a child inherits certain features or characteristics of its parents.

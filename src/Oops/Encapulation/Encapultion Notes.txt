@@ -1,0 +1,78 @@
+
+   It is the process of binding data and corresponding methods (behavior) together into a single unit called a class.
+
+   Real-Time Example 2: Bank Account
+   ---------------------------------
+
+   Suppose you have a bank account. If the balance field in the bank’s software were declared as public,
+   anyone could access or modify your account balance directly. This would be a serious security risk.
+   To prevent this, the balance field is declared private so that anyone cannot see your account balance.
+
+   If an account holder wants to check their balance or perform transactions,
+   they must use public methods such as getBalance(), deposit(), or withdraw() defined inside that class.
+   These methods may first verify the user’s identity by checking authentication details such as a username,
+   account number, password, or other credentials before allowing access.
+
+   This approach protects the internal data of the account from unauthorized access and modification.
+   Restricting direct access to data and providing controlled access through methods is an example of encapsulation in Java.
+
+   How to Achieve Encapsulation in Java
+   -----------------------------------
+   Declare the instance variables (fields) of a class as private.
+   Provide public methods, such as getter and setter methods, in the class
+   to read (retrieve) or modify (set) the values of the private fields when required.
+
+   Tightly Encapsulated Class in Java
+   ----------------------------------
+   If all instance variables of a class are declared as private,
+   the class is called a tightly encapsulated class in Java.
+
+   Getter and setter methods are not required for a class to be tightly encapsulated.
+   The access modifiers of getter and setter methods do not affect whether a class is tightly encapsulated.
+   If a parent class is not tightly encapsulated, then none of its child classes can be tightly encapsulated
+   because they inherit the parent class’s non-private fields by default.
+   Non-private fields defined in a parent class prevent all of its subclasses from being tightly encapsulated.
+
+   Advantage of Encapsulation in Java
+   -----------------------------------
+   It prevents the other classes from accessing the private fields.
+   If you don’t define the setter method in the class, then the fields can be made read-only.
+   If you don’t define the getter method in the class, then the fields can be made write-only.
+   If you define both getter and setter methods in the class, then the fields can be made read-write.
+
+   Data Hiding in Java
+   -------------------
+   The main purpose of data hiding is to protect an object’s internal state (data).
+   It does not allow direct access to or modification of the object’s private data.
+   It provides access through public methods, which can perform validation,
+   authentication, or other checks before allowing the data to be read or modified.
+
+   Key Points of Encapsulation in Java
+   -----------------------------------
+   Encapsulation is commonly explained as the combination of data hiding and abstraction.
+   Encapsulation = Data Hiding + Abstraction
+   Data hiding protects an object’s internal data from direct access.
+   Controlled access to private data is usually provided through public methods, such as getter and setter methods.
+
+   Getter Method in Java
+   --------------------
+   A method that is used to retrieve/get the value of a variable is called a getter method in Java.
+   The return type of the getter method must match the data type of the variable.
+   Ex.
+   public String getName() {
+     return name;
+   }
+
+   Setter Method in Java
+   ---------------------
+   A method that is used for updating or setting the value of a variable is called setter method in Java.
+   This method is also known as a mutator method in Java.
+   Ex.
+   public void setName(String name) {
+       this.name = name;
+   }
+
+  => If a variable is of boolean type, the getter method’s prefix can be either is or get.
+  private boolean active;
+  public boolean isActive() { return active; }
+  public boolean getActive() { return active; } // Also valid

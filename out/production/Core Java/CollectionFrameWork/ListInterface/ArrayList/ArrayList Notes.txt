@@ -65,7 +65,8 @@ Advantage of ArrayList in Java :
 Disadvantage of ArrayList :
 
 (a) Slow performance: ArrayList can have slow performance when dealing with a large number of elements.
-                      because it needs to resize the array and copy the elements to the new array every time it exceeds its capacity.
+                      because it needs to resize the array and copy the elements to the new array
+                      every time it exceeds its capacity.
 
 (b) Not thread-safe
 

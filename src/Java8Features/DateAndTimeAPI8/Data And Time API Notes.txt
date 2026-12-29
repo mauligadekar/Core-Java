@@ -1,0 +1,17 @@
+
+  Date & Time API
+  ---------------
+  The Date & Time API was introduced in Java 8 to replace the old java.util.Date and Calendar classes,
+  which were complex, error-prone, and not thread-safe.
+  The new API is part of the package: java.time
+  It is modern, clean, and much easier to use for handling date and time in Java applications.
+
+  Why New Date & Time API?
+  -----------------------
+  Old Java date classes had several problems:
+
+  Confusing design that was hard to understand
+  Mutable objects, meaning values could change unexpectedly
+  Poor handling of time zones and formatting
+  Java 8 solved these issues with a simple, powerful,
+  and immutable API that makes date and time handling much easier and safer.

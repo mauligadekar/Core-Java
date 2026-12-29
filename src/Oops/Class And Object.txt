@@ -3,7 +3,8 @@
 
  Difference between Classes and Objects in Java
 
- A class is a user-defined data type, whereas an object is instance of a class that combines data and behavior (methods) into a single unit
+ A class is a user-defined data type,
+ whereas an object is instance of a class that combines data and behavior (methods) into a single unit
  A class generates objects, whereas an object gives life to a class.
  Classes do not occupy memory location, but objects occupy memory location.
  Classes cannot be manipulated due to not available in the memory location, but objects can be manipulated.
@@ -13,7 +14,7 @@
 
  For Which Purpose Do We Create Object of Class in Java?
 
- => everything is done in the form of objects only.
+=> everything is done in the form of objects only.
 => The object provides temporary storage for our data.
 => By creating an object, we can call the members of one class from another class.
    To access members of any particular class, we have to create an object of the respective class
@@ -69,7 +70,7 @@
   -----------------------------------------
   When you write a Java program, it is saved with a .java extension
   When you compile it, the Java compiler creates a bytecode file named Student.class on the disk.
-  This .class file contains platform-independent bytecode that can run on any system with a JVM installed.
+  This .class file contains platform-independent bytecode that can run on any system where a JVM installed.
 
  Step 2: Loading .class File into Memory
  ---------------------------------------

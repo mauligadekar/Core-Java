@@ -18,16 +18,18 @@ public class StreamExample {
         empList.add(new Employee(127, "Shesha", 500000));//5
         empList.add(new Employee(128, "karan", 600000));//5
 
+
         // write a program to print employee name start with s
         // using stream
         // filter() => filter record based on the give condition
-        empList.stream().
-                filter((r) -> r.getEmpName().startsWith("S")).forEach((t) -> System.out.println(t.getEmpName()));
+//        empList.stream().
+//                filter((r) -> r.getEmpName().startsWith("S")).forEach((t) -> System.out.println(t.getEmpName()));
 
         // Using of() methid of static class we cna create a stream in java
        // Stream<String> stream = Stream.of("hello","hola", "hallo", "ciao");
 
         // Intermediate operation will provide output when the terminal operation is invoked
+
 
     }
 }

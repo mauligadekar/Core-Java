@@ -111,6 +111,8 @@
   count() → counts elements
   findFirst() → gets the first element
   reduce() → combines values
+  min() -> Returns the minimum value in the stream wrapped in an Optional
+  max() -> Returns the maximum value in the stream wrapped in an Optional
 
   Parallel Streams:
   -----------------
