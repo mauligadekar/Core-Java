@@ -4,29 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="Third commit">
-      <change afterPath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/LocalDate1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/LocalTime2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/ConditionalStatement Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/DataTypes/DataType.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/DataTypes/DatatypeExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/InputAndOutput/UsingBufferReader.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/InputAndOutput/UsingScannerClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/JavaVariables/Java Variables Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/JavaVariables/TypesOfVariables.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/JavaVariables/VariableShadowing.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/ArithmeticOperators.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/BitwiseOperator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/InstanceOfOperator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/LogicalOperator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/Operator Notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/TernaryOperator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/UnaryOperator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Syntax And Structure.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/Data And Time API Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/Data And Time API Notes.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Java8Features/StreamAPI6/Java8StreamOperation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Java8Features/StreamAPI6/Java8StreamOperation.java" afterDir="false" />
-    </list>
+    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="Third commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -560,9 +538,9 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial commit" />
     <MESSAGE value="first commit" />
-    <MESSAGE value="second commit" />
     <MESSAGE value="Third commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Third commit" />
+    <MESSAGE value="second commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="second commit" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
