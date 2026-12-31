@@ -4,7 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="Third commit" />
+    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="second commit">
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Basic Interview Question.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/IfStatement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/IfelseStatement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/IfelseifLadder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/Java14SwitchExpression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/NestedifStatement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/SwitchStatement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/Break.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/Continue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/DoWhileLoop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/EnhanceForLoop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/ForLoop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/InvertedTrianglePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/Loops Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/NestedLoop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/PyramidPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/RightAngledTrianglePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Loops/WhileLoop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/ConditionalStatement Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/ConditionalStatement Notes.txt" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,59 +67,59 @@
     <decayedCancelled>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.0225010314789477E-235" />
-      <entry key="S5" value="1.0089403756279749E-94" />
-      <entry key="S10" value="1.0044602409393685E-47" />
-      <entry key="S30" value="2.1576330397810759E-16" />
-      <entry key="S60" value="1.4689185918005791E-8" />
-      <entry key="M2" value="1.2174746293490635E-4" />
-      <entry key="M5" value="0.03026053116978206" />
-      <entry key="M10" value="0.2207097089137313" />
-      <entry key="M15" value="0.4477753126650043" />
-      <entry key="M30" value="0.9905371597778797" />
-      <entry key="H1" value="2.242623111042222" />
-      <entry key="H2" value="6.034786384098671" />
-      <entry key="H4" value="13.975988329662034" />
-      <entry key="D1" value="58.364975949224196" />
-      <entry key="W1" value="155.80884547201612" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="5.419583049148809E-118" />
+      <entry key="S60" value="2.32799982970586E-59" />
+      <entry key="M2" value="4.825520121637774E-30" />
+      <entry key="M5" value="1.933407715878559E-12" />
+      <entry key="M10" value="1.6720470112649187E-6" />
+      <entry key="M15" value="1.7855105046338655E-4" />
+      <entry key="M30" value="0.022104429012907652" />
+      <entry key="H1" value="0.34169596537420865" />
+      <entry key="H2" value="2.2835884331833225" />
+      <entry key="H4" value="8.532530946019063" />
+      <entry key="D1" value="54.05185130587036" />
+      <entry key="W1" value="154.7224915672463" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000017257" />
-      <entry key="S2" value="1.001146180936727" />
-      <entry key="S5" value="1.0677487881693308" />
-      <entry key="S10" value="1.295153996302439" />
-      <entry key="S30" value="2.1148373137323153" />
-      <entry key="S60" value="2.7727322034291317" />
-      <entry key="M2" value="3.4310378003404574" />
-      <entry key="M5" value="4.506849709840948" />
-      <entry key="M10" value="5.791862283742986" />
-      <entry key="M15" value="6.814147403322145" />
-      <entry key="M30" value="8.99149574830384" />
-      <entry key="H1" value="14.348769569177568" />
-      <entry key="H2" value="30.699169803659473" />
-      <entry key="H4" value="62.33958249952164" />
-      <entry key="D1" value="257.7203618042783" />
-      <entry key="W1" value="862.9592936456187" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000000446" />
+      <entry key="S60" value="1.0000002953112712" />
+      <entry key="M2" value="1.000844214966924" />
+      <entry key="M5" value="1.1210441692191828" />
+      <entry key="M10" value="1.7332368519469925" />
+      <entry key="M15" value="2.4124601394920164" />
+      <entry key="M30" value="4.115200280335635" />
+      <entry key="H1" value="7.947184215515676" />
+      <entry key="H2" value="19.559656913516093" />
+      <entry key="H4" value="47.995597844108616" />
+      <entry key="D1" value="250.74850562687803" />
+      <entry key="W1" value="868.3437423533788" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.5167616095979584E-6" />
-      <entry key="MS500" value="0.07588718027498428" />
-      <entry key="S2" value="0.525594624357777" />
-      <entry key="S5" value="0.8294439191819178" />
-      <entry key="S10" value="1.1490202387503752" />
-      <entry key="S30" value="2.042422052245348" />
-      <entry key="S60" value="2.728744061143607" />
-      <entry key="M2" value="3.40568161517368" />
-      <entry key="M5" value="4.524857646392071" />
-      <entry key="M10" value="6.005424723675441" />
-      <entry key="M15" value="7.2566640369538495" />
-      <entry key="M30" value="9.978768604700589" />
-      <entry key="H1" value="16.587956629483788" />
-      <entry key="H2" value="36.72886933880957" />
-      <entry key="H4" value="76.30992590355308" />
-      <entry key="D1" value="316.0818675625828" />
-      <entry key="W1" value="1018.7668371315755" />
+      <entry key="MS100" value="0.14161048566197482" />
+      <entry key="MS500" value="0.6764241155251373" />
+      <entry key="S2" value="0.906890328933143" />
+      <entry key="S5" value="0.9616607887129919" />
+      <entry key="S10" value="0.980643048572207" />
+      <entry key="S30" value="0.9935055968911066" />
+      <entry key="S60" value="0.9967478033547862" />
+      <entry key="M2" value="0.9992151426650693" />
+      <entry key="M5" value="1.12030729884468" />
+      <entry key="M10" value="1.732642954498751" />
+      <entry key="M15" value="2.4120603633626336" />
+      <entry key="M30" value="4.1367331417721696" />
+      <entry key="H1" value="8.288012359145933" />
+      <entry key="H2" value="21.841163317347554" />
+      <entry key="H4" value="56.52461175176679" />
+      <entry key="D1" value="304.79712884450646" />
+      <entry key="W1" value="1023.0649389093335" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -127,6 +148,7 @@
     "Application.BankAccountManagementSystem (1).executor": "Run",
     "Application.BankAccountManagementSystem.executor": "Run",
     "Application.BlockingQueueExample.executor": "Run",
+    "Application.Break.executor": "Run",
     "Application.ByImplementingRunableInterface (1).executor": "Run",
     "Application.ByImplementingRunableInterface (2).executor": "Run",
     "Application.ByImplementingRunableInterface.executor": "Run",
@@ -156,6 +178,7 @@
     "Application.ConstructorChainingThisSuper.executor": "Run",
     "Application.ConstructorOverloading1.executor": "Run",
     "Application.ConstructorOverloading2.executor": "Run",
+    "Application.Continue.executor": "Run",
     "Application.CopyOnWriteArrayListClass.executor": "Run",
     "Application.CpmparableExample.executor": "Debug",
     "Application.CreateMultipleThreads (1).executor": "Run",
@@ -173,11 +196,13 @@
     "Application.DefaultStaticExample2 (1).executor": "Run",
     "Application.DefaultStaticExample2.executor": "Run",
     "Application.DequeExample.executor": "Run",
+    "Application.DoWhileLoop.executor": "Run",
     "Application.DoubleEqualOperatorTest.executor": "Run",
     "Application.DoubleEqualOperatorTest2.executor": "Run",
     "Application.EncapulationExample1.executor": "Run",
     "Application.EncapulationExample2.executor": "Run",
     "Application.EncapulationExample3.executor": "Run",
+    "Application.EnhanceForLoop.executor": "Run",
     "Application.EnumCanHaveCustomeMethod (1).executor": "Run",
     "Application.EnumCanHaveCustomeMethod (2).executor": "Run",
     "Application.EnumCanHaveCustomeMethod (3).executor": "Run",
@@ -207,6 +232,7 @@
     "Application.FinallyExample_6.executor": "Run",
     "Application.FinallyExample_7.executor": "Run",
     "Application.FinallyNotExecute.executor": "Run",
+    "Application.ForLoop.executor": "Run",
     "Application.FunctionalInterfaceExample.executor": "Run",
     "Application.GenericClassExample (1).executor": "Run",
     "Application.GenericClassExample (2).executor": "Run",
@@ -230,6 +256,8 @@
     "Application.HashTable.executor": "Run",
     "Application.HowToIterateMap.executor": "Run",
     "Application.IdentityHashMapExample.executor": "Run",
+    "Application.IfelseStatement.executor": "Run",
+    "Application.IfelseifLadder.executor": "Run",
     "Application.IllegalArgumentException7.executor": "Run",
     "Application.IllegalStateException9.executor": "Run",
     "Application.ImmutableList.executor": "Run",
@@ -237,6 +265,7 @@
     "Application.ImmutableSet.executor": "Run",
     "Application.ImmutableTest.executor": "Run",
     "Application.IntegerObjectsExample.executor": "Run",
+    "Application.InvertedTrianglePattern.executor": "Run",
     "Application.IterareUsingIterator2.executor": "Run",
     "Application.IterateMapUsingIteraor1.executor": "Run",
     "Application.IterateSetUsingIterator.executor": "Run",
@@ -246,6 +275,7 @@
     "Application.IteratorExample.executor": "Run",
     "Application.IteratorExample_2.executor": "Run",
     "Application.IteratorExample_3.executor": "Run",
+    "Application.Java14SwitchExpression.executor": "Run",
     "Application.Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx.executor": "Run",
     "Application.Java8StreamOperation (1).executor": "Run",
     "Application.Java8StreamOperation.executor": "Run",
@@ -272,7 +302,9 @@
     "Application.MultiCatchExample_2.executor": "Run",
     "Application.MultipleThreadPriority.executor": "Run",
     "Application.NestedExample_2.executor": "Run",
+    "Application.NestedLoop.executor": "Run",
     "Application.NestedTryExample_1.executor": "Run",
+    "Application.NestedifStatement.executor": "Run",
     "Application.NevigableMapMethods.executor": "Run",
     "Application.NoClassDefFoundError5.executor": "Run",
     "Application.NoClassDefFoundExcepiton5.executor": "Run",
@@ -287,10 +319,12 @@
     "Application.ParameterizedConstructor.executor": "Run",
     "Application.PriorityQueueExample.executor": "Run",
     "Application.PrivateConstructor.executor": "Run",
+    "Application.PyramidPattern.executor": "Run",
     "Application.RemoveDuringIteration.executor": "Run",
     "Application.RetriveStudent.executor": "Run",
     "Application.ReturnStatementEx_1.executor": "Run",
     "Application.ReturnStatementEx_2.executor": "Run",
+    "Application.RightAngledTrianglePattern.executor": "Run",
     "Application.SetExample1.executor": "Run",
     "Application.SetMethods.executor": "Run",
     "Application.SortedMapMethods.executor": "Run",
@@ -313,6 +347,7 @@
     "Application.StringPoolExample.executor": "Run",
     "Application.SubStringExample1.executor": "Run",
     "Application.SubStringExample2.executor": "Run",
+    "Application.SwitchStatement.executor": "Run",
     "Application.SycnhronizedHashMap.executor": "Run",
     "Application.Synchronization.executor": "Run",
     "Application.SynchronizationExample.executor": "Run",
@@ -383,9 +418,11 @@
     "Application.VolatileExample.executor": "Run",
     "Application.WaitNotifyExample.executor": "Run",
     "Application.WaysToIterateArrayList.executor": "Run",
+    "Application.WhileLoop.executor": "Run",
     "Application.WithoutAutomicInteger.executor": "Run",
     "Application.YeildMethod (1).executor": "Run",
     "Application.YeildMethod.executor": "Run",
+    "Application.ifStatement.executor": "Run",
     "Application.listIteratorExample_2.executor": "Run",
     "Application.splitMethod.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -420,13 +457,13 @@
       <recent name="D:\Backend DevelopMent\Core Java\src\Multhreading\Methods" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.UsingBufferReader">
-    <configuration name="ArithmeticOperators" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaBasic.Operators.ArithmeticOperators" />
+  <component name="RunManager" selected="Application.PyramidPattern">
+    <configuration name="Break" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.Loops.Break" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaBasic.Operators.*" />
+          <option name="PATTERN" value="JavaBasic.Loops.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -434,12 +471,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DatatypeExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaBasic.DataTypes.DatatypeExample" />
+    <configuration name="Continue" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.Loops.Continue" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaBasic.DataTypes.*" />
+          <option name="PATTERN" value="JavaBasic.Loops.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -447,12 +484,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="UnaryOperator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaBasic.Operators.UnaryOperator" />
+    <configuration name="InvertedTrianglePattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.Loops.InvertedTrianglePattern" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaBasic.Operators.*" />
+          <option name="PATTERN" value="JavaBasic.Loops.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -460,12 +497,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="UsingBufferReader" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaBasic.InputAndOutput.UsingBufferReader" />
+    <configuration name="PyramidPattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.Loops.PyramidPattern" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaBasic.InputAndOutput.*" />
+          <option name="PATTERN" value="JavaBasic.Loops.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -473,12 +510,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="UsingScannerClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="JavaBasic.InputAndOutput.UsingScannerClass" />
+    <configuration name="RightAngledTrianglePattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.Loops.RightAngledTrianglePattern" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="JavaBasic.InputAndOutput.*" />
+          <option name="PATTERN" value="JavaBasic.Loops.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -487,19 +524,19 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Application.ArithmeticOperators" />
-      <item itemvalue="Application.DatatypeExample" />
-      <item itemvalue="Application.UnaryOperator" />
-      <item itemvalue="Application.UsingBufferReader" />
-      <item itemvalue="Application.UsingScannerClass" />
+      <item itemvalue="Application.Break" />
+      <item itemvalue="Application.Continue" />
+      <item itemvalue="Application.InvertedTrianglePattern" />
+      <item itemvalue="Application.PyramidPattern" />
+      <item itemvalue="Application.RightAngledTrianglePattern" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.UsingBufferReader" />
-        <item itemvalue="Application.UsingScannerClass" />
-        <item itemvalue="Application.UnaryOperator" />
-        <item itemvalue="Application.ArithmeticOperators" />
-        <item itemvalue="Application.DatatypeExample" />
+        <item itemvalue="Application.PyramidPattern" />
+        <item itemvalue="Application.InvertedTrianglePattern" />
+        <item itemvalue="Application.RightAngledTrianglePattern" />
+        <item itemvalue="Application.Continue" />
+        <item itemvalue="Application.Break" />
       </list>
     </recent_temporary>
   </component>

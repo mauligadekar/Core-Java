@@ -2,3 +2,14 @@
    What Are Conditional Statements?
    Conditional statements allow your program to check conditions (like true or false) and
    decide which block of code to execute.
+
+   Type	Description
+   ----------------
+   if statement	=>          Executes a block only if condition is true
+   if-else statement => 	Executes one block if true, another if false
+   if-else-if ladder => 	Checks multiple conditions sequentially
+   nested if	    =>      if inside another if (It’s useful when multiple conditions depend on each other.)
+   switch statement => 	    Selects one case from multiple options
+
+   Java 14+ Enhancement – Switch Expressions
+   Modern Java allows switch as an expression, returning a value directly.

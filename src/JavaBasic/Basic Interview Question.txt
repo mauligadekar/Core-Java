@@ -1,0 +1,148 @@
+
+  What is Java?
+  ------------
+  Java is a high-level, object-oriented, and platform-independent programming language developed by Sun Microsystems
+  (now owned by Oracle).
+
+  Desktop applications
+  Web applications
+  Mobile apps (Android)
+  Cloud and enterprise solutions
+  Games and IoT devices
+
+  The main idea behind Java is “Write Once, Run Anywhere” (WORA) —
+  meaning a Java program can run on any system that has a Java Virtual Machine (JVM), without needing changes.
+
+  History
+  -------
+  1991: Java project started by James Gosling and team at Sun Microsystems, originally named Oak.
+  1995: Officially released as Java, with the  “Write Once, Run Anywhere”, focusing on platform independence.
+
+  Key Features of Java
+  --------------------
+  Object-Oriented – Modular, reusable, and maintainable code.
+  Platform-Independent – Runs on any system via JVM.
+  Secure – Built-in security features via JVM and classloader.
+  Robust – Strong memory management, exception handling, type checking.
+  Multithreaded – Simultaneous task execution.
+  High Performance – Uses JIT compiler for faster execution.
+  Distributed & Networked – Supports RMI, JSP, Servlets.
+  Dynamic & Extensible – Classes can load at runtime, integrates with Kotlin.
+
+  Java Components
+  ---------------
+  1. JDK (Java Development Kit)
+  -----------------------------
+  The complete toolkit for developers.
+  Includes JRE + development tools (compiler, debugger, etc.).
+  Used to write, compile, and run Java programs.
+
+  2. JRE (Java Runtime Environment)
+  --------------------------------
+  Provides the libraries and JVM needed to run Java applications.
+  It cannot compile Java programs — only executes them.
+
+  3. JVM (Java Virtual Machine)
+  -----------------------------
+  The heart of Java technology.
+  Converts bytecode into machine code.
+  Handles memory management, garbage collection, and security.
+
+  How Java Works (Simplified)
+  --------------------------
+  You write code in .java file.
+  The Java compiler (javac) converts it into bytecode (.class file).
+  The JVM interprets and executes this bytecode on any system.
+
+  Java Source Code (.java)
+          ↓
+     Java Compiler
+          ↓
+     Bytecode (.class)
+          ↓
+     JVM (Execution)
+
+
+   How Java Achieves Platform Independence
+   ----------------------------------------
+   The secret lies in Bytecode — an intermediate form of your Java code.
+
+   Here’s the process
+   You write source code – Hello.java
+   The Java Compiler (javac) converts it into bytecode – Hello.class
+   The JVM reads the bytecode and converts it into machine code specific to your system (Windows/Linux/macOS).
+
+   What is Bytecode?
+   -------------------
+   Bytecode is a special, platform-neutral code generated after compilation of a Java program.
+   It’s stored in .class files and can be executed by any JVM.
+
+   Think of it like this:
+
+   Java Compiler → creates Bytecode
+   JVM → translates Bytecode → Machine Code
+
+   Q. Who developed Java and when?
+   ---------------------------------
+   Java was developed by James Gosling at Sun Microsystems in 1995.
+
+   . Is JVM platform dependent?
+   Yes, JVM is platform dependent. Java bytecode is platform independent.
+
+   Q. Why does Java use bytecode?
+   Bytecode makes Java portable, fast, and secure.
+
+   Q. Explain the Java program compilation and execution process.
+   -------------------------------------------------------------
+   Write code → .java file
+   Compile → javac → .class bytecode
+   JVM loads bytecode using Class Loader
+   Bytecode Verifier checks safety
+   Execution Engine runs the code
+   JIT compiler optimizes performance
+
+   Q. What is the role of Class Loader?
+   It loads class files into JVM at runtime.
+
+   Q15. What is Bytecode Verifier?
+   It checks bytecode for:
+   Illegal code
+   Violations
+   Security threats
+
+   Q. What is JIT compiler?
+   -----------------------
+   JIT (Just-In-Time) compiler improves performance by converting bytecode into machine code at runtime.
+
+   Q. Why is the main method static?
+   So JVM can call it without creating an object.
+
+   Q. What happens during compilation?
+   --------------------------------------
+   Compiler checks:
+
+   Syntax
+   Type safety
+   Converts code into bytecode
+
+   Example of compile-time error:
+   System.out.println("Hello"  // missing parenthesis
+
+   Q. What happens during runtime?-
+   ---------------------------------
+   JVM executes bytecode using:
+
+   ClassLoader
+   Verifier
+   Execution Engine
+
+   Example of runtime error:
+   int x = 10 / 0;  // ArithmeticException
+
+   Q. What is the role of Maven/Gradle?
+   ---------------------------------------
+   Build automation tools used for:
+
+   Managing dependencies
+   Compiling code
+   Packaging applications

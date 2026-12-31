@@ -1,0 +1,91 @@
+  Loops in Java
+  Loops in Java are used to repeat a block of code multiple times.
+
+  1. for Loop
+  -----------
+  Used when you know how many times you want to repeat a block.(exaxt number of iteration is Known)
+
+  Syntax:
+  for (initialization; condition; update) {
+      // code to execute
+  }
+
+  2. while Loop
+  -------------
+  When we need to execute the block of code again and again based on the given boolean condition.
+  used when exact number of iterationn is unknown.
+
+  Syntax:
+  while (condition) {
+      // code to execute
+  }
+
+  3. do-while Loop
+  ----------------
+  exact number of iterations is Unknown and You need to execute the block of code at least one.
+  Useful when code must run at least once regardless of condition.
+
+
+  Syntax:
+  do {
+      // code to execute
+  } while (condition);
+
+  4. for-each Loop
+  ---------------
+  Used to iterate through arrays or collections without worrying about index.
+  Introduced in Java 5 (enhanced for loop).
+
+  Syntax:
+  for (type var : arrayOrCollection) {
+      // code
+  }
+
+  Nested Loops-
+  ------------
+  You can place one loop inside another. Useful for patterns, matrices, etc.
+
+
+  Break & Continue Statements and Pattern Programming in Java
+  -----------------------------------------------------------
+  sometimes you need to control the execution of program. That’s where break and continue comes.
+
+  Break Statement
+  --------------
+  Terminates the current loop immediately.
+  Used to exit early when a condition is met.
+
+                        ┌─────────────┐
+                        │ Start Loop  │
+                        └──────┬──────┘
+                               ↓
+                       ┌───────────────┐
+                       │ Condition met? │
+                       └──────┬────────┘
+                          Yes ↓      No ↓
+                   ┌───────────────┐   │
+                   │ break → Exit  │   │
+                   │ from loop     │   │
+                   └───────────────┘   │
+                                       ↓
+                                 Next iteration
+
+  Continue Statement
+  ------------------
+  Skips current iteration and moves to the next iteration.
+  Useful when you want to ignore certain conditions.
+
+                           ┌─────────────┐
+                           │ Start Loop  │
+                           └──────┬──────┘
+                                  ↓
+                          ┌───────────────┐
+                          │ Condition met? │
+                          └──────┬────────┘
+                             Yes ↓      No ↓
+                      ┌────────────────────┐
+                      │ continue → Skip    │
+                      │ current iteration  │
+                      └────────────────────┘
+                                          ↓
+                                    Next iteration
