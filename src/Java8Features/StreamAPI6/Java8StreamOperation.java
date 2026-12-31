@@ -1,5 +1,8 @@
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
+import java.util.OptionalInt;
+import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 
@@ -67,7 +70,7 @@ public class Java8StreamOperation {
 
         System.out.println("-------------------------------------");
 
-        //Sorting the names according to natural order
+        // 7.Sorting the names according to natural order
         names.stream().sorted().forEach(System.out::println);
 
         System.out.println("----------------------------------------");
@@ -75,6 +78,46 @@ public class Java8StreamOperation {
         //Sorting the names according to their length
         names.stream().sorted((String name1, String name2) -> name1.length() - name2.length()).forEach(System.out::println);
 
+        // 8.reduce() : Produces a single value
+        // Type Of Operation : Terminal Operation
+        //What It Does? : This method performs reduction operation on elements of a stream using initial value
+        //                and binary operation.
+
+        int sum = Arrays.stream(new int []{7, 5, 9, 2, 8, 1}).reduce(0,(a, b)-> a + b); // 32
+        System.out.println(sum);
+
+        // Methods min(), max(), count() and collect() are special cases of reduction operation.
+
+     // 9. min() : Finding the minimum
+    // Type Of Operation : Terminal Operation
+   // What It Does? : It returns minimum element in a stream wrapped in an Optional object.
+
+        OptionalInt min = Arrays.stream(new int[] {7, 5, 9, 2, 8, 1}).min();
+        System.out.println(min);
+
+       //Output : OptionalInt[1]
+      //Here, min() of IntStream will be used as we are passing an array of ints
+
+        OptionalInt max = Arrays.stream(new int [] {7, 5, 9, 2, 8, 1}).max(); // OptionalInt[9]
+        System.out.println(max);
+
+        // 10. collect() : converts stream into a collection Container
+        // Type Of Operation : Terminal Operation
+        List<String> first3elements = names.stream().limit(3).collect(Collectors.toList());
+        System.out.println(first3elements);
+
+        // 11. anyMatch() : Any one element matches
+        // Type Of Operation : Short-circuiting Terminal Operation
+
+        if(names.stream().anyMatch((String name) -> name.length() == 5 )){
+            System.out.println("Yes... There is a name exist with 5 letters");
+        }
+
+        // allMatch() : All elements matches
+        if(names.stream().allMatch((String name) -> name.length() > 5))
+        {
+            System.out.println("All are big names");
+        }
 
     }
 }

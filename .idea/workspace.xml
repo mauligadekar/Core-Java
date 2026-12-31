@@ -4,7 +4,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="Third commit" />
+    <list default="true" id="3a314a63-3ce3-4344-9072-7d150deafdb6" name="Changes" comment="Third commit">
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/LocalDate1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/LocalTime2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/ConditionalStatements/ConditionalStatement Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/DataTypes/DataType.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/DataTypes/DatatypeExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/InputAndOutput/UsingBufferReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/InputAndOutput/UsingScannerClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/JavaVariables/Java Variables Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/JavaVariables/TypesOfVariables.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/JavaVariables/VariableShadowing.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/ArithmeticOperators.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/BitwiseOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/InstanceOfOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/LogicalOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/Operator Notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/TernaryOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Operators/UnaryOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/JavaBasic/Syntax And Structure.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/Data And Time API Notes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Java8Features/DateAndTimeAPI8/Data And Time API Notes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Java8Features/StreamAPI6/Java8StreamOperation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Java8Features/StreamAPI6/Java8StreamOperation.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,59 +68,59 @@
     <decayedCancelled>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.582194116906241E-154" />
-      <entry key="S5" value="3.0178934754476893E-62" />
-      <entry key="S10" value="1.737208529638192E-31" />
-      <entry key="S30" value="5.579783106763955E-11" />
-      <entry key="S60" value="7.4697945800175855E-6" />
-      <entry key="M2" value="0.002733093667175672" />
-      <entry key="M5" value="0.09460035628438723" />
-      <entry key="M10" value="0.3235023904659377" />
-      <entry key="M15" value="0.5199206394013565" />
-      <entry key="M30" value="0.9627353069714603" />
-      <entry key="H1" value="1.9398940146703503" />
-      <entry key="H2" value="4.839798126615555" />
-      <entry key="H4" value="11.117109806214108" />
-      <entry key="D1" value="48.855202075078395" />
-      <entry key="W1" value="140.96769239332346" />
+      <entry key="S2" value="1.0225010314789477E-235" />
+      <entry key="S5" value="1.0089403756279749E-94" />
+      <entry key="S10" value="1.0044602409393685E-47" />
+      <entry key="S30" value="2.1576330397810759E-16" />
+      <entry key="S60" value="1.4689185918005791E-8" />
+      <entry key="M2" value="1.2174746293490635E-4" />
+      <entry key="M5" value="0.03026053116978206" />
+      <entry key="M10" value="0.2207097089137313" />
+      <entry key="M15" value="0.4477753126650043" />
+      <entry key="M30" value="0.9905371597778797" />
+      <entry key="H1" value="2.242623111042222" />
+      <entry key="H2" value="6.034786384098671" />
+      <entry key="H4" value="13.975988329662034" />
+      <entry key="D1" value="58.364975949224196" />
+      <entry key="W1" value="155.80884547201612" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000506113" />
-      <entry key="S10" value="1.0000071967857984" />
-      <entry key="S30" value="1.0330126419477978" />
-      <entry key="S60" value="1.4771240081517538" />
-      <entry key="M2" value="3.39702953956661" />
-      <entry key="M5" value="8.772811518204874" />
-      <entry key="M10" value="13.718578194474363" />
-      <entry key="M15" value="16.673326030747145" />
-      <entry key="M30" value="21.841037106382363" />
-      <entry key="H1" value="28.071822639778265" />
-      <entry key="H2" value="39.04410476452511" />
-      <entry key="H4" value="59.502818503282874" />
-      <entry key="D1" value="229.61795184651976" />
-      <entry key="W1" value="815.458502130264" />
+      <entry key="MS500" value="1.0000000000017257" />
+      <entry key="S2" value="1.001146180936727" />
+      <entry key="S5" value="1.0677487881693308" />
+      <entry key="S10" value="1.295153996302439" />
+      <entry key="S30" value="2.1148373137323153" />
+      <entry key="S60" value="2.7727322034291317" />
+      <entry key="M2" value="3.4310378003404574" />
+      <entry key="M5" value="4.506849709840948" />
+      <entry key="M10" value="5.791862283742986" />
+      <entry key="M15" value="6.814147403322145" />
+      <entry key="M30" value="8.99149574830384" />
+      <entry key="H1" value="14.348769569177568" />
+      <entry key="H2" value="30.699169803659473" />
+      <entry key="H4" value="62.33958249952164" />
+      <entry key="D1" value="257.7203618042783" />
+      <entry key="W1" value="862.9592936456187" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.18946457081379975" />
-      <entry key="MS500" value="0.7169776240079136" />
-      <entry key="S2" value="0.9201876506248751" />
-      <entry key="S5" value="0.9672763296629007" />
-      <entry key="S10" value="0.9835091510181437" />
-      <entry key="S30" value="1.0271755559029807" />
-      <entry key="S60" value="1.4716372764083812" />
-      <entry key="M2" value="3.391273916057521" />
-      <entry key="M5" value="8.857236357736188" />
-      <entry key="M10" value="14.032899260584173" />
-      <entry key="M15" value="17.184898081398703" />
-      <entry key="M30" value="22.797095207533715" />
-      <entry key="H1" value="30.00649963344688" />
-      <entry key="H2" value="43.879571495832245" />
-      <entry key="H4" value="70.61621216295765" />
-      <entry key="D1" value="278.47054469200003" />
-      <entry key="W1" value="956.4250609752233" />
+      <entry key="MS100" value="2.5167616095979584E-6" />
+      <entry key="MS500" value="0.07588718027498428" />
+      <entry key="S2" value="0.525594624357777" />
+      <entry key="S5" value="0.8294439191819178" />
+      <entry key="S10" value="1.1490202387503752" />
+      <entry key="S30" value="2.042422052245348" />
+      <entry key="S60" value="2.728744061143607" />
+      <entry key="M2" value="3.40568161517368" />
+      <entry key="M5" value="4.524857646392071" />
+      <entry key="M10" value="6.005424723675441" />
+      <entry key="M15" value="7.2566640369538495" />
+      <entry key="M30" value="9.978768604700589" />
+      <entry key="H1" value="16.587956629483788" />
+      <entry key="H2" value="36.72886933880957" />
+      <entry key="H4" value="76.30992590355308" />
+      <entry key="D1" value="316.0818675625828" />
+      <entry key="W1" value="1018.7668371315755" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -113,310 +135,320 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Application.ArrayDuqueExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArrayIndexOutOfBoundException1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArrayListExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArrayListMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AssertionError10.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AutomicIntegerExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AutomicIntegerExample2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.BankAccountManagementSystem (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.BankAccountManagementSystem.executor&quot;: &quot;Run&quot;,
-    &quot;Application.BlockingQueueExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ByImplementingRunableInterface (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ByImplementingRunableInterface (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ByImplementingRunableInterface.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CheckedException_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ClassCastException4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CollectionEnhamancement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CollectionExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CollectionFrameWork.ListInterface.ArrayList.UserDefinedClassObject.Example_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CollectorsJoiningExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CollectorsJoiningMethodJava8.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ComparableAndComparator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ComparablevsComparatorExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ComparatorExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CompareMethodAndOperator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CompareToMethodTest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConcurrencyAction.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConcurrentHashMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConcurrentHashMapExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConcurrentHashMapExample2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChaining1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChainingDifferentClass2 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChainingDifferentClass2 (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChainingDifferentClass2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChainingThisSuper (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChainingThisSuper (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChainingThisSuper (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorChainingThisSuper.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorOverloading1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ConstructorOverloading2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CopyOnWriteArrayListClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CpmparableExample.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.CreateMultipleThreads (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.CreateMultipleThreads (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.CreateMultipleThreads (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.CreateMultipleThreads.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CreateThreadByExtendingThreadClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DaemonThread8.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DeadlockExample5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DeadlockHandling6.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DeadlockUsingTryLock7.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DefaultAndStaticMethodsEx.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DefaultConstructor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DefaultStaticExample2 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.DefaultStaticExample2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DequeExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DoubleEqualOperatorTest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DoubleEqualOperatorTest2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EncapulationExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EncapulationExample2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EncapulationExample3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumCanHaveCustomeMethod (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumCanHaveCustomeMethod (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumCanHaveCustomeMethod (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumCanHaveCustomeMethod (4).executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumCanHaveCustomeMethod (5).executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumCanHaveCustomeMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumMapExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumSetExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumWIthConstructorAndMethod (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.EnumWIthConstructorAndMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EqualMethodTest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EqualsIgnoreCaseTest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Example_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Example_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Example_3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Example_4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ExceptionInInitializerError6.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ExecutionOrder4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FailFastExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FailSafeExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyExample_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyExample_3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyExample_4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyExample_5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyExample_6.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyExample_7.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FinallyNotExecute.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FunctionalInterfaceExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericClassExample (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericClassExample (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericClassExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericsExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericsExample2 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericsExample2 (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericsExample2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericsInterface (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.GenericsInterface.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GetThreadNameAndID2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashMapExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashMapExample2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashMapExample3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashMapExample4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashMapExample5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashMapMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashMapVsIdentityHashMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashSetExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashSetMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HashTable.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HowToIterateMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IdentityHashMapExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IllegalArgumentException7.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IllegalStateException9.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ImmutableList.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ImmutableMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ImmutableSet.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ImmutableTest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IntegerObjectsExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IterareUsingIterator2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IterateMapUsingIteraor1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IterateSetUsingIterator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IterateUsingAdvanceForLoop1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IterateUsingEnhanancedForLoop.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IterateUsingStreamAPI.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IteratorExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IteratorExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IteratorExample_3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Java8StreamOperation (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.Java8StreamOperation.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Java8VSJava9.executor&quot;: &quot;Run&quot;,
-    &quot;Application.JoinMethod (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.JoinMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LInkedHashMapExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LambdaExpressionExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LiinkedListExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LinkedListMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ListInterfaceMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ListIteratorExample_3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ListIteratorExample_4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ListItertatorExample_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LoginExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MainThread1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MapMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MapRealLifeExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MethodsPrintExceoptionInfo_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultiCatchExample_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultiCatchExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultipleThreadPriority.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NestedExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NestedTryExample_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NevigableMapMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NoClassDefFoundError5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NoClassDefFoundExcepiton5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NonParamaterizedConstructor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NullPointerException2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NumberFormatException8.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ObjectLifeCycle.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Oops.Constructor.PrivateConstructor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.OptionalExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.OrderInHashMap_LinkedHash_TreeMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ParallelException.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ParameterizedConstructor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PriorityQueueExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PrivateConstructor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RemoveDuringIteration.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RetriveStudent.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReturnStatementEx_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReturnStatementEx_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SetExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SetMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SortedMapMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StackExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StackOverFlowErrorException3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StartAndRunDifference3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StopRunningThread.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StopThreadUsingBooleanVarable1 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.StopThreadUsingBooleanVarable1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StreamExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StreamExample3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StreamMethodExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringBufferExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringBufferMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringBuilderExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringJoinMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringJoinerMethodJava8.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringPoolExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SubStringExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SubStringExample2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SycnhronizedHashMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Synchronization.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SynchronizationExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SynchronizedArraylist.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadLifeCycle (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadLifeCycle (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadLifeCycle (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadLifeCycle.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadPoolExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadPriority (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadPriority.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadSleepMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadSynchronization (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadSynchronization (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadSynchronization (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadSynchronization (4).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadSynchronization (5).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadSynchronization.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowExample_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowException_3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowsExample_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowsExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowsExample_3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThrowsExample_4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TraveseUsingListIterator3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TreeMapMethod1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TreeMapMethod2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TreeMapMethod3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TreeMapMethod4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TreeSetExample1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TreeSetMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TryCatchBlockExample_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TryCatchExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TryCatchExample_3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TrycatchExample_4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TrycatchExample_5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TrycatchExample_6.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TrycatchExample_7.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UncheckedExceprion_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UncheckedExceprion_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException1 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException1 (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException1 (3).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException1 (4).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException1 (5).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException1.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.UserDefinedException2 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException2 (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedException3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UserDefinedObjectExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UsingForEachLoop.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UsingPipeOperator_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UsingPipeOperator_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UsingRunnableInterface2 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UsingRunnableInterface2 (2).executor&quot;: &quot;Run&quot;,
-    &quot;Application.UsingRunnableInterface2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UsingStackTraceMethod_1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ValidationUsingEncapsulation2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.VectorExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.VolatileExample (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.VolatileExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.WaitNotifyExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.WaysToIterateArrayList.executor&quot;: &quot;Run&quot;,
-    &quot;Application.WithoutAutomicInteger.executor&quot;: &quot;Run&quot;,
-    &quot;Application.YeildMethod (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.YeildMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.listIteratorExample_2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.splitMethod.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Backend DevelopMent/Core Java&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.tools&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.ArithmeticOperators.executor": "Run",
+    "Application.ArrayDuqueExample.executor": "Run",
+    "Application.ArrayIndexOutOfBoundException1.executor": "Run",
+    "Application.ArrayListExample.executor": "Run",
+    "Application.ArrayListMethods.executor": "Run",
+    "Application.AssertionError10.executor": "Run",
+    "Application.AutomicIntegerExample.executor": "Run",
+    "Application.AutomicIntegerExample2.executor": "Run",
+    "Application.BankAccountManagementSystem (1).executor": "Run",
+    "Application.BankAccountManagementSystem.executor": "Run",
+    "Application.BlockingQueueExample.executor": "Run",
+    "Application.ByImplementingRunableInterface (1).executor": "Run",
+    "Application.ByImplementingRunableInterface (2).executor": "Run",
+    "Application.ByImplementingRunableInterface.executor": "Run",
+    "Application.CheckedException_1.executor": "Run",
+    "Application.ClassCastException4.executor": "Run",
+    "Application.CollectionEnhamancement.executor": "Run",
+    "Application.CollectionExample1.executor": "Run",
+    "Application.CollectionFrameWork.ListInterface.ArrayList.UserDefinedClassObject.Example_1.executor": "Run",
+    "Application.CollectorsJoiningExample.executor": "Run",
+    "Application.CollectorsJoiningMethodJava8.executor": "Run",
+    "Application.ComparableAndComparator.executor": "Run",
+    "Application.ComparablevsComparatorExample.executor": "Run",
+    "Application.ComparatorExample.executor": "Run",
+    "Application.CompareMethodAndOperator.executor": "Run",
+    "Application.CompareToMethodTest.executor": "Run",
+    "Application.ConcurrencyAction.executor": "Run",
+    "Application.ConcurrentHashMap.executor": "Run",
+    "Application.ConcurrentHashMapExample.executor": "Run",
+    "Application.ConcurrentHashMapExample2.executor": "Run",
+    "Application.ConstructorChaining1.executor": "Run",
+    "Application.ConstructorChainingDifferentClass2 (1).executor": "Run",
+    "Application.ConstructorChainingDifferentClass2 (2).executor": "Run",
+    "Application.ConstructorChainingDifferentClass2.executor": "Run",
+    "Application.ConstructorChainingThisSuper (1).executor": "Run",
+    "Application.ConstructorChainingThisSuper (2).executor": "Run",
+    "Application.ConstructorChainingThisSuper (3).executor": "Run",
+    "Application.ConstructorChainingThisSuper.executor": "Run",
+    "Application.ConstructorOverloading1.executor": "Run",
+    "Application.ConstructorOverloading2.executor": "Run",
+    "Application.CopyOnWriteArrayListClass.executor": "Run",
+    "Application.CpmparableExample.executor": "Debug",
+    "Application.CreateMultipleThreads (1).executor": "Run",
+    "Application.CreateMultipleThreads (2).executor": "Run",
+    "Application.CreateMultipleThreads (3).executor": "Run",
+    "Application.CreateMultipleThreads.executor": "Run",
+    "Application.CreateThreadByExtendingThreadClass.executor": "Run",
+    "Application.DaemonThread8.executor": "Run",
+    "Application.DatatypeExample.executor": "Run",
+    "Application.DeadlockExample5.executor": "Run",
+    "Application.DeadlockHandling6.executor": "Run",
+    "Application.DeadlockUsingTryLock7.executor": "Run",
+    "Application.DefaultAndStaticMethodsEx.executor": "Run",
+    "Application.DefaultConstructor.executor": "Run",
+    "Application.DefaultStaticExample2 (1).executor": "Run",
+    "Application.DefaultStaticExample2.executor": "Run",
+    "Application.DequeExample.executor": "Run",
+    "Application.DoubleEqualOperatorTest.executor": "Run",
+    "Application.DoubleEqualOperatorTest2.executor": "Run",
+    "Application.EncapulationExample1.executor": "Run",
+    "Application.EncapulationExample2.executor": "Run",
+    "Application.EncapulationExample3.executor": "Run",
+    "Application.EnumCanHaveCustomeMethod (1).executor": "Run",
+    "Application.EnumCanHaveCustomeMethod (2).executor": "Run",
+    "Application.EnumCanHaveCustomeMethod (3).executor": "Run",
+    "Application.EnumCanHaveCustomeMethod (4).executor": "Run",
+    "Application.EnumCanHaveCustomeMethod (5).executor": "Run",
+    "Application.EnumCanHaveCustomeMethod.executor": "Run",
+    "Application.EnumExample.executor": "Run",
+    "Application.EnumMapExample.executor": "Run",
+    "Application.EnumSetExample.executor": "Run",
+    "Application.EnumWIthConstructorAndMethod (1).executor": "Run",
+    "Application.EnumWIthConstructorAndMethod.executor": "Run",
+    "Application.EqualMethodTest.executor": "Run",
+    "Application.EqualsIgnoreCaseTest.executor": "Run",
+    "Application.Example_1.executor": "Run",
+    "Application.Example_2.executor": "Run",
+    "Application.Example_3.executor": "Run",
+    "Application.Example_4.executor": "Run",
+    "Application.ExceptionInInitializerError6.executor": "Run",
+    "Application.ExecutionOrder4.executor": "Run",
+    "Application.FailFastExample.executor": "Run",
+    "Application.FailSafeExample.executor": "Run",
+    "Application.FinallyExample_1.executor": "Run",
+    "Application.FinallyExample_2.executor": "Run",
+    "Application.FinallyExample_3.executor": "Run",
+    "Application.FinallyExample_4.executor": "Run",
+    "Application.FinallyExample_5.executor": "Run",
+    "Application.FinallyExample_6.executor": "Run",
+    "Application.FinallyExample_7.executor": "Run",
+    "Application.FinallyNotExecute.executor": "Run",
+    "Application.FunctionalInterfaceExample.executor": "Run",
+    "Application.GenericClassExample (1).executor": "Run",
+    "Application.GenericClassExample (2).executor": "Run",
+    "Application.GenericClassExample.executor": "Run",
+    "Application.GenericsExample.executor": "Run",
+    "Application.GenericsExample2 (1).executor": "Run",
+    "Application.GenericsExample2 (2).executor": "Run",
+    "Application.GenericsExample2.executor": "Run",
+    "Application.GenericsInterface (1).executor": "Run",
+    "Application.GenericsInterface.executor": "Run",
+    "Application.GetThreadNameAndID2.executor": "Run",
+    "Application.HashMapExample.executor": "Run",
+    "Application.HashMapExample2.executor": "Run",
+    "Application.HashMapExample3.executor": "Run",
+    "Application.HashMapExample4.executor": "Run",
+    "Application.HashMapExample5.executor": "Run",
+    "Application.HashMapMethod.executor": "Run",
+    "Application.HashMapVsIdentityHashMap.executor": "Run",
+    "Application.HashSetExample1.executor": "Run",
+    "Application.HashSetMethods.executor": "Run",
+    "Application.HashTable.executor": "Run",
+    "Application.HowToIterateMap.executor": "Run",
+    "Application.IdentityHashMapExample.executor": "Run",
+    "Application.IllegalArgumentException7.executor": "Run",
+    "Application.IllegalStateException9.executor": "Run",
+    "Application.ImmutableList.executor": "Run",
+    "Application.ImmutableMap.executor": "Run",
+    "Application.ImmutableSet.executor": "Run",
+    "Application.ImmutableTest.executor": "Run",
+    "Application.IntegerObjectsExample.executor": "Run",
+    "Application.IterareUsingIterator2.executor": "Run",
+    "Application.IterateMapUsingIteraor1.executor": "Run",
+    "Application.IterateSetUsingIterator.executor": "Run",
+    "Application.IterateUsingAdvanceForLoop1.executor": "Run",
+    "Application.IterateUsingEnhanancedForLoop.executor": "Run",
+    "Application.IterateUsingStreamAPI.executor": "Run",
+    "Application.IteratorExample.executor": "Run",
+    "Application.IteratorExample_2.executor": "Run",
+    "Application.IteratorExample_3.executor": "Run",
+    "Application.Java8Features.InterfaceChanges1.DefaultAndStaticMethodsEx.executor": "Run",
+    "Application.Java8StreamOperation (1).executor": "Run",
+    "Application.Java8StreamOperation.executor": "Run",
+    "Application.Java8VSJava9.executor": "Run",
+    "Application.JoinMethod (1).executor": "Run",
+    "Application.JoinMethod.executor": "Run",
+    "Application.LInkedHashMapExample.executor": "Run",
+    "Application.LambdaExpressionExample.executor": "Run",
+    "Application.LiinkedListExample1.executor": "Run",
+    "Application.LinkedListMethods.executor": "Run",
+    "Application.ListInterfaceMethods.executor": "Run",
+    "Application.ListIteratorExample_3.executor": "Run",
+    "Application.ListIteratorExample_4.executor": "Run",
+    "Application.ListItertatorExample_1.executor": "Run",
+    "Application.LocalDate.executor": "Run",
+    "Application.LocalDate1.executor": "Run",
+    "Application.LocalTime2.executor": "Run",
+    "Application.LoginExample.executor": "Run",
+    "Application.MainThread1.executor": "Run",
+    "Application.MapMethods.executor": "Run",
+    "Application.MapRealLifeExample.executor": "Run",
+    "Application.MethodsPrintExceoptionInfo_1.executor": "Run",
+    "Application.MultiCatchExample_1.executor": "Run",
+    "Application.MultiCatchExample_2.executor": "Run",
+    "Application.MultipleThreadPriority.executor": "Run",
+    "Application.NestedExample_2.executor": "Run",
+    "Application.NestedTryExample_1.executor": "Run",
+    "Application.NevigableMapMethods.executor": "Run",
+    "Application.NoClassDefFoundError5.executor": "Run",
+    "Application.NoClassDefFoundExcepiton5.executor": "Run",
+    "Application.NonParamaterizedConstructor.executor": "Run",
+    "Application.NullPointerException2.executor": "Run",
+    "Application.NumberFormatException8.executor": "Run",
+    "Application.ObjectLifeCycle.executor": "Run",
+    "Application.Oops.Constructor.PrivateConstructor.executor": "Run",
+    "Application.OptionalExample.executor": "Run",
+    "Application.OrderInHashMap_LinkedHash_TreeMap.executor": "Run",
+    "Application.ParallelException.executor": "Run",
+    "Application.ParameterizedConstructor.executor": "Run",
+    "Application.PriorityQueueExample.executor": "Run",
+    "Application.PrivateConstructor.executor": "Run",
+    "Application.RemoveDuringIteration.executor": "Run",
+    "Application.RetriveStudent.executor": "Run",
+    "Application.ReturnStatementEx_1.executor": "Run",
+    "Application.ReturnStatementEx_2.executor": "Run",
+    "Application.SetExample1.executor": "Run",
+    "Application.SetMethods.executor": "Run",
+    "Application.SortedMapMethods.executor": "Run",
+    "Application.StackExample.executor": "Run",
+    "Application.StackOverFlowErrorException3.executor": "Run",
+    "Application.StartAndRunDifference3.executor": "Run",
+    "Application.StopRunningThread.executor": "Run",
+    "Application.StopThreadUsingBooleanVarable1 (1).executor": "Run",
+    "Application.StopThreadUsingBooleanVarable1.executor": "Run",
+    "Application.StreamExample.executor": "Run",
+    "Application.StreamExample3.executor": "Run",
+    "Application.StreamMethodExample.executor": "Run",
+    "Application.StringBufferExample.executor": "Run",
+    "Application.StringBufferMethods.executor": "Run",
+    "Application.StringBuilderExample.executor": "Run",
+    "Application.StringExample1.executor": "Run",
+    "Application.StringJoinMethod.executor": "Run",
+    "Application.StringJoinerMethodJava8.executor": "Run",
+    "Application.StringMethods.executor": "Run",
+    "Application.StringPoolExample.executor": "Run",
+    "Application.SubStringExample1.executor": "Run",
+    "Application.SubStringExample2.executor": "Run",
+    "Application.SycnhronizedHashMap.executor": "Run",
+    "Application.Synchronization.executor": "Run",
+    "Application.SynchronizationExample.executor": "Run",
+    "Application.SynchronizedArraylist.executor": "Run",
+    "Application.ThreadLifeCycle (1).executor": "Run",
+    "Application.ThreadLifeCycle (2).executor": "Run",
+    "Application.ThreadLifeCycle (3).executor": "Run",
+    "Application.ThreadLifeCycle.executor": "Run",
+    "Application.ThreadPoolExample.executor": "Run",
+    "Application.ThreadPriority (1).executor": "Run",
+    "Application.ThreadPriority.executor": "Run",
+    "Application.ThreadSleepMethod.executor": "Run",
+    "Application.ThreadSynchronization (1).executor": "Run",
+    "Application.ThreadSynchronization (2).executor": "Run",
+    "Application.ThreadSynchronization (3).executor": "Run",
+    "Application.ThreadSynchronization (4).executor": "Run",
+    "Application.ThreadSynchronization (5).executor": "Run",
+    "Application.ThreadSynchronization.executor": "Run",
+    "Application.ThrowExample_1.executor": "Run",
+    "Application.ThrowExample_2.executor": "Run",
+    "Application.ThrowException_3.executor": "Run",
+    "Application.ThrowsExample_1.executor": "Run",
+    "Application.ThrowsExample_2.executor": "Run",
+    "Application.ThrowsExample_3.executor": "Run",
+    "Application.ThrowsExample_4.executor": "Run",
+    "Application.TraveseUsingListIterator3.executor": "Run",
+    "Application.TreeMapMethod1.executor": "Run",
+    "Application.TreeMapMethod2.executor": "Run",
+    "Application.TreeMapMethod3.executor": "Run",
+    "Application.TreeMapMethod4.executor": "Run",
+    "Application.TreeSetExample1.executor": "Run",
+    "Application.TreeSetMethod.executor": "Run",
+    "Application.TryCatchBlockExample_1.executor": "Run",
+    "Application.TryCatchExample_2.executor": "Run",
+    "Application.TryCatchExample_3.executor": "Run",
+    "Application.TrycatchExample_4.executor": "Run",
+    "Application.TrycatchExample_5.executor": "Run",
+    "Application.TrycatchExample_6.executor": "Run",
+    "Application.TrycatchExample_7.executor": "Run",
+    "Application.TypesOfVariables.executor": "Run",
+    "Application.UnaryOperator.executor": "Run",
+    "Application.UncheckedExceprion_1.executor": "Run",
+    "Application.UncheckedExceprion_2.executor": "Run",
+    "Application.UserDefinedException1 (1).executor": "Run",
+    "Application.UserDefinedException1 (2).executor": "Run",
+    "Application.UserDefinedException1 (3).executor": "Run",
+    "Application.UserDefinedException1 (4).executor": "Run",
+    "Application.UserDefinedException1 (5).executor": "Run",
+    "Application.UserDefinedException1.executor": "Debug",
+    "Application.UserDefinedException2 (1).executor": "Run",
+    "Application.UserDefinedException2 (2).executor": "Run",
+    "Application.UserDefinedException2.executor": "Run",
+    "Application.UserDefinedException3.executor": "Run",
+    "Application.UserDefinedObjectExample.executor": "Run",
+    "Application.UsingBufferReader.executor": "Run",
+    "Application.UsingForEachLoop.executor": "Run",
+    "Application.UsingPipeOperator_1.executor": "Run",
+    "Application.UsingPipeOperator_2.executor": "Run",
+    "Application.UsingRunnableInterface2 (1).executor": "Run",
+    "Application.UsingRunnableInterface2 (2).executor": "Run",
+    "Application.UsingRunnableInterface2.executor": "Run",
+    "Application.UsingScannerClass.executor": "Run",
+    "Application.UsingStackTraceMethod_1.executor": "Run",
+    "Application.ValidationUsingEncapsulation2.executor": "Run",
+    "Application.VariableShadowing.executor": "Run",
+    "Application.VectorExample.executor": "Run",
+    "Application.VolatileExample (1).executor": "Run",
+    "Application.VolatileExample.executor": "Run",
+    "Application.WaitNotifyExample.executor": "Run",
+    "Application.WaysToIterateArrayList.executor": "Run",
+    "Application.WithoutAutomicInteger.executor": "Run",
+    "Application.YeildMethod (1).executor": "Run",
+    "Application.YeildMethod.executor": "Run",
+    "Application.listIteratorExample_2.executor": "Run",
+    "Application.splitMethod.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Backend DevelopMent/Core Java",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "configurable.group.tools",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\Backend DevelopMent\Core Java\src\Java8Features\InterfaceChanges1" />
       <recent name="D:\Backend DevelopMent\Core Java\src\Multhreading\Methods" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Java8StreamOperation">
-    <configuration name="ComparableAndComparator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Java8Features.StreamAPI6.ComparableAndComparator" />
+  <component name="RunManager" selected="Application.UsingBufferReader">
+    <configuration name="ArithmeticOperators" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.Operators.ArithmeticOperators" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Java8Features.StreamAPI6.*" />
+          <option name="PATTERN" value="JavaBasic.Operators.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -424,26 +456,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Java8StreamOperation (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Java8StreamOperation" />
-      <module name="Core Java" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Java8StreamOperation" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Java8StreamOperation" />
-      <module name="Core Java" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="StreamExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Java8Features.StreamAPI6.StreamExample" />
+    <configuration name="DatatypeExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.DataTypes.DatatypeExample" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Java8Features.StreamAPI6.*" />
+          <option name="PATTERN" value="JavaBasic.DataTypes.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -451,12 +469,38 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StreamExample3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Java8Features.StreamAPI6.StreamExample3" />
+    <configuration name="UnaryOperator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.Operators.UnaryOperator" />
       <module name="Core Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Java8Features.StreamAPI6.*" />
+          <option name="PATTERN" value="JavaBasic.Operators.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UsingBufferReader" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.InputAndOutput.UsingBufferReader" />
+      <module name="Core Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="JavaBasic.InputAndOutput.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UsingScannerClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="JavaBasic.InputAndOutput.UsingScannerClass" />
+      <module name="Core Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="JavaBasic.InputAndOutput.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -465,19 +509,19 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Application.ComparableAndComparator" />
-      <item itemvalue="Application.Java8StreamOperation (1)" />
-      <item itemvalue="Application.Java8StreamOperation" />
-      <item itemvalue="Application.StreamExample3" />
-      <item itemvalue="Application.StreamExample" />
+      <item itemvalue="Application.ArithmeticOperators" />
+      <item itemvalue="Application.DatatypeExample" />
+      <item itemvalue="Application.UnaryOperator" />
+      <item itemvalue="Application.UsingBufferReader" />
+      <item itemvalue="Application.UsingScannerClass" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Java8StreamOperation" />
-        <item itemvalue="Application.Java8StreamOperation (1)" />
-        <item itemvalue="Application.ComparableAndComparator" />
-        <item itemvalue="Application.StreamExample3" />
-        <item itemvalue="Application.StreamExample" />
+        <item itemvalue="Application.UsingBufferReader" />
+        <item itemvalue="Application.UsingScannerClass" />
+        <item itemvalue="Application.UnaryOperator" />
+        <item itemvalue="Application.ArithmeticOperators" />
+        <item itemvalue="Application.DatatypeExample" />
       </list>
     </recent_temporary>
   </component>

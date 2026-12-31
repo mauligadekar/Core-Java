@@ -1,0 +1,47 @@
+
+
+  Part	                                                Description
+  public class HelloWorld	                 Defines a class named HelloWorld. The file name must match this class name.
+  { ... }	                                 Curly braces define the body of a class or method.
+  public static void main(String[] args)	 Entry point of every Java program — where execution starts.
+  System.out.println("Welcome to Java!");	 Prints text to the console. Every statement ends with a semicolon ;
+
+  Key Syntax Rules
+  ------------------
+
+  Case Sensitivity:
+  Java is case-sensitive.
+  → MyClass and myclass are different identifiers.
+
+  Class Names:
+  Always start with an uppercase letter.
+  Example: Student, BankAccount.
+
+  Method Names:
+  Use camelCase convention.
+  Example: calculateTotal(), getUserName().
+
+  File Name Rule:
+  File name must match the public class name.
+  → Class HelloWorld → File HelloWorld.java
+
+  Main Method Requirement:
+  The main() method is mandatory to execute a Java program.
+  public static void main(String[] args)
+  Statements End with Semicolons:
+  Every executable statement ends with ;
+
+  Comments:
+  Used for notes or documentation (ignored by compiler).
+
+  // Single-line comment
+  /* Multi-line
+     comment */
+
+     Concept	                Key Point
+     Case-sensitive	            Keywords and identifiers must match case
+     Class structure	         One public class per file
+     Main method	            Execution starts from main()
+     Statements	                Must end with ;
+     Comments	              Used for notes, ignored by compiler
+     Indentation	           Not mandatory but improves readability

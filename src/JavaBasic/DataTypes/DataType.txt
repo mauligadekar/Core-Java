@@ -1,0 +1,77 @@
+
+  What Are Data Types in Java?
+  ---------------------------
+  Data types tell the Java compiler what kind of data a variable will hold — for example, numbers, characters,
+  or true/false values.
+  Java is a strongly typed and statically typed language,
+  meaning every variable must have a defined data type before it is used.
+
+  Variable vs Data Type:
+  A variable is the name of a memory location, and a data type defines the kind of value that variable can hold.
+
+  Types of Data Types in Java
+  ----------------------------
+
+  Category	                                     Description
+  1. Primitive Data Types	                   Built-in types,  defined by Java (8 types)
+  2. Non-Primitive (Reference) Data Types	   User-defined or library types like String, Arrays, and Classes
+                                               Non-primitive data types are created by the programmer
+                                               or provided by Java libraries.
+  Premitive:
+  Data Type	   Size	      Range	           Default Value	       Example	                          Description
+
+  byte	     1 byte	   -128 to 127	         0	                  byte b = 100;	                For small integers
+  short   	 2 bytes  -32,768 to 32,767	     0	                  short s = 20000;	            For medium-sized integers
+  int	     4 bytes	-2³¹ to 2³¹-1	     0	                  int age = 25;	                   Common integer type
+  long	     8 bytes	-2⁶³ to 2⁶³-1	     0L	            long population = 9000000000L;     	For very large numbers
+  float	     4 bytes	~6–7 decimal        digits	0.0f	float price = 19.99f;	            Decimal (low precision)
+  double	 8 bytes	~15 decimal        digits	0.0d	double pi = 3.14159;	            Decimal (high precision)
+  char	     2 bytes  '\u0000'to'\uffff'	'\u0000'	     char grade = 'A';	               For single characters
+  boolean	 1 bit	   true / false	          false	         oolean isActive = true;	        True or false values
+
+  Non-Premitive:
+
+  Type	                       Example	                                      Description
+  String	            String name = "Java";	                      Collection of characters
+  Array	              int[] marks = {90, 80, 70};	                  Multiple values of same type
+  Class / Object	  Student s = new Student();	                  User-defined data structure
+  Interface         	Runnable r = new Task();	                  Contract for implementation
+
+  Memory Usage in Java
+  --------------------
+  Primitive data types → stored directly in stack memory (actual value stored).
+  Non-primitive data types →  The actual values (objects) of non-primitive data types are stored in Heap memory,
+                              while the reference variables holding their memory addresses are stored in Stack memory.
+
+
+  Type Casting in Java
+  ---------------------
+  Type Casting means converting one data type into another.
+
+  Implicit Type Casting (Widening) -> safe
+  --------------------------------
+  Automatically done by Java — from smaller → larger type.
+
+  int num = 10;
+  double result = num; // int → double
+  System.out.println(result); // 10.0
+
+  Explicit Type Casting (Narrowing) -> Not-safe
+  --------------------------------
+  Manually done by programmer — from larger → smaller type.
+
+  double value = 9.78;
+  int number = (int) value; // double → int
+  System.out.println(number); // 9
+
+  Invalid Casting Example:
+  int x = 10;
+  boolean flag = (boolean) x; // Error – incompatible types
+
+  Autoboxing & Unboxing
+  ---------------------
+  Autoboxing → primitive → wrapper
+  Unboxing → wrapper → primitive
+  int a = 5;
+  Integer obj = a;  // Autoboxing
+  int b = obj;      // Unboxing

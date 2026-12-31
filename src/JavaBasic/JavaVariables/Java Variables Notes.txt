@@ -1,0 +1,92 @@
+  Variable In Java:
+  variables are containers used to store data values.
+  Every variable has a data type, a name, and a value.
+  They help programs store, update, and reuse information efficiently.
+
+  What is a Variable?
+  A variable is a named memory location that holds a value which can change during program execution.
+
+  int age = 25;
+  String name = "John";
+  Here,
+
+  int → data type
+  age → variable name
+  25 → value
+
+  Types of Variables in Java
+  --------------------------
+  Java variables are mainly categorized into three types based on their position and scope.
+
+  1. Local Variables
+  ------------------
+  Declared inside methods or blocks
+  Must be initialized before use
+  Not accessible outside that method
+
+  2. Instance Variables
+  ---------------------
+  Declared inside the class but outside methods
+  Each object gets its own copy
+  Default values are automatically assigned
+
+  final Variables (Constant Variables)
+  ------------------------------------
+  Use the final keyword to make a variable constant (value cannot change).
+  final double PI = 3.14159; // cannot be changed
+  If you try to reassign it:
+  PI = 3.14; // Error – cannot assign value to final variable
+
+  Default Values of Variables
+  ----------------------------
+  Data Type	                  Default Value
+  byte, short, int, long	     0
+  float, double	                0.0
+  char	                      '\u0000'
+  boolean	                   false
+  Objects / Arrays	            null
+
+  Memory Allocation of Variables
+  ----------------------------
+  Each variable has its own visibility and lifetime, depending on where it is declared
+
+  Type	                 Memory Area	          Lifetime
+
+  Local Variables	       Stack	           Until method ends
+  Instance Variables	   Heap	            Until object is garbage collected
+  Static Variables	    Method Area	          Until class is unloaded
+
+  Note: Local variables don’t have default values — they must be initialized before use.
+
+  Variable Shadowing
+  -----------------
+  When a local variable has the same name as an instance variable, it hides the instance variable.
+  Use this.variableName to access the instance variable.
+
+  Dynamic Initialization
+  ---------------------
+  Variables can also be initialized at runtime, not just during declaration.
+
+  int a = 10;
+  int b = 20;
+  int sum = a + b; // dynamically initialized
+
+  Type Inference with var (Java 10+)
+  ------------------------------------
+  Modern Java supports type inference using var — the compiler automatically infers the type.
+
+  var message = "Hello Java"; // inferred as String
+  var count = 10;             // inferred as int
+
+  Rules for var:
+  Can only be used inside methods (local scope).
+  Must be initialized at the time of declaration.
+  Cannot be used for class or instance variables.
+
+  Declaring Multiple Variables
+  ---------------------------
+  You can declare multiple variables of the same data type in one line:
+
+  int x = 10, y = 20, z = 30;
+  System.out.println(x + ", " + y + ", " + z);
+

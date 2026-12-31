@@ -1,0 +1,35 @@
+
+   What Is an Operator in Java?
+   ----------------------------
+   An operator is a symbol that tells the compiler to perform specific mathematical,
+   logical, or relational operations on operands (values or variables).
+
+   int a = 10, b = 5;
+   int sum = a + b; // '+' is an arithmetic operator
+   Here,
+
+   a and b are operands
+   + is the operator
+   sum is the result
+
+   Types of Operators in Java:
+   --------------------------
+
+   Category	                       Description	                                                       Examples
+
+   Arithmetic Operators	           Perform mathematical calculations	                             +, -, *, /, %
+   Relational Operators	             Compare two values                                       	==, !=, >, <, >=, <=
+   Logical Operators	           Combine multiple conditions	                                         &&, `
+   Bitwise Operators	             Operate on bits 	                                                  &, `
+   Assignment Operators	          Assign values to variables	                                 =, +=, -=, *=, /=, %=
+   Unary Operators	              Work with a single operand	                                    ++, --, +, -, !, ~
+   Ternary Operator	              Conditional short form of if-else	                                     ? :
+   instanceof Operator	       Tests whether an object is of a specific type	               obj instanceof ClassName
+
+
+   Comments in Java
+   Comments are non-executable lines in your code. They help you and other developers understand the code easily.
+
+   8. instanceof Operator
+      --------------------
+      Checks whether an object belongs to a particular class or subclass.
