@@ -1,6 +1,8 @@
 1. What is String in Java?
-A String is a sequence of characters used to store text.
-String is a predefined class available in the java.lang package.
+-------------------------
+A String in Java is an object that represents a sequence of characters.
+Strings are immutable, meaning once created, their value cannot be changed.
+Strings belong to the java.lang package, so you don’t need to import anything to use them.
 For example:
 - "Mauli"
 - "Java Developer"
@@ -11,6 +13,7 @@ String is a class in Java.String is a reference type.
 =>  The number of characters in a string is called length of string. For example, the length of “Hello” is 5.
 
 2. How many ways can we create a String?
+----------------------------------------
 Method 1: Using String Literal => String s1 = "Java";
 Method 2: Using the new Keyword => String s1 = new String("Java");
 method 3: By converting character arrays into strings => char arr[ ] = {'j','a','v','a'};
@@ -22,6 +25,7 @@ More memory efficient	                 Can create unnecessary objects
 Uses String Pool	                      Creates object on heap
 
 3. What is String Constant Pool (SCP)?
+---------------------------------------
 The String Constant Pool is a special pool of String objects maintained by the JVM.
 Its purpose is to reuse String objects instead of creating duplicate objects unnecessarily.
 
@@ -37,6 +41,7 @@ Remember:
 => .equals() checks whether two Strings contain the same characters.
 
 Comparison table
+-----------------
 ==	                                   .equals()
 Compares references	                   Compares String content
 Checks object identity                	Checks character equality
@@ -50,7 +55,9 @@ In Java, String is immutable.
 
 => If no reference points to object, it may eventually become eligible for garbage collection,
 
+IMP
 Why String Objects are Immutable in Java?
+-----------------------------------------
 
 1. Security
 Strings are frequently used for:
@@ -64,7 +71,7 @@ Immutability prevents accidental modification of an existing String object.
 Because Strings cannot changed, multiple variables can safely share the same String object.
 
 3. Thread Safety
-Immutable objects can be shared between multiple threads without synchronization for their internal state.
+Immutable objects can be shared between multiple threads without synchronizatin.
 
 4. Hashcode Caching
 Strings are commonly used as keys in HashMap. Their content does not change, so their hash code remains consistent.

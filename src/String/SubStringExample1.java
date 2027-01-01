@@ -5,9 +5,9 @@ public class SubStringExample1 {
 
         String s1 = "HelloJava";
         String s2 = s1.substring(5);
-        System.out.println(s2);
+        System.out.println(s2);  // Java
 
-        String s3 = s1.substring(3, 9); // Java
+        String s3 = s1.substring(3, 9);
         System.out.println(s3); // loJava
     }
 }

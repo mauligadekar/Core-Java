@@ -1,0 +1,45 @@
+
+  Deep Copy vs Shallow Copy in Java
+  ---------------------------------
+  In Java, copying objects can be done in two ways — shallow copy and deep copy.
+
+  What is a Shallow Copy?
+  -----------------------
+  A shallow copy creates a new object, but copies references of nested objects, not their actual values.
+  That means both the original and the copied object share the same referenced objects in memory.
+
+  If you modify the inner object in the copy, it will also affect the original.
+
+  What is a Deep Copy?
+  ------------------------
+  A deep copy creates a new object along with new copies of all referenced objects.
+  That means the original and copied objects are completely independent.
+
+  Changes in the cloned object do not affect the original.
+  because In deep copy, a new object is created during cloning,
+
+  Key Differences Between Shallow and Deep Copy
+  ---------------------------------------------
+  Feature	                       Shallow Copy	                                 Deep Copy
+
+  Definition	       Copies only the top-level object	             Copies the object and all referenced objects
+  Nested Objects	   Shared between original and clone	          New copies created for nested objects
+  Memory Usage	         Less memory	                                         More memory
+  Performance	          Faster	                                                Slower
+  Independence	          Dependent (changes reflect in both)	                  Independent
+  Implementation	      super.clone()	                           Custom clone() + new object creation
+
+  Ways to Achieve Deep Copy in Java
+  ---------------------------------
+ 1. Override clone() properly (as shown above)
+ 2. Use Copy Constructors
+ 3. Serialization (for complex deep copying)
+    Serialize and then deserialize the object to get a full deep copy.
+
+
+  Points to Remember
+  ------------------
+  clone() method in Object performs shallow copy by default.
+  To perform deep copy, manually clone referenced objects inside clone().
+  Always implement Cloneable interface when overriding clone().
+  Alternatively, use copy constructors or serialization for cleaner deep copying.

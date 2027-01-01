@@ -1,0 +1,155 @@
+
+  Arrays in Java
+  --------------
+  Arrays are one of the most important data structures in Java.
+  They allow you to store multiple values of the same type in a single variable.
+  Each value in an array is called an element, and each element has an index starting from 0.
+
+  int[] numbers = {10, 20, 30, 40, 50};
+  System.out.println(numbers[2]); // 30
+
+  Here, numbers is an array of integers. numbers[2] accesses the third element (index starts from 0).
+
+  Advantages of Using Arrays
+  --------------------------
+  Organized Storage: Stores multiple values in a single variable.
+  Efficient Access: Use an index to access or modify elements quickly.
+  Memory Management: Arrays store homogeneous data efficiently.
+  Easy Iteration: Works seamlessly with loops (for, while, enhanced for).
+  Useful for Algorithms: Sorting, searching, and mathematical operations become simpler.
+
+  Array Declaration and Initialization
+  ----------------------------------
+
+  1. Declaration
+  -------------
+  int[] arr1;     // Preferred way
+  int arr2[];     // Also valid
+
+  2. Initialization
+  -----------------
+  arr1 = new int[5];  // Creates an array of 5 integers (default 0)
+
+  3. Declaration + Initialization in One Step
+  ---------------------------------------
+  int[] scores = {90, 80, 70, 60, 50};
+
+  Points to Know :
+  ---------------
+  Arrays store homogeneous data in a single variable.
+  Array size is fixed once created.
+  Indexing starts at 0. Accessing an invalid index throws ArrayIndexOutOfBoundsException.
+  Arrays are useful for loop-based operations and algorithm implementation.
+  For dynamic data, consider ArrayList or other collections.
+
+  Types of Arrays in Java
+  -----------------------
+  One-Dimensional Arrays (1D)
+  Multi-Dimensional Arrays (2D, 3D)
+  Jagged Arrays (Arrays of arrays with different row sizes)
+
+  1. One-Dimensional Arrays (1D Arrays)
+  ------------------------------------
+  A 1D array is a linear collection of elements.
+
+  Key Points About 1D Arrays:
+  Store homogeneous data in a single variable.
+  Size is fixed after creation.
+  Access elements using indices starting from 0.
+
+  2. Multi-Dimensional Arrays
+  ---------------------------
+  Multi-dimensional arrays store data in a matrix or grid format.
+
+  2D Arrays (Two-Dimensional)
+  Think of it as a table with rows and columns.
+  Each element is accessed using two indices: [row][column].
+
+  3D Arrays (Three-Dimensional)
+  ------------------------------
+  A 3D array represents a cube or multiple layers of data.
+  Access elements using three indices: [layer][row][column].
+
+  int[][][] cube = {
+      { {1, 2}, {3, 4} },
+      { {5, 6}, {7, 8} }
+  };
+
+  System.out.println(cube[1][0][1]); // 6
+  Here, cube[1] is the second layer, cube[1][0] is the first row of that layer,
+  and cube[1][0][1] is the second element.
+
+  3. Jagged Arrays
+  ----------------
+  A jagged array is an array of arrays where each row can have different lengths.
+  Useful when each sub-array needs a different number of elements.
+  Jagged arrays are not rectangular. Each row can have a different number of columns.
+
+  Points to Remember
+  --------------------
+  1D Arrays: Linear list of elements, accessed with a single index.
+  2D Arrays: Rectangular matrix (rows × columns), accessed with [row][column].
+  3D Arrays: Cube of data with layers, rows, and columns, accessed with [layer][row][column].
+  Jagged Arrays: Each row can have a different number of elements, giving flexibility.
+  Array size is fixed after creation; for dynamic collections, use ArrayList.
+  Use loops (for, enhanced for) for iteration; nested loops for multi-dimensional arrays.
+
+  3. Traversing Arrays
+  --------------------
+  a) Using a for loop
+  b) Using an enhanced for-each loop
+  c) Using Arrays.toString() (for quick printing)
+
+  What Is Sorting in Java?
+  ------------------------
+  Sorting means reordering data elements in a specific order, such as:
+
+  Ascending order: smallest → largest
+  Descending order: largest → smallest
+  Alphabetical / Lexicographical order: (for Strings)
+
+  Types of Sorting in Java
+  -----------------------
+  Manual Sorting (Algorithm-based)
+  Built-in Sorting (Library-based)
+
+  Algorithm-Based Sorting Techniques
+  ---------------------------------
+  A. Bubble Sort
+  ------------
+  Repeatedly compare adjacent elements and swap them if they’re in the wrong order.
+
+  What Is Searching in Java?
+  --------------------------
+  When you have multiple elements stored in an array, searching helps you determine:
+
+  Whether a specific element exists in the array
+  The index (position) of that element
+  Or, if not found — that the element doesn’t exist
+  Java provides both manual searching techniques and built-in search utilities for efficient lookups.
+
+  1. Linear Search (Sequential Search)
+  -------------------------------------
+  Linear Search is the simplest search technique — it checks each element one by one until it finds the target value.
+  Points to Remember:
+  Works on unsorted arrays.
+  Simple to implement but slow for large datasets.
+  Time Complexity: O(n)
+
+  2. Binary Search
+  ------------------
+  Binary Search is a faster and more efficient searching algorithm — but it only works on sorted arrays.
+  It follows the Divide and Conquer approach:
+  Compare the target value with the middle element.
+  If equal → found.
+  If smaller → search left half.
+  If larger → search right half.
+
+  Key Differences Between Linear and Binary Search
+  ------------------------------------------------
+  Feature	              Linear Search	                                   Binary Search
+  Array Requirement	    Works on unsorted arrays	                   Requires sorted array
+  Approach	             Sequential check	                              Divide and conquer
+  Time Complexity	          O(n)	                                         O(log n)
+  Performance	             Slower	                                           Faster
+  Use Case	           Small or random datasets	                         Large, sorted datasets
